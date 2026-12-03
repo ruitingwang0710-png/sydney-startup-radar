@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sydney Startup Radar</title>
+  <meta name="description" content="Type your degree or major — find verified Sydney startups where it matters. Open data, transparent matching.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='none' stroke='%2310b981' stroke-width='8'/><circle cx='50' cy='50' r='8' fill='%2310b981'/><line x1='50' y1='50' x2='86' y2='22' stroke='%2310b981' stroke-width='8' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Sydney Startup Radar</span>
+      </div>
+      <nav class="header-actions">
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">中文</button>
+        <a class="gh-link" href="https://github.com/ruitingwang0710-png/sydney-startup-radar" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 id="t-title">Find Sydney startups that match your degree</h1>
+      <p class="sub" id="t-sub">Open data on verified Sydney startups, matched to your field with transparent, explainable rules — no black box.</p>
+
+      <form id="search-form" class="search-row" autocomplete="off">
+        <input id="search-input" type="text" inputmode="text"
+               placeholder="e.g. accounting, law, 计算机, data science…" aria-label="Your degree or major">
+        <button type="submit" id="t-match">Match</button>
+      </form>
+
+      <div class="examples">
+        <span id="t-try">Try:</span>
+        <span class="chips" id="example-chips"></span>
+      </div>
+    </section>
+
+    <section id="results" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="t-verified"></p>
+      <p id="t-disclaimer"></p>
+      <p class="footnote">
+        <a href="https://github.com/ruitingwang0710-png/sydney-startup-radar" target="_blank" rel="noopener">Source &amp; data on GitHub</a>
+        · MIT License
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
