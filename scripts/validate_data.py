@@ -18,9 +18,11 @@ from pathlib import Path
 DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "companies.json"
 
 REQUIRED_COMPANY_KEYS = [
-    "id", "name", "sector", "tagline", "sydney", "traction",
+    "id", "name", "tier", "sector", "tagline", "sydney", "traction",
     "funding", "hiring", "links", "fields", "notes",
 ]
+
+VALID_TIERS = {"verified", "watchlist"}
 
 errors = []
 
@@ -61,6 +63,9 @@ def main() -> int:
         for key in REQUIRED_COMPANY_KEYS:
             if key not in c:
                 err(f"company '{cid}': missing key '{key}'")
+
+        if c.get("tier") not in VALID_TIERS:
+            err(f"company '{cid}': tier must be one of {sorted(VALID_TIERS)} (got {c.get('tier')!r})")
 
         sector = c.get("sector") or {}
         if not sector.get("en") or not sector.get("zh"):

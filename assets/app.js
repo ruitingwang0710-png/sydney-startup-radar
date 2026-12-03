@@ -25,6 +25,7 @@
       hiring: "Hiring",
       website: "Website",
       careers: "Careers",
+      tier: { verified: "Verified", watchlist: "Watchlist" },
       verified: function (d) { return "Facts verified against official sources on " + d + "."; },
       disclaimer: "Startup facts change fast. Always re-check roles on the company's official careers page before applying. Claims marked “company-reported” were not independently verified. This is an open dataset, not career advice.",
       langBtn: "中文"
@@ -45,6 +46,7 @@
       hiring: "招聘状态",
       website: "官网",
       careers: "招聘页",
+      tier: { verified: "已核实", watchlist: "观察名单" },
       verified: function (d) { return "数据于 " + d + " 在官方渠道核实。"; },
       disclaimer: "初创公司信息变化很快，申请前请一定在公司官方招聘页重新核实。标注 “company-reported” 的内容为公司自述、未经第三方核实。本项目是开放数据集，不构成求职建议。",
       langBtn: "EN"
@@ -151,7 +153,8 @@
     return (
       '<article class="card">' +
       '<div class="card-top"><div><h3>' + esc(c.name) + "</h3>" +
-      '<span class="sector">' + esc(LANG === "zh" ? c.sector.zh : c.sector.en) + "</span></div>" +
+      '<span class="sector">' + esc(LANG === "zh" ? c.sector.zh : c.sector.en) + "</span> " +
+      '<span class="tier tier-' + esc(c.tier) + '">' + esc((t.tier && t.tier[c.tier]) || c.tier) + "</span></div>" +
       scoreHTML + "</div>" +
       '<p class="tagline">' + esc(c.tagline) + "</p>" +
       whyHTML +

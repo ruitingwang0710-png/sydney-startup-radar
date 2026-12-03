@@ -118,6 +118,13 @@ h1 { font-size: clamp(26px, 4.5vw, 40px); letter-spacing: -0.02em; line-height: 
   font-size: 12px; color: var(--accent-ink); background: var(--accent-soft);
   border-radius: 999px; padding: 2px 10px;
 }
+.tier {
+  display: inline-block; margin-top: 4px;
+  font-size: 11px; border-radius: 999px; padding: 2px 8px;
+}
+.tier-verified { color: var(--accent-ink); border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+.tier-watchlist { background: var(--warn-bg); color: var(--warn-ink); }
+
 .score { white-space: nowrap; font-size: 12px; color: var(--muted); text-align: right; }
 .score .dots { color: var(--accent); font-size: 14px; letter-spacing: 2px; }
 

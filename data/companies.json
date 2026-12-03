@@ -1,13 +1,17 @@
 {
   "meta": {
     "name": "Sydney Startup Radar",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "last_verified": "2026-12-03",
     "verification_note": "All company facts were checked on 2026-12-03 against official company sites, official ATS boards (Ashby/Lever/JobAdder/Rippling), investor announcements and named press coverage. Claims labelled 'company-reported' were not independently verified. Startup facts change fast — always re-verify before acting.",
     "weight_scale": {
       "3": "Core match — this background is central to what the company builds or sells",
       "2": "Strong match — recurring roles or product areas use this background",
       "1": "Related — occasional or adjacent relevance"
+    },
+    "tiers": {
+      "verified": "Sydney presence confirmed AND at least one of: publicly confirmed funding, named third-party evidence, or an established operating history",
+      "watchlist": "Real Sydney company worth tracking, but facts are thin or very early stage — treat with extra caution"
     }
   },
   "fields": [
@@ -15,87 +19,365 @@
       "id": "accounting-audit",
       "en": "Accounting · Audit · Risk & Compliance",
       "zh": "会计 · 审计 · 风控合规",
-      "aliases": ["accounting", "audit", "auditing", "internal audit", "assurance", "risk management", "risk", "compliance", "grc", "governance", "cpa", "chartered accountant", "会计", "审计", "内审", "风控", "合规", "风险管理", "鉴证"]
+      "aliases": [
+        "accounting",
+        "audit",
+        "auditing",
+        "internal audit",
+        "assurance",
+        "risk management",
+        "risk",
+        "compliance",
+        "grc",
+        "governance",
+        "cpa",
+        "chartered accountant",
+        "会计",
+        "审计",
+        "内审",
+        "风控",
+        "合规",
+        "风险管理",
+        "鉴证"
+      ]
     },
     {
       "id": "law",
       "en": "Law · Legal Studies",
       "zh": "法律 · 法学",
-      "aliases": ["law", "legal", "legal studies", "llb", "jd", "juris doctor", "paralegal", "法律", "法学", "法务"]
+      "aliases": [
+        "law",
+        "legal",
+        "legal studies",
+        "llb",
+        "jd",
+        "juris doctor",
+        "paralegal",
+        "法律",
+        "法学",
+        "法务"
+      ]
     },
     {
       "id": "finance",
       "en": "Finance · Banking · Economics",
       "zh": "金融 · 银行 · 经济",
-      "aliases": ["finance", "banking", "economics", "econ", "investment", "fintech", "金融", "银行", "经济", "投资", "财务", "金融科技"]
+      "aliases": [
+        "finance",
+        "banking",
+        "economics",
+        "econ",
+        "investment",
+        "fintech",
+        "金融",
+        "银行",
+        "经济",
+        "投资",
+        "财务",
+        "金融科技"
+      ]
     },
     {
       "id": "computer-science",
       "en": "Computer Science · Software Engineering",
       "zh": "计算机 · 软件工程",
-      "aliases": ["computer science", "software engineering", "software", "programming", "developer", "cs", "information technology", "计算机", "软件", "软件工程", "编程", "程序", "开发", "信息技术"]
+      "aliases": [
+        "computer science",
+        "software engineering",
+        "software",
+        "programming",
+        "developer",
+        "cs",
+        "information technology",
+        "计算机",
+        "软件",
+        "软件工程",
+        "编程",
+        "程序",
+        "开发",
+        "信息技术"
+      ]
     },
     {
       "id": "data-science",
       "en": "Data Science · Statistics · Analytics",
       "zh": "数据科学 · 统计 · 分析",
-      "aliases": ["data science", "data analytics", "data analysis", "statistics", "analytics", "data engineering", "数据科学", "数据分析", "数据", "统计"]
+      "aliases": [
+        "data science",
+        "data analytics",
+        "data analysis",
+        "statistics",
+        "analytics",
+        "data engineering",
+        "数据科学",
+        "数据分析",
+        "数据",
+        "统计"
+      ]
     },
     {
       "id": "ai-ml",
       "en": "AI · Machine Learning",
       "zh": "人工智能 · 机器学习",
-      "aliases": ["artificial intelligence", "machine learning", "ai", "ml", "deep learning", "nlp", "llm", "人工智能", "机器学习", "深度学习", "大模型"]
+      "aliases": [
+        "artificial intelligence",
+        "machine learning",
+        "ai",
+        "ml",
+        "deep learning",
+        "nlp",
+        "llm",
+        "人工智能",
+        "机器学习",
+        "深度学习",
+        "大模型"
+      ]
     },
     {
       "id": "cybersecurity",
       "en": "Cybersecurity",
       "zh": "网络安全",
-      "aliases": ["cybersecurity", "cyber security", "security", "infosec", "information security", "appsec", "网络安全", "信息安全", "网安"]
+      "aliases": [
+        "cybersecurity",
+        "cyber security",
+        "security",
+        "infosec",
+        "information security",
+        "appsec",
+        "网络安全",
+        "信息安全",
+        "网安"
+      ]
     },
     {
       "id": "information-systems",
       "en": "Information Systems · Business Analysis",
       "zh": "信息系统 · 商业分析",
-      "aliases": ["information systems", "business analysis", "business analyst", "business information systems", "mis", "信息系统", "商业分析", "业务分析"]
+      "aliases": [
+        "information systems",
+        "business analysis",
+        "business analyst",
+        "business information systems",
+        "mis",
+        "信息系统",
+        "商业分析",
+        "业务分析"
+      ]
     },
     {
       "id": "medicine-health",
       "en": "Medicine · Health Sciences",
       "zh": "医学 · 健康科学",
-      "aliases": ["medicine", "medical", "health", "health sciences", "nursing", "biomedical science", "biomed", "radiography", "pharmacy", "public health", "医学", "医疗", "健康", "护理", "药学", "生物医学", "影像"]
+      "aliases": [
+        "medicine",
+        "medical",
+        "health",
+        "health sciences",
+        "nursing",
+        "biomedical science",
+        "biomed",
+        "radiography",
+        "pharmacy",
+        "public health",
+        "医学",
+        "医疗",
+        "健康",
+        "护理",
+        "药学",
+        "生物医学",
+        "影像"
+      ]
     },
     {
       "id": "engineering",
       "en": "Engineering (Electrical / Mechanical / Robotics)",
       "zh": "工程（电气 / 机械 / 机器人）",
-      "aliases": ["engineering", "electrical engineering", "mechanical engineering", "robotics", "mechatronics", "biomedical engineering", "energy", "工程", "电气", "机械", "机器人", "机电", "能源"]
+      "aliases": [
+        "engineering",
+        "electrical engineering",
+        "mechanical engineering",
+        "robotics",
+        "mechatronics",
+        "biomedical engineering",
+        "energy",
+        "工程",
+        "电气",
+        "机械",
+        "机器人",
+        "机电",
+        "能源"
+      ]
     },
     {
       "id": "business",
       "en": "Business · Management · Operations",
       "zh": "商科 · 管理 · 运营",
-      "aliases": ["business", "management", "commerce", "operations", "mba", "project management", "商科", "商务", "管理", "运营", "工商管理", "项目管理"]
+      "aliases": [
+        "business",
+        "management",
+        "commerce",
+        "operations",
+        "mba",
+        "project management",
+        "商科",
+        "商务",
+        "管理",
+        "运营",
+        "工商管理",
+        "项目管理"
+      ]
     },
     {
       "id": "marketing",
       "en": "Marketing · Communications",
       "zh": "市场营销 · 传播",
-      "aliases": ["marketing", "communications", "advertising", "media studies", "市场营销", "营销", "传播", "广告", "传媒"]
+      "aliases": [
+        "marketing",
+        "communications",
+        "advertising",
+        "media studies",
+        "市场营销",
+        "营销",
+        "传播",
+        "广告",
+        "传媒"
+      ]
+    },
+    {
+      "id": "design",
+      "en": "Design · UX/UI",
+      "zh": "设计 · 用户体验",
+      "aliases": [
+        "design",
+        "ux",
+        "ui",
+        "user experience",
+        "product design",
+        "graphic design",
+        "industrial design",
+        "设计",
+        "用户体验",
+        "交互设计",
+        "视觉传达"
+      ]
+    },
+    {
+      "id": "psychology-hr",
+      "en": "Psychology · Human Resources",
+      "zh": "心理学 · 人力资源",
+      "aliases": [
+        "psychology",
+        "human resources",
+        "hr",
+        "people and culture",
+        "talent",
+        "organisational psychology",
+        "心理学",
+        "心理",
+        "人力资源",
+        "人事"
+      ]
+    },
+    {
+      "id": "education",
+      "en": "Education · Teaching",
+      "zh": "教育",
+      "aliases": [
+        "education",
+        "teaching",
+        "edtech",
+        "pedagogy",
+        "教育",
+        "师范",
+        "教学"
+      ]
+    },
+    {
+      "id": "science-biotech",
+      "en": "Science · Biotech",
+      "zh": "科学 · 生物科技",
+      "aliases": [
+        "biology",
+        "biotech",
+        "biotechnology",
+        "chemistry",
+        "physics",
+        "life sciences",
+        "genomics",
+        "biomedicine",
+        "生物",
+        "生物科技",
+        "化学",
+        "物理",
+        "科学",
+        "基因"
+      ]
+    },
+    {
+      "id": "built-environment",
+      "en": "Built Environment (Civil / Architecture / Property)",
+      "zh": "建筑 · 土木 · 房地产",
+      "aliases": [
+        "civil engineering",
+        "architecture",
+        "construction",
+        "urban planning",
+        "property",
+        "real estate",
+        "surveying",
+        "quantity surveying",
+        "土木",
+        "建筑",
+        "城市规划",
+        "房地产",
+        "测量"
+      ]
+    },
+    {
+      "id": "environment-sustainability",
+      "en": "Environment · Sustainability",
+      "zh": "环境 · 可持续",
+      "aliases": [
+        "environmental science",
+        "sustainability",
+        "climate",
+        "renewable energy",
+        "carbon",
+        "esg",
+        "环境",
+        "可持续",
+        "气候",
+        "新能源",
+        "碳管理"
+      ]
     }
   ],
   "companies": [
     {
       "id": "haast",
       "name": "Haast",
-      "sector": { "en": "RegTech · AI Compliance", "zh": "监管科技 · AI 合规" },
+      "tier": "verified",
+      "sector": {
+        "en": "RegTech · AI Compliance",
+        "zh": "监管科技 · AI 合规"
+      },
       "tagline": "AI platform that reviews marketing and communications content against regulatory and brand-compliance rules at scale.",
       "sydney": "Careers page lists Sydney as an office with open Sydney-based roles; HQ relocated to New York in 2026.",
       "traction": "Customers reported in press coverage include Telstra, Zurich ANZ and Future Super (historical, company-reported); Startup Daily quoted 4.5x revenue growth over 12 months with zero churn (company-reported).",
       "funding": "US$12M Series A (Apr 2026) led by Peak XV, with DST Global and Airtree.",
       "hiring": "Open Sydney roles at verification date (official Ashby board).",
-      "links": { "website": "https://haast.io", "careers": "https://haast.io/careers" },
-      "fields": { "accounting-audit": 3, "law": 3, "marketing": 2, "ai-ml": 2, "computer-science": 2, "business": 1 },
+      "links": {
+        "website": "https://haast.io",
+        "careers": "https://haast.io/careers"
+      },
+      "fields": {
+        "accounting-audit": 3,
+        "law": 3,
+        "marketing": 2,
+        "ai-ml": 2,
+        "computer-science": 2,
+        "business": 1
+      },
       "notes": {
         "accounting-audit": "The product turns regulatory obligations into automated review logic — process and control thinking maps directly to implementation and compliance-content roles.",
         "law": "Legal and regulatory interpretation is the core domain; legal backgrounds fit implementation and content roles.",
@@ -107,14 +389,28 @@
     {
       "id": "constantinople",
       "name": "Constantinople",
-      "sector": { "en": "FinTech · Banking Infrastructure", "zh": "金融科技 · 银行基础设施" },
+      "tier": "verified",
+      "sector": {
+        "en": "FinTech · Banking Infrastructure",
+        "zh": "金融科技 · 银行基础设施"
+      },
       "tagline": "Full-stack software and operations platform that runs a bank's back office — onboarding, compliance, lending operations — as a managed service.",
       "sydney": "10 of 11 roles on the official Lever board were Sydney-based at verification.",
       "traction": "Great Southern Bank is its first customer and an investor (business banking live); an AWS case study reports 68% of customer-service conversations auto-resolved at Tyro (AWS/company-reported).",
       "funding": "A$50M Series A (Apr 2024) with Prosus Ventures; expanding to NZ; partnered with Paymentology for card issuing (Nov 2025).",
       "hiring": "Active Sydney hiring across engineering and operations (official Lever board); risk/ops analyst roles recur.",
-      "links": { "website": "https://constantinople.com.au", "careers": "https://jobs.lever.co/cxnpl" },
-      "fields": { "finance": 3, "accounting-audit": 3, "computer-science": 2, "data-science": 2, "business": 2, "law": 1 },
+      "links": {
+        "website": "https://constantinople.com.au",
+        "careers": "https://jobs.lever.co/cxnpl"
+      },
+      "fields": {
+        "finance": 3,
+        "accounting-audit": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "business": 2,
+        "law": 1
+      },
       "notes": {
         "finance": "Banking operations and regulation are the product itself — finance and economics backgrounds fit operations-analyst and risk roles.",
         "accounting-audit": "The platform productises bank compliance and operational controls; control-testing and process-mapping experience transfers directly (risk roles recur).",
@@ -126,14 +422,27 @@
     {
       "id": "upguard",
       "name": "UpGuard",
-      "sector": { "en": "Cybersecurity · Third-Party Risk", "zh": "网络安全 · 第三方风险" },
+      "tier": "verified",
+      "sector": {
+        "en": "Cybersecurity · Third-Party Risk",
+        "zh": "网络安全 · 第三方风险"
+      },
       "tagline": "Cyber-risk posture and third-party risk management (TPRM) SaaS — vendor security ratings, questionnaires and attack-surface monitoring.",
       "sydney": "Careers page lists offices in Austin, Sydney and Hobart; multiple roles list Sydney as a primary location.",
       "traction": "2,000+ paying customers (company-reported); case studies with First State Super (CPS 234) and Chemist Warehouse (company-reported); named a Leader in the 2026 IDC MarketScape for TPRM (third-party).",
       "funding": "US$75M Series C (Feb 2026) led by Springcoast; launched Risk Automations (Mar 2026).",
       "hiring": "Sydney/remote-AU roles cycle on the official Ashby board; GRC and implementation roles have recurred.",
-      "links": { "website": "https://www.upguard.com", "careers": "https://jobs.ashbyhq.com/upguard" },
-      "fields": { "cybersecurity": 3, "accounting-audit": 3, "computer-science": 2, "information-systems": 2, "data-science": 1 },
+      "links": {
+        "website": "https://www.upguard.com",
+        "careers": "https://jobs.ashbyhq.com/upguard"
+      },
+      "fields": {
+        "cybersecurity": 3,
+        "accounting-audit": 3,
+        "computer-science": 2,
+        "information-systems": 2,
+        "data-science": 1
+      },
       "notes": {
         "cybersecurity": "Core domain — security analysis, assessments and research.",
         "accounting-audit": "Vendor risk assessment is third-party control assessment productised; ITGC/GRC experience maps to GRC and implementation roles that recur on its board.",
@@ -144,14 +453,27 @@
     {
       "id": "aigentsphere",
       "name": "Aigentsphere",
-      "sector": { "en": "AI Governance · Agent Infrastructure", "zh": "AI 治理 · Agent 基础设施" },
+      "tier": "verified",
+      "sector": {
+        "en": "AI Governance · Agent Infrastructure",
+        "zh": "AI 治理 · Agent 基础设施"
+      },
       "tagline": "Enterprise AI-agent governance: agent registry, policy enforcement, audit trails and LLM-as-Judge appraisal, with policy templates for SOX, ISO 42001, NIST AI RMF and the EU AI Act (company-described).",
       "sydney": "Sydney company per investor and press coverage (no address published on site).",
       "traction": "Early stage; unnamed enterprise pilots (company-reported).",
       "funding": "A$4M seed (Apr 2026) led by Main Sequence, earmarked for engineering hires and AU/US expansion.",
       "hiring": "No careers page — the About page invites direct email (info@aigentsphere.com).",
-      "links": { "website": "https://aigentsphere.com", "careers": "https://aigentsphere.com/about" },
-      "fields": { "ai-ml": 3, "accounting-audit": 3, "computer-science": 3, "law": 2, "cybersecurity": 1 },
+      "links": {
+        "website": "https://aigentsphere.com",
+        "careers": "https://aigentsphere.com/about"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "accounting-audit": 3,
+        "computer-science": 3,
+        "law": 2,
+        "cybersecurity": 1
+      },
       "notes": {
         "ai-ml": "The product is agent governance and evaluation — applied LLM work end to end.",
         "accounting-audit": "Audit trails and SOX/ISO 42001 policy templates are the product; audit and controls backgrounds speak its language.",
@@ -162,14 +484,26 @@
     {
       "id": "checkbox",
       "name": "Checkbox",
-      "sector": { "en": "LegalTech · Workflow Automation", "zh": "法律科技 · 流程自动化" },
+      "tier": "verified",
+      "sector": {
+        "en": "LegalTech · Workflow Automation",
+        "zh": "法律科技 · 流程自动化"
+      },
       "tagline": "'Legal Front Door' — AI agents and no-code workflow automation that triage and resolve routine legal and compliance requests.",
       "sydney": "HQ at 24 Campbell St, Sydney; Sydney engineering roles on the official Ashby board (senior-level at verification).",
       "traction": "Hitachi case study reports 83% of routine legal-compliance requests automated (company-published).",
       "funding": "US$23M Series A (Jan 2026) led by Touring Capital, with Peak XV.",
       "hiring": "Sydney engineering roles were Staff/Principal-level at verification; junior openings may follow the Series A.",
-      "links": { "website": "https://www.checkbox.ai", "careers": "https://jobs.ashbyhq.com/Checkbox-AI" },
-      "fields": { "law": 3, "accounting-audit": 2, "computer-science": 2, "business": 2 },
+      "links": {
+        "website": "https://www.checkbox.ai",
+        "careers": "https://jobs.ashbyhq.com/Checkbox-AI"
+      },
+      "fields": {
+        "law": 3,
+        "accounting-audit": 2,
+        "computer-science": 2,
+        "business": 2
+      },
       "notes": {
         "law": "Legal-request triage is the product; legal-operations knowledge is core.",
         "accounting-audit": "Compliance-request automation is GRC automation — control and process backgrounds apply.",
@@ -180,14 +514,27 @@
     {
       "id": "harrison-ai",
       "name": "Harrison.ai",
-      "sector": { "en": "HealthTech · Clinical AI", "zh": "医疗科技 · 临床 AI" },
+      "tier": "verified",
+      "sector": {
+        "en": "HealthTech · Clinical AI",
+        "zh": "医疗科技 · 临床 AI"
+      },
       "tagline": "Clinical AI for radiology and pathology; released a radiology foundation model in Nov 2026.",
       "sydney": "HQ at Level P, 24 Campbell St, Sydney (site footer; Sydney openings when hiring).",
       "traction": "1,000+ healthcare sites and 45+ NHS trusts (company-reported); ninth FDA clearance in Mar 2026 and an Apollo Radiology partnership (third-party coverage). Note: the FDA rejected part of an exemption application in Apr 2026 (public record).",
       "funding": null,
       "hiring": "Regulatory Affairs, Clinical Evaluation and Graduate SWE roles have all appeared within the past year — watch the Ashby board.",
-      "links": { "website": "https://harrison.ai", "careers": "https://jobs.ashbyhq.com/Harrison.ai" },
-      "fields": { "medicine-health": 3, "ai-ml": 3, "computer-science": 2, "data-science": 2, "law": 1 },
+      "links": {
+        "website": "https://harrison.ai",
+        "careers": "https://jobs.ashbyhq.com/Harrison.ai"
+      },
+      "fields": {
+        "medicine-health": 3,
+        "ai-ml": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "law": 1
+      },
       "notes": {
         "medicine-health": "Clinical validation, regulatory affairs and quality roles need health-sciences backgrounds (TGA/FDA pathways).",
         "ai-ml": "Foundation-model and applied-ML work on medical imaging.",
@@ -198,14 +545,27 @@
     {
       "id": "relevance-ai",
       "name": "Relevance AI",
-      "sector": { "en": "AI Agents · Platform", "zh": "AI Agent · 平台" },
+      "tier": "verified",
+      "sector": {
+        "en": "AI Agents · Platform",
+        "zh": "AI Agent · 平台"
+      },
       "tagline": "Low-code platform for building and operating teams of AI agents (an 'AI workforce').",
       "sydney": "Team split across Sydney (Surry Hills), San Francisco and Barcelona; the only open role at verification was Sydney-based.",
       "traction": "Customers named in company PR with quotes: Canva, Confluent, Autodesk, AVEVA, Secure Code Warrior; third-party coverage adds Activision and SafetyCulture.",
       "funding": "US$24M Series B (May 2025) led by Bessemer; launched Invent 2.0 (Sep 2026).",
       "hiring": "A recent JD explicitly stated willingness to sponsor visas for overseas engineers — rare among Sydney startups (official Ashby board).",
-      "links": { "website": "https://relevanceai.com", "careers": "https://jobs.ashbyhq.com/relevanceai" },
-      "fields": { "ai-ml": 3, "computer-science": 3, "data-science": 2, "business": 1, "marketing": 1 },
+      "links": {
+        "website": "https://relevanceai.com",
+        "careers": "https://jobs.ashbyhq.com/relevanceai"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "computer-science": 3,
+        "data-science": 2,
+        "business": 1,
+        "marketing": 1
+      },
       "notes": {
         "ai-ml": "Agent orchestration, evaluation and tooling are the product.",
         "computer-science": "Platform engineering; a recent JD stated willingness to sponsor engineer visas.",
@@ -215,14 +575,27 @@
     {
       "id": "vanta",
       "name": "Vanta (Sydney office)",
-      "sector": { "en": "GRC · Compliance Automation", "zh": "GRC · 合规自动化" },
+      "tier": "verified",
+      "sector": {
+        "en": "GRC · Compliance Automation",
+        "zh": "GRC · 合规自动化"
+      },
       "tagline": "Trust-management platform automating SOC 2, ISO 27001 and other security-compliance programs (US company with a Sydney office).",
       "sydney": "Careers page lists a Sydney office; a Sydney customer-success role required 3 days/week in office.",
       "traction": "~US$300M ARR and 16,000+ customers (third-party: Fortune, Apr 2026); launched an Australian data centre with CPS 234 / Essential Eight support (Oct 2024).",
       "funding": "US$150M Series D (Jul 2025) at a US$4.15B valuation.",
       "hiring": "Sydney GRC SME / Solutions Engineer roles cycle — recently closed at verification; watch the official Ashby board for reopenings.",
-      "links": { "website": "https://www.vanta.com", "careers": "https://jobs.ashbyhq.com/vanta" },
-      "fields": { "accounting-audit": 3, "cybersecurity": 2, "information-systems": 2, "computer-science": 2, "business": 1 },
+      "links": {
+        "website": "https://www.vanta.com",
+        "careers": "https://jobs.ashbyhq.com/vanta"
+      },
+      "fields": {
+        "accounting-audit": 3,
+        "cybersecurity": 2,
+        "information-systems": 2,
+        "computer-science": 2,
+        "business": 1
+      },
       "notes": {
         "accounting-audit": "SOC 2 / ISO 27001 automation is productised control testing; GRC SME and Solutions Engineer families map directly.",
         "cybersecurity": "Security-compliance domain knowledge underpins most customer-facing technical roles.",
@@ -233,14 +606,27 @@
     {
       "id": "mitti",
       "name": "Mitti (formerly SafetyCulture)",
-      "sector": { "en": "Operations Tech · InsurTech", "zh": "运营科技 · 保险科技" },
+      "tier": "verified",
+      "sector": {
+        "en": "Operations Tech · InsurTech",
+        "zh": "运营科技 · 保险科技"
+      },
       "tagline": "Frontline operations platform (inspections, audits, training — formerly iAuditor) plus an insurance JV with QBE; rebranded from SafetyCulture in Aug 2026.",
       "sydney": "Surry Hills HQ; careers moved to mitti.com/jobs after the rebrand.",
       "traction": "Long-established platform with global customers 'from warehouses to NASCAR' (company-reported); unicorn-valued scale-up.",
       "funding": null,
       "hiring": "Caution: early-careers programs have historically required full Australian working rights (student visas not eligible); the 2027 graduate intake had not opened at verification.",
-      "links": { "website": "https://mitti.com", "careers": "https://mitti.com/jobs" },
-      "fields": { "business": 2, "data-science": 2, "computer-science": 2, "accounting-audit": 2, "finance": 1 },
+      "links": {
+        "website": "https://mitti.com",
+        "careers": "https://mitti.com/jobs"
+      },
+      "fields": {
+        "business": 2,
+        "data-science": 2,
+        "computer-science": 2,
+        "accounting-audit": 2,
+        "finance": 1
+      },
       "notes": {
         "business": "Operations-heavy product and go-to-market teams; graduate programs have been a regular feature.",
         "data-science": "Inspection and operations data at scale.",
@@ -251,14 +637,26 @@
     {
       "id": "secure-code-warrior",
       "name": "Secure Code Warrior",
-      "sector": { "en": "Cybersecurity · AI Code Governance", "zh": "网络安全 · AI 代码治理" },
+      "tier": "verified",
+      "sector": {
+        "en": "Cybersecurity · AI Code Governance",
+        "zh": "网络安全 · AI 代码治理"
+      },
       "tagline": "Developer secure-coding training, expanding into AI software governance — Trust Agent: AI tracks AI impact at commit level, shadow-AI visibility and policy enforcement.",
       "sydney": "Sydney-founded; Mar 2026 press release datelined Sydney/Boston/London; 200+ staff across 8 locations.",
       "traction": "Named customer of Relevance AI (public reference); Trust Agent: AI launched Mar 2026; Adaptive Learning shown at the Gartner Security Summit, Jun 2026 (third-party coverage).",
       "funding": null,
       "hiring": "0 Australian openings at verification — watch the official Lever board for AU hiring to resume.",
-      "links": { "website": "https://www.securecodewarrior.com", "careers": "https://jobs.lever.co/securecodewarrior" },
-      "fields": { "cybersecurity": 3, "computer-science": 3, "accounting-audit": 2, "ai-ml": 2 },
+      "links": {
+        "website": "https://www.securecodewarrior.com",
+        "careers": "https://jobs.lever.co/securecodewarrior"
+      },
+      "fields": {
+        "cybersecurity": 3,
+        "computer-science": 3,
+        "accounting-audit": 2,
+        "ai-ml": 2
+      },
       "notes": {
         "cybersecurity": "Secure coding and application security are the core domain.",
         "computer-science": "Developer-facing product engineering.",
@@ -269,14 +667,27 @@
     {
       "id": "arctic-intelligence",
       "name": "Arctic Intelligence",
-      "sector": { "en": "RegTech · Financial Crime / AML", "zh": "监管科技 · 金融犯罪 / 反洗钱" },
+      "tier": "verified",
+      "sector": {
+        "en": "RegTech · Financial Crime / AML",
+        "zh": "监管科技 · 金融犯罪 / 反洗钱"
+      },
       "tagline": "SaaS for enterprise financial-crime and AML/CTF risk assessments.",
       "sydney": "Suite 17, Level 10, 343 George St, Sydney (careers page); small team of roughly 20.",
       "traction": "Logo wall includes First Sentier, Suncorp, Bendigo Bank, ICBC and Entain (company-reported, not independently verified).",
       "funding": "No public funding news in the past 12 months; the growth driver is Australia's AML Tranche 2 reform bringing new sectors under regulation from 1 July 2026.",
       "hiring": "Very low hiring cadence (one 5+ yrs full-stack role at verification); no ATS — applications by email. A small team can mean room to pitch a tailored role.",
-      "links": { "website": "https://arctic-intelligence.com", "careers": "https://arctic-intelligence.com/careers" },
-      "fields": { "accounting-audit": 3, "finance": 3, "law": 2, "data-science": 1, "business": 1 },
+      "links": {
+        "website": "https://arctic-intelligence.com",
+        "careers": "https://arctic-intelligence.com/careers"
+      },
+      "fields": {
+        "accounting-audit": 3,
+        "finance": 3,
+        "law": 2,
+        "data-science": 1,
+        "business": 1
+      },
       "notes": {
         "accounting-audit": "AML risk-assessment methodology is structurally the same as audit risk assessment.",
         "finance": "Financial-crime compliance sits inside banking and finance domain knowledge.",
@@ -286,14 +697,26 @@
     {
       "id": "kasada",
       "name": "Kasada",
-      "sector": { "en": "Cybersecurity · Bot Mitigation", "zh": "网络安全 · 反机器人" },
+      "tier": "verified",
+      "sector": {
+        "en": "Cybersecurity · Bot Mitigation",
+        "zh": "网络安全 · 反机器人"
+      },
       "tagline": "Anti-bot and online-fraud platform, plus AI Agent Trust for securing agentic commerce (launched Jan 2026).",
       "sydney": "HQ Sydney per About page (hubs in New York, Boston, Melbourne and San Francisco).",
       "traction": "Vercel BotID partnership reaching 8M+ developers (company-reported).",
       "funding": "US$20M round led by EQT (reported Dec 2025 / Feb 2026 — dates differ across sources).",
       "hiring": "Only one 5+ yrs solutions-engineering role at verification; fraud/trust analytics roles have existed before and hiring may resume post-raise.",
-      "links": { "website": "https://www.kasada.io", "careers": "https://www.kasada.io/careers/" },
-      "fields": { "cybersecurity": 3, "computer-science": 2, "data-science": 2, "ai-ml": 1 },
+      "links": {
+        "website": "https://www.kasada.io",
+        "careers": "https://www.kasada.io/careers/"
+      },
+      "fields": {
+        "cybersecurity": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "ai-ml": 1
+      },
       "notes": {
         "cybersecurity": "Adversarial bot detection and online-fraud defence.",
         "computer-science": "Platform and edge engineering.",
@@ -303,14 +726,26 @@
     {
       "id": "vexev",
       "name": "Vexev",
-      "sector": { "en": "MedTech · Robotics", "zh": "医疗科技 · 机器人" },
+      "tier": "watchlist",
+      "sector": {
+        "en": "MedTech · Robotics",
+        "zh": "医疗科技 · 机器人"
+      },
       "tagline": "AI robotics for vascular ultrasound imaging.",
       "sydney": "Sydney company; runs 'The Maverick Program' for current university students (posted Nov 2026).",
       "traction": "Listed on Blackbird's portfolio job board.",
       "funding": null,
       "hiring": "The Maverick Program targets current Sydney students — compensation undisclosed, confirm before applying.",
-      "links": { "website": "https://vexev.com", "careers": "https://vexev.com/work-with-us" },
-      "fields": { "engineering": 3, "medicine-health": 2, "ai-ml": 2, "computer-science": 1 },
+      "links": {
+        "website": "https://vexev.com",
+        "careers": "https://vexev.com/work-with-us"
+      },
+      "fields": {
+        "engineering": 3,
+        "medicine-health": 2,
+        "ai-ml": 2,
+        "computer-science": 1
+      },
       "notes": {
         "engineering": "Robotics, mechatronics and hardware-adjacent engineering is the core.",
         "medicine-health": "Medical-imaging domain and clinical context.",
@@ -320,19 +755,2417 @@
     {
       "id": "gridsight",
       "name": "Gridsight",
-      "sector": { "en": "Climate · Energy Analytics", "zh": "气候 · 电网数据分析" },
+      "tier": "verified",
+      "sector": {
+        "en": "Climate · Energy Analytics",
+        "zh": "气候 · 电网数据分析"
+      },
       "tagline": "Machine learning for electricity grids — helping utilities analyse and operate distribution networks.",
       "sydney": "Sydney/Melbourne roles on its official Rippling ATS.",
       "traction": "US$26M Series B company (per press coverage of the round).",
       "funding": "US$26M Series B.",
       "hiring": "Customer-facing engineering roles (e.g. Customer Success Engineer) open at verification on the official Rippling board.",
-      "links": { "website": "https://www.gridsight.com", "careers": "https://ats.rippling.com/gridsight/jobs" },
-      "fields": { "engineering": 2, "data-science": 2, "computer-science": 2, "ai-ml": 2, "business": 1 },
+      "links": {
+        "website": "https://www.gridsight.com",
+        "careers": "https://ats.rippling.com/gridsight/jobs"
+      },
+      "fields": {
+        "engineering": 2,
+        "data-science": 2,
+        "computer-science": 2,
+        "ai-ml": 2,
+        "business": 1,
+        "environment-sustainability": 2
+      },
       "notes": {
         "engineering": "Electrical and energy engineering domain knowledge.",
         "data-science": "Grid data analytics is the product.",
         "computer-science": "Platform engineering.",
-        "ai-ml": "Applied ML on grid data."
+        "ai-ml": "Applied ML on grid data.",
+        "environment-sustainability": "Electricity-grid analytics sits at the centre of the energy transition."
+      }
+    },
+    {
+      "id": "lorikeet",
+      "name": "Lorikeet",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Customer Experience",
+        "zh": "AI · 客户体验"
+      },
+      "tagline": "AI customer-support agents for 'high-stakes' queues — fintech, health and other regulated industries.",
+      "sydney": "Sydney HQ with a growing local team alongside US expansion (press coverage).",
+      "traction": "Customers named in press include Airwallex, Linktree and Eucalyptus; reported as the first company since Canva to raise early rounds from Blackbird, Square Peg and Airtree (press coverage).",
+      "funding": "US$35M Series A (Aug 2025) led by QED Investors, after a US$5M seed (Oct 2024, Square Peg) and an A$9M top-up (Feb 2025, Blackbird).",
+      "hiring": "Founder's Office generalist roles open periodically (last one closed Aug 2026); watch the careers page.",
+      "links": {
+        "website": "https://lorikeetcx.ai",
+        "careers": "https://lorikeetcx.ai/careers"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "computer-science": 2,
+        "business": 2,
+        "accounting-audit": 1
+      },
+      "notes": {
+        "ai-ml": "Applied LLM agents for complex support workflows are the product.",
+        "computer-science": "Sydney product engineering scaling post-Series A.",
+        "business": "Founder's Office generalist roles recur — operations and strategy for non-engineering backgrounds."
+      }
+    },
+    {
+      "id": "bluenexus",
+      "name": "BlueNexus",
+      "tier": "verified",
+      "sector": {
+        "en": "AI Agents · No-Code Platform",
+        "zh": "AI Agent · 无代码平台"
+      },
+      "tagline": "No-code platform for building and managing AI agents — a plain-language builder wizard instead of months-long build cycles (company-described).",
+      "sydney": "Sydney company (funding press coverage); founded 2025, team under 10.",
+      "traction": "Early stage; SOC 2 certification underway, targeting regulated verticals (company-reported).",
+      "funding": "A$2M seed (Jul 2026) led by M31 Capital, with Antler, Eastend Ventures and inSilico One.",
+      "hiring": "No careers page at verification — very small team; a direct note may be the only channel.",
+      "links": {
+        "website": "https://bluenexus.ai",
+        "careers": "https://bluenexus.ai"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "computer-science": 2,
+        "business": 1
+      },
+      "notes": {
+        "ai-ml": "Agent building and management is the product.",
+        "computer-science": "Platform and connector engineering as the product rolls out."
+      }
+    },
+    {
+      "id": "plerion",
+      "name": "Plerion",
+      "tier": "watchlist",
+      "sector": {
+        "en": "Cybersecurity · Cloud Security",
+        "zh": "网络安全 · 云安全"
+      },
+      "tagline": "Cloud-native application protection platform (CNAPP) — security posture across cloud accounts and workloads.",
+      "sydney": "Sydney company (careers page; applications via email).",
+      "traction": "Active technical blog through Oct 2026 (company-published).",
+      "funding": "No funding disclosed since 2023.",
+      "hiring": "0 open roles at verification; applications invited via careers@plerion.com.",
+      "links": {
+        "website": "https://plerion.com",
+        "careers": "https://plerion.com/company/careers"
+      },
+      "fields": {
+        "cybersecurity": 3,
+        "computer-science": 2,
+        "accounting-audit": 1
+      },
+      "notes": {
+        "cybersecurity": "Cloud security posture is the product.",
+        "computer-science": "Cloud-platform engineering."
+      }
+    },
+    {
+      "id": "pathzero",
+      "name": "Pathzero",
+      "tier": "watchlist",
+      "sector": {
+        "en": "Climate · Carbon Accounting",
+        "zh": "气候 · 碳核算"
+      },
+      "tagline": "Carbon accounting and climate data for private-markets investors.",
+      "sydney": "Sydney company.",
+      "traction": "Two data-provider partnerships announced in 2026 (company-announced).",
+      "funding": "No new funding disclosed in roughly four years.",
+      "hiring": "0 open roles at verification; openings appear on their LinkedIn jobs page.",
+      "links": {
+        "website": "https://www.pathzero.com",
+        "careers": "https://www.linkedin.com/company/pathzero/jobs/"
+      },
+      "fields": {
+        "environment-sustainability": 3,
+        "finance": 2,
+        "accounting-audit": 2,
+        "data-science": 1
+      },
+      "notes": {
+        "environment-sustainability": "Carbon accounting and climate data are the product.",
+        "finance": "Private-markets investors are the customer base.",
+        "accounting-audit": "Carbon accounting methodology mirrors financial accounting and assurance."
+      }
+    },
+    {
+      "id": "inventia-life-science",
+      "name": "Inventia Life Science",
+      "tier": "verified",
+      "sector": {
+        "en": "Biotech · 3D Cell Bioprinting",
+        "zh": "生物科技 · 3D细胞生物打印"
+      },
+      "tagline": "RASTRUM and RASTRUM Allegro drop-on-demand 3D cell bioprinting platforms for reproducible 3D cell models — a synthetic, animal-free alternative to Matrigel.",
+      "sydney": "Sydney HQ — site structured data lists Sydney NSW; investor/press profiles give an Alexandria, NSW base; Sydney roles posted via lead investor Blackbird's job board in 2026.",
+      "traction": "Serves Australia, the US and Europe with the RASTRUM platform (company-reported); US market launch at Series B covered by BusinessWire and BioSpace (Dec 2021).",
+      "funding": "US$25M (~A$35M) Series B (Dec 2021) led by Blackbird Ventures, with Skip Capital participating.",
+      "hiring": "No open roles on its Blackbird job board today; Sydney software and field-service engineering roles were posted during 2025–26 and recur — older listings direct interest to careers@inventia.life.",
+      "links": {
+        "website": "https://inventialifescience.com",
+        "careers": "https://jobs.blackbird.vc/companies/inventia-life-2"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "engineering": 2,
+        "computer-science": 2,
+        "medicine-health": 1,
+        "data-science": 1,
+        "business": 1
+      },
+      "notes": {
+        "science-biotech": "Cell biology and synthetic PEG-hydrogel chemistry for 3D cell models are the core product science.",
+        "engineering": "The RASTRUM instrument is drop-on-demand hardware — fluidics, mechatronics and field-service engineering roles follow.",
+        "computer-science": "Recurring Sydney software engineering roles (Lead/Senior full-stack) on the Blackbird job board in 2025–26."
+      }
+    },
+    {
+      "id": "xylo-bio",
+      "name": "Xylo Bio (formerly Psylo)",
+      "tier": "verified",
+      "sector": {
+        "en": "Biotech · Neurotherapeutics",
+        "zh": "生物科技 · 神经治疗药物"
+      },
+      "tagline": "Non-hallucinogenic neuroplastogens for psychiatric and neurological disorders (lead compound XYL-1001), combining neuroscience with computational drug discovery.",
+      "sydney": "Restructured as a US Delaware company (Psylo Inc. dBA Xylo Bio) but retains its Sydney lab at UNSW — the only role open on its careers page today is Sydney (UNSW)-based.",
+      "traction": "Lead neuroplastogen XYL-1001 advancing toward clinical trials (company-reported); earlier research engagements with CSIRO (2022) and a University of Sydney partnership (2024) per their announcements.",
+      "funding": "US$8M Series Seed first close (Jun 2024) led by Tenmile, with Palo Santo, Focalpoint Ventures, Mystic Ventures and Gaingels; prior A$5M seed (2022).",
+      "hiring": "One open role today: Chemistry Research Assistant, Sydney (UNSW), via a Notion job page; US leadership roles (e.g. VP R&D, SF/Boulder) advertised through its newsletter in 2026.",
+      "links": {
+        "website": "https://xylo.bio",
+        "careers": "https://xylo.bio/careers"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "medicine-health": 2,
+        "ai-ml": 2,
+        "data-science": 1
+      },
+      "notes": {
+        "science-biotech": "Medicinal chemistry for novel neuroplastogens is the product; the current Sydney opening is a chemistry research assistant.",
+        "medicine-health": "Psychiatric/neurological drug development heading into IND-enabling and clinical work.",
+        "ai-ml": "Computational drug discovery is a stated pillar of the platform."
+      }
+    },
+    {
+      "id": "number-8-bio",
+      "name": "Number 8 Bio",
+      "tier": "verified",
+      "sector": {
+        "en": "Biotech · Livestock Methane Reduction",
+        "zh": "生物科技 · 畜牧甲烷减排"
+      },
+      "tagline": "Synthetic-biology methane reduction for grazing livestock — the Vantage slow-release rumen bolus, with trials reporting up to 90% enteric methane reduction.",
+      "sydney": "Sydney-based, UNSW-linked synthetic biology startup per press (Startup Daily, SmartCompany, Capital Brief) and the UNSW investment portfolio page.",
+      "traction": "20+ trials completed or underway and a waitlist it says covers ~2M head of livestock (company-reported); won the 2026 DFI Sustainability Innovation Challenge, announced by DFI Retail Group and The Mills Fabrica.",
+      "funding": "A$11M Series A (Nov 2025) led by Icehouse Ventures with Main Sequence follow-on; A$7M seed (Sep 2024) backed by Main Sequence and Breakthrough Victoria.",
+      "hiring": "No careers page or advertised roles today (/careers redirects to the homepage); enquiries via the site's contact page.",
+      "links": {
+        "website": "https://number8.bio",
+        "careers": "https://number8.bio/contact"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "environment-sustainability": 3,
+        "business": 1,
+        "engineering": 1
+      },
+      "notes": {
+        "science-biotech": "Synthetic biology and rumen fermentation science to cut enteric methane are the core of the product.",
+        "environment-sustainability": "Livestock methane abatement is the entire value proposition, including planned NZ/EU regulatory expansion."
+      }
+    },
+    {
+      "id": "levur",
+      "name": "Levur",
+      "tier": "verified",
+      "sector": {
+        "en": "Biotech · Precision Fermentation",
+        "zh": "生物科技 · 精密发酵"
+      },
+      "tagline": "Engineered-yeast precision fermentation producing nature-identical oils as palm-oil alternatives — near-term targets include MCT oil for cosmetics and OPO for infant formula.",
+      "sydney": "Sydney — incubated at Macquarie University's Australian Genome Foundry per press and university coverage; Australian .com.au site, no street address published.",
+      "traction": "Pre-revenue (company-reported, 2025); won the A$100,000 KPMG Nature Positive Challenge and joined the 2024 SparkLabs Cultiv8 accelerator (press coverage).",
+      "funding": "A$1.2M pre-seed (announced May 2025) led by Main Sequence and GrainCorp Ventures, with SparkLabs Cultiv8 and UNSW Founders participating.",
+      "hiring": "No careers page or advertised roles; a very small founder-led team — contact via the website.",
+      "links": {
+        "website": "https://levur.com.au",
+        "careers": "https://levur.com.au"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "environment-sustainability": 2,
+        "engineering": 1,
+        "business": 1
+      },
+      "notes": {
+        "science-biotech": "Genetically engineered yeast strains that ferment target oils are the product.",
+        "environment-sustainability": "Positioned as a sustainable replacement for palm oil and its derivatives."
+      }
+    },
+    {
+      "id": "entozyme",
+      "name": "EntoZyme",
+      "tier": "watchlist",
+      "sector": {
+        "en": "Biotech · Insect Synthetic Biology",
+        "zh": "生物科技 · 昆虫合成生物学"
+      },
+      "tagline": "Genetically engineered black soldier flies that turn organic waste into feed protein, industrial enzymes and fertiliser.",
+      "sydney": "Spin-out (Feb 2024) from Macquarie University in Sydney; founding team sits in the Maselko animal synthetic biology lab at Macquarie per university press — no separate address published.",
+      "traction": "Peer-reviewed proof-of-concept from the founding team in Communications Biology (2024); no products on market, customers or metrics disclosed — website newsletter form still unconfigured.",
+      "funding": null,
+      "hiring": "No careers page or advertised roles; site navigation offers only The Science, Team, Publications & News and Contact.",
+      "links": {
+        "website": "https://entozyme.com",
+        "careers": "https://entozyme.com"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "environment-sustainability": 2,
+        "engineering": 1,
+        "business": 1
+      },
+      "notes": {
+        "science-biotech": "Genetic engineering of black soldier flies for biomanufacturing is the entire technology.",
+        "environment-sustainability": "Waste valorisation and landfill diversion are the stated mission."
+      }
+    },
+    {
+      "id": "v2food",
+      "name": "v2food",
+      "tier": "verified",
+      "sector": {
+        "en": "FoodTech · Plant Protein",
+        "zh": "食品科技 · 植物蛋白"
+      },
+      "tagline": "Plant-based protein company now selling B2B 'enhanced protein' ingredients (Protein Boost, Fibre Boost, Meals Boost) and v2Replimeat shelf-stable mince.",
+      "sydney": "Sydney HQ per 2020–22 press coverage of its raises (Startup Daily, AgFunder); Australian entity v2 Food Pty Limited, with its production facility in Wodonga, VIC — no address shown on the current site.",
+      "traction": "Backed by Temasek, Sequoia Capital China, Main Sequence, Horizons Ventures and Astanor (site/press); v2Replimeat 'proven in market' in Ghana, Nigeria and the Philippines (company-reported).",
+      "funding": "A$77M Series B (Oct 2020) with Temasek, Sequoia Capital China, Main Sequence and others; subsequent A$72M Series B+ led by Astanor Ventures took the total to ~A$185M (press).",
+      "hiring": "No careers link anywhere on the site today; any roles would surface via its LinkedIn page.",
+      "links": {
+        "website": "https://v2food.com",
+        "careers": "https://www.linkedin.com/company/v2food/jobs/"
+      },
+      "fields": {
+        "science-biotech": 2,
+        "engineering": 2,
+        "business": 2,
+        "environment-sustainability": 2,
+        "marketing": 1
+      },
+      "notes": {
+        "science-biotech": "Food science and protein R&D underpin the ingredient range.",
+        "engineering": "Food process and manufacturing engineering (Wodonga production facility, ingredient lines).",
+        "business": "The pivot to B2B ingredients makes partnerships, operations and market development the growth engine.",
+        "environment-sustainability": "The protein-transition and sustainability thesis is central to the company and its investors."
+      }
+    },
+    {
+      "id": "coviu",
+      "name": "Coviu",
+      "tier": "verified",
+      "sector": {
+        "en": "HealthTech · Telehealth",
+        "zh": "健康科技 · 远程医疗"
+      },
+      "tagline": "Telehealth platform for clinicians — video and phone consults, virtual waiting rooms, digital assessments, payments and AI-generated clinical notes.",
+      "sydney": "Sydney-founded CSIRO Data61 spin-out (2018); press and directories list a Sydney base, though the team now advertises roles as 'Remote | Australia' and no office address appears on the site.",
+      "traction": "100,000+ practitioners and 12M+ consultations delivered (company-reported); 4.9 rating on Capterra (third-party review site); Australian-hosted data aligned to the Australian Privacy Principles.",
+      "funding": "Reported A$6M raise (Dec 2020) per Startup Daily (CB Insights records US$4.46M Series A); spun out of CSIRO's Data61 in 2018 with ~A$1M from Main Sequence.",
+      "hiring": "One open role today: Full Stack Software Engineer (Remote, Australia), applications via LinkedIn; general expressions of interest accepted.",
+      "links": {
+        "website": "https://www.coviu.com",
+        "careers": "https://www.coviu.com/en-au/company/careers"
+      },
+      "fields": {
+        "computer-science": 3,
+        "medicine-health": 2,
+        "ai-ml": 2,
+        "design": 1,
+        "business": 1
+      },
+      "notes": {
+        "computer-science": "The core product is a real-time video telehealth platform; today's only opening is a full-stack engineer.",
+        "medicine-health": "Clinical workflows and allied-health digital assessments are the product domain.",
+        "ai-ml": "AI-generated clinical notes are now built into the platform."
+      }
+    },
+    {
+      "id": "prospection",
+      "name": "Prospection",
+      "tier": "verified",
+      "sector": {
+        "en": "HealthTech · Real-World Data",
+        "zh": "健康科技 · 真实世界数据"
+      },
+      "tagline": "Patient-centric real-world data intelligence for pharma — maps patient journeys and anticipates treatment decisions (Prospection Insight, Journey, ProGPT, Predict).",
+      "sydney": "Head office in the Sydney Technology Hub near Central station, stated on its own careers page; founded out of Sydney's Cicada Innovations (2012); second office near Tokyo station.",
+      "traction": "'Trusted by top pharmaceutical companies' with logos including AbbVie, AstraZeneca, Pfizer, J&J and GSK (company site); 80B clinical events and 500M patient journeys (company-reported); ISO/IEC 27001:2022 certified.",
+      "funding": "A$45M (~US$33M) Series B (Sep 2021) led by Ellerston Capital's JAADE fund with Main Sequence and Horizons Ventures; Novotech made a minority investment (Jan 2022).",
+      "hiring": "Careers page (BambooHR-powered) states 'We currently have no open positions' today.",
+      "links": {
+        "website": "https://www.prospection.com",
+        "careers": "https://www.prospection.com/work-with-us/"
+      },
+      "fields": {
+        "data-science": 3,
+        "medicine-health": 2,
+        "computer-science": 2,
+        "ai-ml": 2,
+        "information-systems": 1,
+        "accounting-audit": 1
+      },
+      "notes": {
+        "data-science": "Longitudinal analytics over billions of clinical events is the product itself.",
+        "medicine-health": "Pharmacoepidemiology and clinical domain expertise are needed to model patient journeys.",
+        "computer-science": "Platform engineering behind the Insight/Journey/Predict products.",
+        "ai-ml": "ProGPT and Predict are AI/ML products on top of the data platform."
+      }
+    },
+    {
+      "id": "pending-ai",
+      "name": "Pending AI",
+      "tier": "watchlist",
+      "sector": {
+        "en": "AI · Drug Discovery",
+        "zh": "AI · 药物研发"
+      },
+      "tagline": "Drug-discovery platform combining quantum-mechanics modelling with generative AI — hit identification across trillion-scale virtual libraries, retrosynthesis and RL-based lead optimisation.",
+      "sydney": "Sydney office listed on its own site: Pending AI Pty Ltd, Level 31, 52 Martin Place, Sydney NSW 2000 (plus Pending AI Inc., 1 Broadway, Cambridge MA).",
+      "traction": "Says it is 'actively partnering with pharmaceutical companies for asset co-development' but names none (company-reported); models trained on 138M compounds and 21M reactions (company-reported); no disclosed funding or customers found — watchlist despite operating since ~2018.",
+      "funding": null,
+      "hiring": "No careers page and no advertised roles; contact via the website.",
+      "links": {
+        "website": "https://pending.ai",
+        "careers": "https://pending.ai/about-us"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "science-biotech": 2,
+        "computer-science": 2,
+        "data-science": 2,
+        "medicine-health": 1
+      },
+      "notes": {
+        "ai-ml": "Generative AI and reinforcement learning for molecule design and retrosynthesis are the platform.",
+        "science-biotech": "Quantum/computational chemistry and medicinal chemistry are core to the science.",
+        "computer-science": "Software engineering for trillion-scale compound library search and federated training.",
+        "data-science": "Federated datasets of millions of compounds, reactions and proteins drive the models."
+      }
+    },
+    {
+      "id": "xoma-labs",
+      "name": "Xoma Labs",
+      "tier": "verified",
+      "sector": {
+        "en": "MedTech · Wearables",
+        "zh": "医疗科技 · 可穿戴设备"
+      },
+      "tagline": "Needle-free, consumable-free continuous glucose-monitoring ring (investigational) using multi-signal sensing and a patent-pending, clinician-trained AI model.",
+      "sydney": "Site states 'Based in Sydney' with Sydney, Australia in the footer; Diabetes Australia's media release (19 Aug 2026) covers the Sydney company's national award win.",
+      "traction": "Won Diabetes Australia's Grand Innovation Challenge (first prize valued at A$200,000, Aug 2026), with a pivotal trial earmarked for Jan 2027 (Diabetes Australia); 'proven in humans' is company-reported; device not FDA-cleared or ARTG-listed and not for sale.",
+      "funding": null,
+      "hiring": "No careers page or advertised roles; the site's contact form invites investors, partners and research participants.",
+      "links": {
+        "website": "https://xomalabs.com",
+        "careers": "https://xomalabs.com"
+      },
+      "fields": {
+        "medicine-health": 3,
+        "engineering": 3,
+        "ai-ml": 2,
+        "data-science": 1,
+        "science-biotech": 1
+      },
+      "notes": {
+        "medicine-health": "Clinical validation and the regulatory pathway for an investigational glucose-monitoring device are the critical path.",
+        "engineering": "Multi-sensor hardware in a ring form factor is the product.",
+        "ai-ml": "A clinician-trained AI method converts physiological signals into glucose estimates."
+      }
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "tier": "verified",
+      "sector": {
+        "en": "Design · Creative Software",
+        "zh": "设计 · 创意软件"
+      },
+      "tagline": "Visual communication platform — drag-and-drop design, docs, websites and AI-assisted creative tools for teams and consumers.",
+      "sydney": "Sydney HQ in Surry Hills — careers site acknowledges 'the land our offices are on in Surry Hills, Sydney'; Australia is its top hiring location (checked today).",
+      "traction": "Community has created over 40 billion designs (company-reported); Aug 2025 employee share sale at a US$42B valuation was oversubscribed (Bloomberg Law, Fortune).",
+      "funding": "Privately held; employee secondary share sale launched Aug 2025 at a US$42B valuation (Bloomberg Law); earlier secondaries reported at US$32B (Oct 2024) and US$25B (May 2024).",
+      "hiring": "Actively hiring: 10 open roles in Australia today across engineering, product, design, sales and operations; careers site has a dedicated Early Careers section.",
+      "links": {
+        "website": "https://www.canva.com",
+        "careers": "https://lifeatcanva.com/en/"
+      },
+      "fields": {
+        "design": 3,
+        "computer-science": 3,
+        "marketing": 2,
+        "ai-ml": 2,
+        "business": 2,
+        "data-science": 1,
+        "psychology-hr": 1
+      },
+      "notes": {
+        "design": "A design platform is the product — product/brand/UX design roles are core hires.",
+        "computer-science": "Large Sydney-based engineering organisation; Engineering is the first team listed on the careers site.",
+        "marketing": "Marketing is a standing hiring team for a global consumer/prosumer brand.",
+        "ai-ml": "AI-assisted creative features (e.g. Magic Studio) are a major, growing product area.",
+        "business": "Operations, Finance and Sales & Success are recurring Sydney hiring teams."
+      }
+    },
+    {
+      "id": "immutable",
+      "name": "Immutable",
+      "tier": "verified",
+      "sector": {
+        "en": "Web3 · Gaming",
+        "zh": "Web3 · 游戏"
+      },
+      "tagline": "Web3 gaming platform — Immutable Passport player accounts, chain infrastructure, and attribution/growth tools for game studios.",
+      "sydney": "Sydney office with hybrid roles (careers page: 'Come into the Sydney office any 3 days a week'); 3 of 4 current openings are Sydney-based (Lever board, checked today).",
+      "traction": "Valued at US$2.5B at Series C, with backers including Temasek, Tencent and Animoca Brands (The Block/CoinDesk, Mar 2022).",
+      "funding": "US$200M Series C (Mar 2022) led by Temasek at a US$2.5B valuation.",
+      "hiring": "4 open roles on Lever today, 3 hybrid in Sydney (Growth Strategy Lead, Engineering Manager, Senior Security Engineer); no graduate program listed.",
+      "links": {
+        "website": "https://www.immutable.com",
+        "careers": "https://jobs.lever.co/immutable"
+      },
+      "fields": {
+        "computer-science": 3,
+        "cybersecurity": 2,
+        "data-science": 2,
+        "finance": 2,
+        "marketing": 1,
+        "ai-ml": 1
+      },
+      "notes": {
+        "computer-science": "Blockchain/platform engineering is the product; an Engineering Manager role is open in Sydney today.",
+        "cybersecurity": "Product security is a hiring area — Senior Security Engineer (Product Security) open in Sydney today.",
+        "data-science": "Attribution & Measurement and conversion-funnel analytics products are data-heavy.",
+        "finance": "On-chain assets and token economies make financial/crypto-economic literacy a recurring need."
+      }
+    },
+    {
+      "id": "indebted",
+      "name": "InDebted",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Fintech (Collections)",
+        "zh": "AI · 金融科技（催收）"
+      },
+      "tagline": "AI-powered consumer debt collection — first- and third-party collections, compliance tooling ('Comply') and an AI voice agent.",
+      "sydney": "Founded in Sydney in 2016; site footer lists Level 14/333 Kent St, Sydney NSW 2000; 2 of 7 current openings are Sydney hybrid (checked today).",
+      "traction": "Operates across the US, UK/Europe and Australia; Sep 2024 Series C valued the company above A$350M (Business News Australia).",
+      "funding": "A$60M Series C (Sep 2024) led by AirTree at a valuation above A$350M (~A$10M of the round was secondary sales).",
+      "hiring": "7 open roles today — mostly US-remote (enterprise sales, risk & compliance, collections) plus 2 Sydney hybrid roles (Customer Account Manager; EA/Office Manager); no graduate program.",
+      "links": {
+        "website": "https://www.indebted.co",
+        "careers": "https://www.indebted.co/careers"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "computer-science": 2,
+        "finance": 2,
+        "accounting-audit": 2,
+        "data-science": 2,
+        "business": 1
+      },
+      "notes": {
+        "ai-ml": "AI-driven contact optimisation and an AI voice agent are the core product.",
+        "computer-science": "Product engineering for the collections platform is the build engine.",
+        "finance": "Consumer credit and receivables domain knowledge underpins the product and client base.",
+        "accounting-audit": "Regulated collections means standing risk/compliance work — a Head of Risk & Compliance role is open today.",
+        "data-science": "Collections performance optimisation is a data problem at the heart of the pitch."
+      }
+    },
+    {
+      "id": "pet-circle",
+      "name": "Pet Circle",
+      "tier": "verified",
+      "sector": {
+        "en": "E-commerce · Pet Care",
+        "zh": "电商 · 宠物用品"
+      },
+      "tagline": "Online pet supplies retailer — food and products on auto-delivery, own-brand ranges and growing pet-care services.",
+      "sydney": "Sydney head office (current job ads cite the Sydney CBD/Wynyard head office; SEEK profile lists Alexandria) plus an Eastern Creek fulfilment centre; 3 of 7 current openings are Sydney-based.",
+      "traction": "Retained its ~US$1B 'unicorn' valuation after a 2023 top-up round (Forbes Australia); describes a 500+ team across AU, NZ and the Philippines (company-reported).",
+      "funding": "US$125M Series C (Dec 2021) co-led by Prysm Capital and TDM Growth Partners at US$1B post-money; further US$75M from Prysm (Jul 2023).",
+      "hiring": "7 roles on the Teamtailor board today — mostly warehouse operations (Eastern Creek, Melbourne, Brisbane) plus a Sydney-office Growth Marketing Manager; no graduate program listed.",
+      "links": {
+        "website": "https://www.petcircle.com.au",
+        "careers": "https://petcircle.com.au/careers"
+      },
+      "fields": {
+        "business": 3,
+        "marketing": 2,
+        "computer-science": 2,
+        "data-science": 2,
+        "medicine-health": 1,
+        "design": 1
+      },
+      "notes": {
+        "business": "Retail operations, category management and supply chain are the core of the business — most current roles are ops.",
+        "marketing": "Growth and brand marketing roles recur (Growth Marketing Manager open in Sydney today).",
+        "computer-science": "The e-commerce platform and logistics systems are built in-house (engineering leadership roles advertised in 2025).",
+        "data-science": "Personalisation, demand forecasting and merchandising analytics underpin online retail at this scale."
+      }
+    },
+    {
+      "id": "athena",
+      "name": "Athena",
+      "tier": "verified",
+      "sector": {
+        "en": "Fintech · Home Loans",
+        "zh": "金融科技 · 房贷"
+      },
+      "tagline": "Digital home-loan lender — refinancing and purchase loans (Straight Up, Power Up, Classic) plus white-label lending funded for partners like Mortgage Choice.",
+      "sydney": "Sydney HQ — CB Insights lists 347 Kent St, Sydney; the site carries a Gadigal/Eora acknowledgement; its single current opening is Sydney-based.",
+      "traction": "~A$7.5B in settled loans reported by Nov 2024 and the Athena-funded Mortgage Choice Freedom book passed A$3B in Mar 2026 (Broker News/Broker Daily); REA Group took a 19.9% stake in Sep 2024 (trade press).",
+      "funding": "A$90M Series D (May 2021); investors across rounds include Square Peg, AirTree, AustralianSuper, Hostplus, Macquarie and Salesforce Ventures (no single Series D lead clearly reported).",
+      "hiring": "1 open role today (Software Engineer, Sydney) on its BambooHR board; no graduate program listed.",
+      "links": {
+        "website": "https://www.athena.com.au",
+        "careers": "https://athena.bamboohr.com/jobs"
+      },
+      "fields": {
+        "finance": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "accounting-audit": 2,
+        "marketing": 1,
+        "business": 1
+      },
+      "notes": {
+        "finance": "Mortgage lending, funding and securitisation are the business itself.",
+        "computer-science": "Digital-first lending platform built in-house; the one open role today is a Sydney software engineer.",
+        "data-science": "Credit decisioning and pricing analytics are core to a branchless lender.",
+        "accounting-audit": "Credit risk, responsible-lending compliance and audit are standing functions in a regulated non-bank lender."
+      }
+    },
+    {
+      "id": "brighte",
+      "name": "Brighte",
+      "tier": "verified",
+      "sector": {
+        "en": "Fintech · Clean Energy",
+        "zh": "金融科技 · 清洁能源"
+      },
+      "tagline": "Finance for solar, batteries and energy-efficient home upgrades, including the NSW Government-funded 0%-interest Home Energy Saver loan.",
+      "sydney": "Sydney-based: the site acknowledges the Gadigal of the Eora Nation as custodians of the land 'on which Brighte's office stands', and CB Insights/LinkedIn list Sydney NSW as HQ.",
+      "traction": "Delivers the NSW Government-funded Home Energy Saver 0% loan (site, checked today); ~A$145M equity plus ~A$500M in debt facilities reported around the 2020 raise (press).",
+      "funding": "A$100M round (announced Dec 2020/Jan 2021) led by Grok Ventures, with AirTree, Qualgro and Skip Capital participating.",
+      "hiring": "4 roles on the site careers page today (Customer Success Manager, Senior DevOps Engineer, Web & Digital Design Specialist, Senior Collections Specialist); its Lever board is currently empty; no graduate program.",
+      "links": {
+        "website": "https://brighte.com.au",
+        "careers": "https://brighte.com.au/careers"
+      },
+      "fields": {
+        "finance": 3,
+        "computer-science": 2,
+        "environment-sustainability": 2,
+        "accounting-audit": 2,
+        "design": 1,
+        "business": 1
+      },
+      "notes": {
+        "finance": "Consumer lending for home energy upgrades is the product.",
+        "computer-science": "Platform and payments engineering roles recur (Senior DevOps Engineer open today).",
+        "environment-sustainability": "The entire lending book targets residential electrification and energy efficiency, including government energy programs.",
+        "accounting-audit": "Credit operations, collections and compliance are standing roles (Senior Collections Specialist open today; Senior Credit Operations Manager advertised recently)."
+      }
+    },
+    {
+      "id": "grow-inc",
+      "name": "GROW Inc",
+      "tier": "verified",
+      "sector": {
+        "en": "Fintech · Superannuation Infrastructure",
+        "zh": "金融科技 · 养老金基础设施"
+      },
+      "tagline": "Superannuation and managed-fund administration built on distributed ledger technology (DLTA platform), with member and admin portals plus transition services.",
+      "sydney": "Sydney-headquartered fintech per press and registry profiles (Lawyers Weekly, KWM; listings cite 66 King St / 99 Elizabeth St, Sydney); the company describes itself as remote-first on its careers page.",
+      "traction": "Appointed to provide fund administration in Australia for Vanguard (press); ASX Limited is a strategic investor.",
+      "funding": "A$25M Series B (2021) led by AirTree Ventures with a strategic investment from ASX Limited; ~A$17M previously raised under the earlier GROW Super brand (press).",
+      "hiring": "No open positions listed on the careers page today; remote-first ('hires the best people where they are') with periodic in-person 'Power Surges'.",
+      "links": {
+        "website": "https://www.grow.inc",
+        "careers": "https://www.grow.inc/company/careers"
+      },
+      "fields": {
+        "computer-science": 3,
+        "finance": 2,
+        "information-systems": 2,
+        "accounting-audit": 2,
+        "business": 1
+      },
+      "notes": {
+        "computer-science": "A DLT-based registry/administration platform is the product being engineered.",
+        "finance": "Superannuation and managed funds are the domain — fund operations knowledge is built into every product line.",
+        "information-systems": "Client transitions and implementations onto DLTA are a named service line (BA/implementation work).",
+        "accounting-audit": "Fund administration carries unit-pricing, reconciliation and compliance obligations central to the service."
+      }
+    },
+    {
+      "id": "expert360",
+      "name": "Expert360",
+      "tier": "verified",
+      "sector": {
+        "en": "Marketplace · Professional Services",
+        "zh": "平台 · 专业服务"
+      },
+      "tagline": "Talent marketplace connecting ANZ organisations with vetted independent consultants, fractional executives, interim talent and managed service pods.",
+      "sydney": "Sydney HQ stated on its own careers page — current role is based at 'Expert360 HQ, Sydney, 4 Martin Place' (checked today).",
+      "traction": "3,500+ clients, a 40,000+ vetted expert network and 'over half of the ASX 200' as users (company-reported); client testimonials include Visa AP and Chatime AU.",
+      "funding": "A$13M Series B (Jul 2017) led by AirTree Ventures; ~A$21M total reported across rounds.",
+      "hiring": "1 open role today (HR Practice Sales Director — Sydney, min 3 days onsite); no graduate program listed.",
+      "links": {
+        "website": "https://expert360.com",
+        "careers": "https://expert360.com/company/careers"
+      },
+      "fields": {
+        "business": 3,
+        "computer-science": 2,
+        "psychology-hr": 2,
+        "finance": 1,
+        "marketing": 1
+      },
+      "notes": {
+        "business": "A consulting/talent marketplace lives on commercial operations — sales, account and practice management are the recurring hires.",
+        "computer-science": "The matching platform and TalentOS product require an in-house engineering team.",
+        "psychology-hr": "Talent vetting, workforce solutions and an HR practice (sales director role open today) make HR expertise a product area."
+      }
+    },
+    {
+      "id": "qwilr",
+      "name": "Qwilr",
+      "tier": "verified",
+      "sector": {
+        "en": "SaaS · Sales Tech",
+        "zh": "SaaS · 销售科技"
+      },
+      "tagline": "Interactive web-based sales proposals and quotes with e-signatures, payments (QwilrPay), buyer analytics and CRM integrations.",
+      "sydney": "Sydney-based: its jobs page lists the open role as 'Sydney, New South Wales (Remote)' and offers Sydney co-working as a perk; press consistently describes it as a Sydney startup (TechCrunch, Startup Daily).",
+      "traction": "5,000+ customers (company-reported); site logos include Thomson Reuters, Drata, Meltwater, SiteMinder, SafetyCulture and Morningstar.",
+      "funding": "US$7.25M Series A led by AirTree Ventures (reported 2019–2020; CB Insights dates it May 2020); earlier ~A$2.1M in seed funding including Point Nine Capital.",
+      "hiring": "1 open role today (Senior Product Manager — Sydney/remote, via BambooHR); no graduate program listed.",
+      "links": {
+        "website": "https://qwilr.com",
+        "careers": "https://qwilr.com/jobs/"
+      },
+      "fields": {
+        "computer-science": 3,
+        "design": 2,
+        "marketing": 2,
+        "business": 1
+      },
+      "notes": {
+        "computer-science": "A web-document editor, analytics and payments product is an engineering-led build.",
+        "design": "Beautifully designed, web-native documents are the product's differentiator — design sensibility runs through product roles.",
+        "marketing": "The product serves sales and marketing teams, and go-to-market roles recur in a PLG SaaS."
+      }
+    },
+    {
+      "id": "eucalyptus",
+      "name": "Eucalyptus",
+      "tier": "verified",
+      "sector": {
+        "en": "HealthTech · Telehealth",
+        "zh": "健康科技 · 远程医疗"
+      },
+      "tagline": "Builds and operates digital healthcare clinics — Juniper (medical weight management), Pilot (men's health), Kin (reproductive health) and Software (skincare) — across AU, UK, Germany and Japan.",
+      "sydney": "Careers page describes a 'bustling HQ in Sydney' (offices also in London, Berlin, Tokyo, Manila); 4 of the first 10 open roles are Sydney-based (checked today).",
+      "traction": "Juniper has treated 200,000 Australian women and Pilot over 100,000 men, with 400+ staff globally (company-reported).",
+      "funding": "A$60M Series C (Jan 2022) led by BOND; prior A$30M Series B led by NewView Capital (2021).",
+      "hiring": "10+ open roles today across Sydney, Berlin, London and Manila — growth/marketing, clinical operations, and a Senior Manager, ML Engineering in Sydney; no graduate program listed.",
+      "links": {
+        "website": "https://www.eucalyptus.health",
+        "careers": "https://www.eucalyptus.health/careers"
+      },
+      "fields": {
+        "medicine-health": 3,
+        "marketing": 2,
+        "ai-ml": 2,
+        "computer-science": 2,
+        "data-science": 2,
+        "business": 1,
+        "design": 1
+      },
+      "notes": {
+        "medicine-health": "Telehealth clinics with prescribers, nurses and pharmacists are the product — clinical roles are hired continuously.",
+        "marketing": "Consumer brand growth is the engine; multiple growth-marketing roles open in Sydney today.",
+        "ai-ml": "Building out ML — Senior Manager, ML Engineering open in Sydney today.",
+        "computer-science": "In-house engineering builds the clinic platforms across four brands and five markets.",
+        "data-science": "A dedicated Data & Analytics function supports growth and clinical operations."
+      }
+    },
+    {
+      "id": "me-and-u",
+      "name": "me&u",
+      "tier": "verified",
+      "sector": {
+        "en": "Hospitality Tech · Ordering & Payments",
+        "zh": "餐饮科技 · 点餐支付"
+      },
+      "tagline": "At-table mobile ordering, payments, CRM and loyalty for hospitality venues (formerly Mr Yum), with Voice AI and POS integrations.",
+      "sydney": "Sydney office listed on the careers page (alongside Melbourne, London and Austin); formed via the Nov 2023 merger of Sydney-founded me&u and Mr Yum.",
+      "traction": "6,000+ locations and 28M+ users (company-reported); processes over 1 million orders a week per OpenTable's acquisition announcement (Nov 2026); customers include Merivale, Australian Venue Co and Solotel.",
+      "funding": "Mr Yum raised a US$65M Series A (Nov 2021) led by Tiger Global; me&u–Mr Yum merger completed Nov 2023; OpenTable (Booking Holdings) announced a proposed acquisition on 24 Nov 2026 — reportedly ~$450M, a figure not confirmed by the companies — expected to close H1 2027.",
+      "hiring": "Careers page is live but shows no current openings ('No open roles match that right now'); job board hosted on HiBob; hiring may be paused pending the OpenTable deal.",
+      "links": {
+        "website": "https://www.meandu.com",
+        "careers": "https://www.meandu.com/careers"
+      },
+      "fields": {
+        "computer-science": 3,
+        "business": 2,
+        "marketing": 2,
+        "design": 1,
+        "ai-ml": 1,
+        "data-science": 1
+      },
+      "notes": {
+        "computer-science": "Ordering, payments and POS-integration engineering is the product.",
+        "business": "Hospitality partnerships, venue onboarding and account management are recurring commercial roles.",
+        "marketing": "A consumer-facing dining brand plus venue-side CRM/loyalty products keep marketing central."
+      }
+    },
+    {
+      "id": "freelancer",
+      "name": "Freelancer",
+      "tier": "verified",
+      "sector": {
+        "en": "Marketplace · Freelancing",
+        "zh": "平台 · 自由职业"
+      },
+      "tagline": "Global freelancing and crowdsourcing marketplace — projects, contests, enterprise talent programs and developer APIs.",
+      "sydney": "Sydney HQ (Wikipedia and job listings cite Level 20, 680 George St; registered office Level 37, 225 George St, Sydney); ASX-listed Australian company.",
+      "traction": "Describes its marketplace as 'the primary source of income for millions of people around the world' (company-reported); operating since 2009 and publicly listed since 2013.",
+      "funding": "ASX-listed (ticker FLN) since 15 Nov 2013; IPO raised A$15M at A$0.50/share; also quoted on US OTC markets (FRLCY).",
+      "hiring": "Careers page says it is 'constantly hiring' across global offices, but the vacancies widget failed to load when checked today ('Unable to fetch vacancies') — check the page directly; no graduate program listed.",
+      "links": {
+        "website": "https://www.freelancer.com",
+        "careers": "https://www.freelancer.com/careers"
+      },
+      "fields": {
+        "computer-science": 3,
+        "business": 2,
+        "marketing": 2,
+        "data-science": 1,
+        "design": 1
+      },
+      "notes": {
+        "computer-science": "A large-scale marketplace platform with public APIs is the core engineering product.",
+        "business": "Enterprise talent programs and marketplace operations are standing commercial functions.",
+        "marketing": "Two-sided global marketplace growth depends on continuous performance and brand marketing."
+      }
+    },
+    {
+      "id": "q-ctrl",
+      "name": "Q-CTRL",
+      "tier": "verified",
+      "sector": {
+        "en": "Quantum · Infrastructure Software & Sensing",
+        "zh": "量子 · 基础设施软件与传感"
+      },
+      "tagline": "Quantum infrastructure software (Boulder Opal, Fire Opal) plus Ironstone Opal quantum sensing for GPS-free navigation.",
+      "sydney": "Sydney is the founding office among 6 global offices (company site); the majority of roles on its Lever board are Sydney-based.",
+      "traction": "Partnerships with Airbus, Lockheed Martin and IBM and 220+ staff (company-reported); reported valuation above US$1B at Series C (per press coverage incl. The Quantum Insider).",
+      "funding": "US$290M Series C (Nov 2026) led by Salesforce Ventures; company reports more than US$420M raised in total.",
+      "hiring": "Many roles open on its Lever board today, mostly in Sydney, across research science, software, hardware integration and product.",
+      "links": {
+        "website": "https://q-ctrl.com",
+        "careers": "https://jobs.lever.co/q-ctrl"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "computer-science": 3,
+        "ai-ml": 2,
+        "engineering": 2,
+        "business": 1
+      },
+      "notes": {
+        "science-biotech": "Quantum control is applied physics — the job board recurrently lists quantum research scientist roles (error correction, magnetometry, spin qubits).",
+        "computer-science": "The products are software platforms; software and cloud engineering roles are open in Sydney.",
+        "ai-ml": "Positions itself as 'AI-powered quantum infrastructure software' and pitched the Series C on quantum-AI convergence.",
+        "engineering": "Hardware integration engineer and technician roles support the Ironstone Opal quantum-sensing hardware line."
+      }
+    },
+    {
+      "id": "diraq",
+      "name": "Diraq",
+      "tier": "verified",
+      "sector": {
+        "en": "Quantum Computing · Silicon Spin Qubits",
+        "zh": "量子计算 · 硅自旋量子比特"
+      },
+      "tagline": "Utility-scale quantum computers built from spin qubits in modified silicon transistors on standard 300mm CMOS processes.",
+      "sydney": "Sydney-based UNSW Sydney spinout (spun out 2022; 'Sydney-based' per Built In, Feb 2026); its own site lists only Australia and US locations without naming a city.",
+      "traction": "Peer-reviewed results incl. two-qubit gate fidelities above 99% on industrial 300mm processes in Nature-family journals (company-reported); equity backing from Australia's NRFC.",
+      "funding": "A$20M equity investment from Australia's National Reconstruction Fund Corporation (Feb 2026); extended Series A totalling ~US$75M (2022–2025) per company statements, investors incl. Main Sequence and Quantonation.",
+      "hiring": "Hires via its HiBob board; 2026 postings (seen on job aggregators) included Sydney-based IT, security, fabrication and quantum software roles.",
+      "links": {
+        "website": "https://diraq.com",
+        "careers": "https://diraq-2022.careers.hibob.com/jobs"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "engineering": 3,
+        "computer-science": 2,
+        "business": 1,
+        "law": 1
+      },
+      "notes": {
+        "science-biotech": "Spin-qubit device physics is the core IP — quantum device research and characterisation roles recur.",
+        "engineering": "It builds hardware in silicon: fabrication, IC test and cryogenic/electrical engineering roles deliver the roadmap.",
+        "computer-science": "Quantum software engineer and IT/security roles appear in 2026 postings alongside control-stack development."
+      }
+    },
+    {
+      "id": "deteqt",
+      "name": "Deteqt",
+      "tier": "verified",
+      "sector": {
+        "en": "Quantum Sensing · Navigation & Detection",
+        "zh": "量子传感 · 导航与探测"
+      },
+      "tagline": "Chip-scale diamond-on-silicon quantum vector magnetometers for GPS-denied navigation, mineral exploration and anomaly detection.",
+      "sydney": "University of Sydney Nano Institute spinout; all listed roles are in Darlington NSW (inner Sydney, beside USYD); Forbes Australia calls it a Sydney startup.",
+      "traction": "Sensors in field trials with airborne and marine survey operators (company-reported); Main Sequence cited its commercial traction built in under 18 months when leading the seed (per The Quantum Insider).",
+      "funding": "A$5M seed (Apr 2026) led by Main Sequence, with ATP Fund, BOKA Capital, Beaten Zone Venture Partners, Uniseed and the University of Sydney; ~A$750K pre-seed (Mar 2025).",
+      "hiring": "Open-roles page lists a Mixed-Signal ASIC Lead (closed) plus Software, Hardware and Electrical Engineer roles marked 'coming soon' — all Darlington (Sydney) NSW.",
+      "links": {
+        "website": "https://deteqt.tech",
+        "careers": "https://deteqt.tech/open-roles"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "engineering": 3,
+        "computer-science": 2,
+        "data-science": 1,
+        "medicine-health": 1
+      },
+      "notes": {
+        "science-biotech": "Nitrogen-vacancy diamond physics is the product's foundation — physicists are the core technical hires.",
+        "engineering": "Electrical, hardware and mixed-signal ASIC roles dominate its hiring pipeline for the sensor chip.",
+        "computer-science": "A software engineer role is queued for sensor arrays, navigation and anomaly-detection pipelines."
+      }
+    },
+    {
+      "id": "morse-micro",
+      "name": "Morse Micro",
+      "tier": "verified",
+      "sector": {
+        "en": "Semiconductors · Wi-Fi HaLow IoT",
+        "zh": "半导体 · Wi-Fi HaLow 物联网芯片"
+      },
+      "tagline": "Fabless Wi-Fi HaLow (802.11ah) chips and modules for long-range, low-power IoT connectivity.",
+      "sydney": "HQ at Level 8, 10-14 Waterloo St, Surry Hills NSW (site footer); careers page photos are captioned 'Surry Hills HQ'.",
+      "traction": "Wi-Fi Alliance-approved Wi-Fi HaLow testbed vendor and CES Innovation Award winner (company-reported); total funding of ~A$290M per press (SmartCompany, Forbes Australia).",
+      "funding": "A$88M Series C (Sep 2025) led by MegaChips, incl. A$35M from the National Reconstruction Fund; earlier backers incl. Blackbird, Main Sequence and Uniseed.",
+      "hiring": "Careers page states roles are open across engineering, firmware, operations and sales (applications via an on-site CV form; no individual listings shown).",
+      "links": {
+        "website": "https://www.morsemicro.com",
+        "careers": "https://www.morsemicro.com/careers/"
+      },
+      "fields": {
+        "engineering": 3,
+        "computer-science": 2,
+        "business": 1
+      },
+      "notes": {
+        "engineering": "RF/analog and digital chip design is the product — electrical engineering is the core hire.",
+        "computer-science": "Firmware and software roles recur to ship the SDKs, network stacks and reference designs around the silicon."
+      }
+    },
+    {
+      "id": "millibeam",
+      "name": "Millibeam",
+      "tier": "verified",
+      "sector": {
+        "en": "Semiconductors · RF/mmWave & Counter-Drone",
+        "zh": "半导体 · 射频毫米波与反无人机"
+      },
+      "tagline": "Fabless RF/mmWave semiconductors, antennas and deployable systems — including the sub-1kg RAKURAI counter-UAS jammer.",
+      "sydney": "Site lists Sydney, Australia HQ with office at Suite 145, 4 Cornwallis St, Eveleigh NSW 2015 (contact page); a Melbourne engineering team also grew after Breakthrough Victoria's 2024 investment (per Startup Daily).",
+      "traction": "Winner at Land Forces 2026 Innovation Pitchfest and engaged with LAND 156 and ASCA Mission Syracuse counter-drone programs (company-reported); ~A$4.6M in federal grants per Startup Daily.",
+      "funding": "A$750K seed (Apr 2022) from Main Sequence and Archangel; A$3M from Breakthrough Victoria (Jul 2024); ~A$4.6M in Commonwealth grants incl. the Industry Growth Program (per Startup Daily).",
+      "hiring": "No careers page or open roles listed on the site today — approach via the contact page.",
+      "links": {
+        "website": "https://www.millibeam.com",
+        "careers": "https://www.millibeam.com/contact"
+      },
+      "fields": {
+        "engineering": 3,
+        "computer-science": 2,
+        "science-biotech": 1
+      },
+      "notes": {
+        "engineering": "RF/mmWave chip, antenna and radio-architecture design is the entire product line.",
+        "computer-science": "Software-defined radio control and embedded systems underpin its beamforming chipsets and the RAKURAI system."
+      }
+    },
+    {
+      "id": "quasar-satellite-technologies",
+      "name": "Quasar Satellite Technologies",
+      "tier": "verified",
+      "sector": {
+        "en": "Space · Multibeam Ground Stations",
+        "zh": "航天 · 多波束卫星地面站"
+      },
+      "tagline": "CSIRO-spinout multibeam phased-array ground stations (now branded QSAT) that let one antenna serve many satellites at once, offered as a service.",
+      "sydney": "Sydney CSIRO spinout: press places it in Marsfield, Sydney (per Breaking Defense) and launch backing came via the NSW Chief Scientist's office — though the current qsat.au site lists no address.",
+      "traction": "A$5.3M Defence Innovation Hub contract (per Defence Connect); launched a space-domain-awareness service billed as a world first in Dec 2023 (company announcement).",
+      "funding": "A$12M launch package (May 2021) from CSIRO, Main Sequence, Vocus, Fleet Space and partners; A$6M pre-Series A (Mar 2023, per Startup Daily).",
+      "hiring": "No open roles today — the careers page says 'No roles at the moment, come back later!'",
+      "links": {
+        "website": "https://qsat.au",
+        "careers": "https://qsat.au/careers"
+      },
+      "fields": {
+        "engineering": 3,
+        "computer-science": 2,
+        "science-biotech": 1
+      },
+      "notes": {
+        "engineering": "Phased-array RF and antenna engineering, inherited from CSIRO radio astronomy, is the core build.",
+        "computer-science": "The ground station is software-defined, with dynamic configuration and automated tasking as headline features."
+      }
+    },
+    {
+      "id": "arlula",
+      "name": "Arlula",
+      "tier": "verified",
+      "sector": {
+        "en": "Space · Earth Observation Data Infrastructure",
+        "zh": "航天 · 对地观测数据基础设施"
+      },
+      "tagline": "Geostack: API-first infrastructure for discovering, tasking, selling and delivering Earth-observation imagery across satellite operators.",
+      "sydney": "Head office at Level 2, 477 Pitt St, Haymarket NSW 2000 (site footer); all three open roles are Sydney-based.",
+      "traction": "Backed by Lockheed Martin Ventures in 2023 (per Space Connect); its March 2026 raise was reported as oversubscribed (per Spatial Source).",
+      "funding": "A$2.2M seed (May 2023) led by Main Sequence; A$3.4M round (Mar 2026) led by Paspalis Capital, with Main Sequence, Startmate and Moonshot.",
+      "hiring": "Three Sydney roles open today: Senior Back End Software Engineer (NV1 clearance, hybrid) plus paid Software Engineering and Product Operations internships.",
+      "links": {
+        "website": "https://arlula.com",
+        "careers": "https://arlula.com/careers"
+      },
+      "fields": {
+        "computer-science": 3,
+        "data-science": 2,
+        "information-systems": 1,
+        "business": 1
+      },
+      "notes": {
+        "computer-science": "The product is an API/software infrastructure layer; backend engineering roles (incl. NV1-cleared) are open in Sydney.",
+        "data-science": "Data normalisation pipelines and geospatial EO data management are core product components."
+      }
+    },
+    {
+      "id": "sundrive",
+      "name": "SunDrive",
+      "tier": "verified",
+      "sector": {
+        "en": "Clean Energy · Solar Cell Technology",
+        "zh": "清洁能源 · 太阳能电池技术"
+      },
+      "tagline": "Copper-metallised (silver-free) solar cell technology and metallisation stacks, with pilot production in southern Sydney.",
+      "sydney": "'Based in Sydney, Australia' (company site); pilot facility at Kurnell NSW, and both current Lever roles are located Sydney (Kurnell).",
+      "traction": "JV memorandum with Trinasolar for a planned 1.2GW, ~300-job module plant in NSW (Oct 2024, per PV Tech); claims world-record cell efficiency work (company-reported).",
+      "funding": "A$21M round (Oct 2022) led by CEFC's innovation fund and Main Sequence, with Blackbird and Grok Ventures; ARENA funding of up to A$25.3M announced Nov 2025 (company-reported).",
+      "hiring": "Two Sydney (Kurnell) roles on its Lever board today: Senior Manufacturing Engineer (Process, Quality & Systems) and a general Expression of Interest.",
+      "links": {
+        "website": "https://sundrivesolar.com",
+        "careers": "https://jobs.lever.co/sundrivesolar"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "engineering": 3,
+        "environment-sustainability": 2,
+        "business": 1
+      },
+      "notes": {
+        "science-biotech": "The electrochemistry and materials science of copper plating replacing silver is the core IP.",
+        "engineering": "Manufacturing and process engineering roles are what is open — scaling cell production is the job.",
+        "environment-sustainability": "Exists to cut solar's critical-materials bottleneck; ARENA and Solar Sunshot policy programs frame its growth."
+      }
+    },
+    {
+      "id": "5b",
+      "name": "5B",
+      "tier": "verified",
+      "sector": {
+        "en": "Clean Energy · Prefabricated Solar",
+        "zh": "清洁能源 · 预制化太阳能"
+      },
+      "tagline": "5B Maverick: prefabricated, rapid-deploy ground-mount solar arrays for utility-scale, mining and remote projects.",
+      "sydney": "Sydney HQ (Mascot) per ARENA/IEA documentation; three current NSW roles (two in Mascot, one 'Sydney') on its job board — the site itself lists no address.",
+      "traction": "180 project sites, 5,856 Mavericks and 256MWdc deployed globally (company-reported); named customers and partners incl. AGL, SA Water, Zenith Energy, Enel and AES projects.",
+      "funding": "A$55M Series B closed Dec 2022 with bp ventures' A$20M investment; earlier strategic backing from US utility AES (US$8.6M, 2020); multiple ARENA grants incl. A$14M for manufacturing automation.",
+      "hiring": "Eight roles open on its Employment Hero board today, three in NSW: Business Development Manager and Industrial Site Support Technician (Mascot) and Procurement Specialist (Sydney); the rest in Salisbury South SA.",
+      "links": {
+        "website": "https://5b.co",
+        "careers": "https://5b.co/company/careers"
+      },
+      "fields": {
+        "engineering": 3,
+        "environment-sustainability": 2,
+        "business": 2,
+        "built-environment": 1
+      },
+      "notes": {
+        "engineering": "Mechanical/structural design and manufacturing automation of the Maverick array is the core product work.",
+        "environment-sustainability": "Utility-scale solar deployment is the business; ARENA backs its cost-reduction roadmap.",
+        "business": "Current openings skew to business development, procurement and operations — recurring non-engineering roles."
+      }
+    },
+    {
+      "id": "breaker",
+      "name": "Breaker",
+      "tier": "verified",
+      "sector": {
+        "en": "Defence · Edge AI Autonomy",
+        "zh": "国防 · 边缘AI自主系统"
+      },
+      "tagline": "Avalon: an onboard AI agent that lets one operator command teams of drones and robots by voice over standard radios.",
+      "sydney": "Sydney NSW office listed on the site alongside Austin TX; founded in Sydney in 2023 via UNSW Founders' Defence 10X program (press); a Sydney engineering role is open today.",
+      "traction": "Avalon deployed on Rheinmetall's Boxer CRV (teaming agreement, Oct 2026) and integrated with HII's ROMULUS uncrewed vessels in 49 days (company-reported); demonstration contracts with US SOCOM and Singapore's DSTA per press.",
+      "funding": "US$6M (A$9M) seed (Feb 2026) led by Bessemer Venture Partners with Main Sequence; plus a A$1.2M Industry Growth Program grant (Jun 2026) and a A$1.7M CRC grant (Nov 2026).",
+      "hiring": "Two roles open today: Robotics Software Engineer (Sydney, NSW) and Robotics Field Applications Engineer (Austin, TX).",
+      "links": {
+        "website": "https://www.breakerindustries.com",
+        "careers": "https://www.breakerindustries.com/careers/"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "computer-science": 3,
+        "engineering": 2,
+        "business": 1
+      },
+      "notes": {
+        "ai-ml": "Onboard AI agents turning voice intent into coordinated machine action are the product itself.",
+        "computer-science": "Robotics software engineering is the open Sydney role; the platform integrates with ATAK and Lattice and runs on edge compute.",
+        "engineering": "Field applications and robotics integration work spans drones, ground vehicles and uncrewed vessels."
+      }
+    },
+    {
+      "id": "dovetail",
+      "name": "Dovetail",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Customer Intelligence",
+        "zh": "AI · 客户洞察"
+      },
+      "tagline": "Customer intelligence platform that turns user interviews, sales calls and support tickets into evidence-linked insights for product teams and AI agents.",
+      "sydney": "HQ in Surry Hills, Sydney per its own careers page; Sydney team is in-office four days a week, and 2 of the 4 roles open today are Sydney-based.",
+      "traction": "Customers named on its site include Atlassian, Canva, Okta and Itau Unibanco (company-reported); a company-commissioned Forrester TEI study claims 30 hours saved per user per week.",
+      "funding": "US$63M Series A (Jan 2022) led by Accel, valuing the company above US$700M (Business Wire).",
+      "hiring": "4 roles live today on Ashby: Security Engineering Lead and IT & Cloud Support Tech in Sydney, plus two US-remote marketing roles.",
+      "links": {
+        "website": "https://dovetail.com",
+        "careers": "https://jobs.ashbyhq.com/dovetail"
+      },
+      "fields": {
+        "computer-science": 3,
+        "ai-ml": 2,
+        "data-science": 2,
+        "design": 2,
+        "cybersecurity": 1,
+        "marketing": 1
+      },
+      "notes": {
+        "computer-science": "Core product engineering is in Sydney; today's Sydney openings are engineering/security roles.",
+        "ai-ml": "Current product direction is AI-generated insights and structured context for AI agents.",
+        "data-science": "The platform structures and analyses large volumes of qualitative and quantitative customer data.",
+        "design": "Product is built for UX researchers and designers, and design is a recurring hiring area."
+      }
+    },
+    {
+      "id": "sonder",
+      "name": "Sonder",
+      "tier": "verified",
+      "sector": {
+        "en": "HR Tech · Employee Wellbeing & Safety",
+        "zh": "人力科技 · 员工健康与安全"
+      },
+      "tagline": "24/7 employee wellbeing platform combining medical, mental-health and personal-safety support, positioned as a modern alternative to a traditional EAP.",
+      "sydney": "Australian office at 834 Elizabeth Street, Waterloo (a Sydney suburb) listed on its site; Sydney roles live on its Greenhouse board today.",
+      "traction": "Supports 1.3M+ members (company-reported); customer logos on site include Woolworths, Allianz, IAG, Mirvac and HOYTS (company-reported).",
+      "funding": "A$35M Series B (Sep 2022) led by Blackbird; A$40M round (Mar 2025) led by Blackbird and SEEK, with new investor Hostplus.",
+      "hiring": "36 roles live on Greenhouse today, mostly Responder Network roles across AU/NZ/UK; Sydney/Waterloo openings include Head of Mental Health, Head of Marketing, Support Coordinator and Teletriage Nurse.",
+      "links": {
+        "website": "https://sonder.io",
+        "careers": "https://job-boards.greenhouse.io/sonderaustralia"
+      },
+      "fields": {
+        "psychology-hr": 3,
+        "medicine-health": 2,
+        "computer-science": 2,
+        "business": 2,
+        "marketing": 1,
+        "law": 1
+      },
+      "notes": {
+        "psychology-hr": "Employee wellbeing and mental-health support is the product; a Head of Mental Health role is open in Sydney today.",
+        "medicine-health": "In-house clinical support is core — a Teletriage Nurse role is open in Sydney today.",
+        "computer-science": "Platform engineering recurs; recent Greenhouse postings include Full Stack AI Software Engineer roles.",
+        "business": "Member support, operations and the Responder Network are a steady, high-volume hiring stream."
+      }
+    },
+    {
+      "id": "whispli",
+      "name": "Whispli",
+      "tier": "verified",
+      "sector": {
+        "en": "RegTech · Speak-up & Whistleblowing Compliance",
+        "zh": "合规科技 · 举报合规平台"
+      },
+      "tagline": "Anonymous whistleblowing and case-management platform handling the full lifecycle of speak-up disclosures for global organisations.",
+      "sydney": "APAC office at 53 Walker Street, North Sydney NSW 2060 listed on its careers page; founded in Sydney in 2015 (company story and press).",
+      "traction": "350+ organisations across 60+ countries (company-reported); logos and testimonials on site include Decathlon, Vodafone, Auchan, Servier and KPMG (company-reported).",
+      "funding": "Only small early rounds publicly reported (seed of about US$2M, Dec 2018, investors incl. Blackbird, per CB Insights); AirTree announced an investment in Dec 2024, amount undisclosed.",
+      "hiring": "No open roles today — careers page says there are no job openings and invites spontaneous applications.",
+      "links": {
+        "website": "https://whispli.com",
+        "careers": "https://whispli.com/careers"
+      },
+      "fields": {
+        "accounting-audit": 3,
+        "law": 2,
+        "computer-science": 2,
+        "cybersecurity": 2,
+        "information-systems": 1,
+        "business": 1
+      },
+      "notes": {
+        "accounting-audit": "Speak-up/whistleblowing case management for compliance, risk and integrity teams is the product.",
+        "law": "Whistleblower-protection regimes (e.g. EU Whistleblowing Directive, AU Corporations Act) shape the product and its buyers.",
+        "computer-science": "Secure multi-tenant SaaS and case-management engineering is the ongoing product area.",
+        "cybersecurity": "Reporter anonymity and secure regional data hosting are the platform's core trust requirements."
+      }
+    },
+    {
+      "id": "ortto",
+      "name": "Ortto",
+      "tier": "verified",
+      "sector": {
+        "en": "MarTech · Marketing Automation & CDP",
+        "zh": "营销科技 · 营销自动化与客户数据平台"
+      },
+      "tagline": "Marketing automation, customer data platform and analytics suite (formerly Autopilot) — acquired by Canva in April 2026 and continuing to operate while feeding Canva Grow.",
+      "sydney": "Own about page: 'a global team headquartered in Sydney' at Level 3, 44 Pitt Street, Sydney NSW 2000 (plus a San Francisco office).",
+      "traction": "11,000+ customers in 190 countries (company-reported at the Canva acquisition); rated 4.4/5 on G2 and 4.6/5 on Capterra (third-party review sites).",
+      "funding": "US$35M raised across its Autopilot/Ortto history (company-reported, Mar 2023), incl. a US$12M round (2017) led by Blackbird; acquired by Canva (announced 8 Apr 2026, terms undisclosed).",
+      "hiring": "No ATS board; careers page describes a remote-first global team and points to LinkedIn for roles — expect hiring to fold into Canva post-acquisition.",
+      "links": {
+        "website": "https://ortto.com",
+        "careers": "https://ortto.com/careers/"
+      },
+      "fields": {
+        "marketing": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "design": 1,
+        "business": 1
+      },
+      "notes": {
+        "marketing": "Marketing automation and customer journeys are the product; users are marketing teams.",
+        "computer-science": "Building the automation, messaging and CDP platform is the core engineering work.",
+        "data-science": "The customer data platform and analytics products are data-modelling and reporting problems."
+      }
+    },
+    {
+      "id": "hivery",
+      "name": "HIVERY",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Retail Assortment Optimization",
+        "zh": "AI · 零售品类优化"
+      },
+      "tagline": "AI software (HIVERY Curate) using machine learning and applied mathematics to optimize store-level retail assortment and space, simulating strategy impact in minutes.",
+      "sydney": "Australian office at Level 40, 2 Park Street, Sydney NSW 2000 on its contact page; its 2022 funding release listed a Surry Hills, Sydney HQ address.",
+      "traction": "CB Insights Retail Tech 100 (2022 and 2023) and Fast Company Most Innovative Companies 2023 listings (third-party); CSIRO-linked origins; site names no current customers.",
+      "funding": "US$30M Series B (Jul 2022) led by Tiger Global, with existing investors Blackbird, AS1 Partners and OneVentures.",
+      "hiring": "No roles listed today; careers page invites CV submissions via its contact form.",
+      "links": {
+        "website": "https://hivery.com",
+        "careers": "https://hivery.com/careers/"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "data-science": 2,
+        "computer-science": 2,
+        "business": 1
+      },
+      "notes": {
+        "ai-ml": "Machine learning plus applied-math optimization of retail assortment is the product itself.",
+        "data-science": "Demand modelling, simulation and recommendation on retail transaction data is the daily work.",
+        "computer-science": "Enterprise SaaS engineering around the optimization engine is a recurring need."
+      }
+    },
+    {
+      "id": "kinde",
+      "name": "Kinde",
+      "tier": "verified",
+      "sector": {
+        "en": "DevTools · Auth, Access & Billing Infrastructure",
+        "zh": "开发者工具 · 身份验证与计费基础设施"
+      },
+      "tagline": "Developer platform bundling authentication, user/access management and billing so SaaS teams can ship product infrastructure without building it.",
+      "sydney": "Sydney-based per funding press (Business News Australia, Startup Daily); site footer shows Kinde Australia Pty Ltd; team works remote-flexible rather than from a stated office.",
+      "traction": "Trusted by 70,000+ developers (company-reported); investor Blackbird is also a disclosed customer (company case study).",
+      "funding": "A$10.6M seed (Mar 2022) led by Blackbird with Felicis Ventures; CB Insights lists a further US$2.6M seed-II (Sep 2024).",
+      "hiring": "No open roles today; careers page says none are open and invites email applications to careers@kinde.com.",
+      "links": {
+        "website": "https://kinde.com",
+        "careers": "https://kinde.com/careers/"
+      },
+      "fields": {
+        "computer-science": 3,
+        "cybersecurity": 2,
+        "information-systems": 1,
+        "business": 1
+      },
+      "notes": {
+        "computer-science": "The product is developer infrastructure — SDKs, APIs and the platform engineering behind them.",
+        "cybersecurity": "Authentication and access management are security-critical domains at the heart of the product."
+      }
+    },
+    {
+      "id": "kimia",
+      "name": "Kimia",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Chemical Industry Knowledge Platform",
+        "zh": "AI · 化工行业知识平台"
+      },
+      "tagline": "AI 'chemical intelligence' platform that turns fragmented product data, technical documents and institutional expertise in chemical companies into reliable, traceable answers for commercial teams.",
+      "sydney": "Sydney-based per 2026 funding press (Capital Brief, TechBullion, Startup Researcher); open roles are listed for Australia alongside USA and Europe.",
+      "traction": "Early enterprise users Bostik, Univar Solutions and Stahl named in funding press; its technology powers UL Prospector's AI ingredient search (ChemEurope coverage).",
+      "funding": "$7M seed (Apr 2026) led by AirTree, with Blackbird and Skip Capital participating.",
+      "hiring": "7 roles open today on its site (AI/ML and full-stack engineering, specialty-chemicals chemist, product design, marketing, customer success) across Australia, USA and Europe.",
+      "links": {
+        "website": "https://www.kimia.ai",
+        "careers": "https://www.kimia.ai/about#careers"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "computer-science": 2,
+        "science-biotech": 2,
+        "design": 2,
+        "marketing": 2,
+        "business": 1
+      },
+      "notes": {
+        "ai-ml": "An AI knowledge/answers platform over chemical-industry data is the product; a Software Engineer, AI/ML role is open today.",
+        "computer-science": "Full Stack Engineer and AI/ML engineering roles are open in Australia/USA today.",
+        "science-biotech": "Chemistry domain expertise is hired directly — a 'Chemist, Specialty Chemicals' role is open today.",
+        "design": "A Senior Product Designer role is open today alongside a brand design role.",
+        "marketing": "Founding Marketer and Brand & Marketing Designer roles are open today."
+      }
+    },
+    {
+      "id": "iceberg-quantum",
+      "name": "Iceberg Quantum",
+      "tier": "verified",
+      "sector": {
+        "en": "Quantum Computing · Fault-Tolerant Architecture",
+        "zh": "量子计算 · 容错架构"
+      },
+      "tagline": "Designs fault-tolerant quantum computing architectures built on quantum LDPC error-correcting codes to cut the physical-qubit overhead of useful quantum computers.",
+      "sydney": "Join page says the team works in person from Sydney, Berlin and San Francisco, with Sydney roles open today; founders met during PhDs at the University of Sydney (press).",
+      "traction": "Works with hardware partners PsiQuantum, Diraq and IonQ (press and partner announcements); its Pinnacle architecture preprint claims RSA-2048 factoring with under 100k physical qubits (company-reported).",
+      "funding": "$2M pre-seed (Mar 2025) led by Blackbird; $6M seed (Feb 2026) led by LocalGlobe, with DCVC also listed among investors.",
+      "hiring": "10 openings today: Member of Technical Staff roles in Fault Tolerance, Algorithms & Applications, and AI for Research in each of Sydney, Berlin and San Francisco, plus a commercial lead EOI (applications via HiBob).",
+      "links": {
+        "website": "https://www.iceberg-quantum.com",
+        "careers": "https://www.iceberg-quantum.com/join/"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "computer-science": 2,
+        "ai-ml": 2,
+        "engineering": 1
+      },
+      "notes": {
+        "science-biotech": "Quantum error correction is physics research — the core MTS roles target quantum information theory (physics PhD territory).",
+        "computer-science": "Algorithms & Applications roles and architecture/compilation software are a standing hiring track.",
+        "ai-ml": "Dedicated 'AI for Research' MTS roles are open in all three offices today."
+      }
+    },
+    {
+      "id": "marloo",
+      "name": "Marloo",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · WealthTech (Financial Advice)",
+        "zh": "AI · 财富管理科技"
+      },
+      "tagline": "AI-native assistant and CRM for financial advisers that turns meetings, emails and files into client records, advice documents and review prep.",
+      "sydney": "Careers page says the team works across London, Sydney and Wellington; 4 Sydney roles with A$ salary ranges are live on its Ashby board today.",
+      "traction": "Fortune profiled cofounders citing ~40% month-on-month growth (Aug 2026, company-reported figures); 900+ advisory firms onboarded across eight countries in 12 months (company-reported via press); 100+ firms have migrated data (company-reported).",
+      "funding": "A$4.2M pre-seed (Sep 2025) led by Blackbird; US$10M seed (Apr 2026) led by Blackbird.",
+      "hiring": "7 roles live on Ashby today — 4 in Sydney with A$ salaries (Account Executive, Enterprise Account Executive, SDR, Implementation/Paraplanning Specialist), plus Wellington founding engineer and two NYC roles.",
+      "links": {
+        "website": "https://www.marloo.com",
+        "careers": "https://jobs.ashbyhq.com/marloo"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "finance": 2,
+        "computer-science": 2,
+        "business": 2,
+        "marketing": 1
+      },
+      "notes": {
+        "ai-ml": "The product is an AI assistant that drafts advice documents and auto-fills the CRM from meetings and files.",
+        "finance": "Financial-advice domain knowledge is hired directly — an Implementation/Paraplanning Specialist role is open in Sydney today.",
+        "computer-science": "Product engineering roles recur (Founding Engineer posting live today).",
+        "business": "Sydney hiring today is mostly go-to-market: AE, Enterprise AE and SDR roles."
+      }
+    },
+    {
+      "id": "alloy-robotics",
+      "name": "Alloy Robotics",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Robotics Data Infrastructure",
+        "zh": "AI · 机器人数据基础设施"
+      },
+      "tagline": "AI agents that investigate robot-fleet failures by searching logs, telemetry and recordings, returning root-cause answers with supporting evidence.",
+      "sydney": "Founded in Sydney per Forbes Australia and IT Brief; TechCrunch reports it operates from Sydney and San Francisco. No address is published on its site (usealloy.ai).",
+      "traction": "Customers named on site include Advanced Navigation, SwarmFarm Robotics, Andromeda, DroneForge and Puralink; Advanced Navigation's claim of field-test analysis dropping from a day to under 10 minutes is company-reported.",
+      "funding": "A$4.5M pre-seed (Sep 2025) led by Blackbird, with AirTree, Skip Capital and Xtal Ventures; US$8M seed (Aug 2026) led by Square Peg at a reported US$80M valuation.",
+      "hiring": "Site says it is hiring and links to its Dover job board; the board is script-rendered, so check it directly for current roles.",
+      "links": {
+        "website": "https://usealloy.ai",
+        "careers": "https://jobs.dover.com/usealloy"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "computer-science": 2,
+        "engineering": 2,
+        "data-science": 1
+      },
+      "notes": {
+        "ai-ml": "AI agents over multimodal robot-fleet data are the product.",
+        "computer-science": "Core work is data infrastructure for logs, telemetry, video and sensor streams.",
+        "engineering": "Robotics/mechatronics domain fluency matters — customers are robot makers and operators across drones, agriculture, maritime and humanoids."
+      }
+    },
+    {
+      "id": "syenta",
+      "name": "Syenta",
+      "tier": "verified",
+      "sector": {
+        "en": "Semiconductors · Advanced Manufacturing",
+        "zh": "半导体 · 先进制造"
+      },
+      "tagline": "ANU spin-out whose Localized Electrochemical Manufacturing (LEM) process prints high-resolution chip-to-chip interconnects to ease the compute-memory bottleneck in AI hardware.",
+      "sydney": "Careers page states Syenta 'is headquartered in Sydney' with a growing Arizona presence; 14 of its 18 open roles today are Sydney on-site/hybrid.",
+      "traction": "Series A backing from Australia's National Reconstruction Fund Corporation (A$10.1M) and a Playground Global board seat for ex-Intel CEO Pat Gelsinger (third-party validation); SEMI Startups for Semiconductor Solutions semi-finalist 2025; A$4.8M Industry Growth Program grant (company-reported).",
+      "funding": "US$26M (reported locally as A$37M) Series A (Apr 2026) led by Playground Global, incl. A$10.1M from the National Reconstruction Fund Corporation, with Investible, Salus, Jelix and Wollemi participating.",
+      "hiring": "18 roles live today — 14 in Sydney (electrochemists, ultraprecision mechanical/systems/process engineers, metrology, operations, EA) and 4 in Arizona; applications via Ashby.",
+      "links": {
+        "website": "https://www.syenta.com",
+        "careers": "https://jobs.ashbyhq.com/syenta"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "engineering": 3,
+        "business": 2,
+        "computer-science": 1
+      },
+      "notes": {
+        "science-biotech": "Electrochemistry is the core technology — Staff/Senior/mid-level Electrochemist roles are all open in Sydney today.",
+        "engineering": "Ultraprecision mechanical, systems and microfabrication process engineering roles dominate the job board.",
+        "business": "Operations hiring recurs — procurement, quality and cleanroom operations coordinator roles are open in Sydney today."
+      }
+    },
+    {
+      "id": "neara",
+      "name": "Neara",
+      "tier": "verified",
+      "sector": {
+        "en": "Energy · Digital Twins",
+        "zh": "能源 · 数字孪生"
+      },
+      "tagline": "Physics-enabled digital-twin platform utilities use to model their networks, terrain and weather for resiliency, wildfire risk and grid design.",
+      "sydney": "Sydney HQ (Redfern office referenced in its own job postings); 14 Sydney roles live on its Ashby board today.",
+      "traction": "Utility customers named on site include SA Power Networks, Endeavour Energy, Essential Energy, SSEN and Xcel Energy; press (Feb 2026) reported a >A$1B 'unicorn' valuation.",
+      "funding": "A$90M Series D (Feb 2026) led by TCV at a reported >A$1B valuation; previously US$31M (A$45M) Series C (Oct 2024) led by EQT.",
+      "hiring": "46 roles live on Ashby today, 14 in Sydney — including Graduate Software Engineer, Research Scientist, and multiple ML/full-stack engineering roles.",
+      "links": {
+        "website": "https://neara.com",
+        "careers": "https://jobs.ashbyhq.com/neara"
+      },
+      "fields": {
+        "engineering": 3,
+        "computer-science": 3,
+        "ai-ml": 2,
+        "data-science": 1,
+        "environment-sustainability": 1
+      },
+      "notes": {
+        "engineering": "Structural and electrical modelling of power networks is the product; implementation engineer roles cover transmission line and structural design.",
+        "computer-science": "Large Sydney product-engineering org with a live Graduate Software Engineer role today.",
+        "ai-ml": "Multiple Sydney ML engineer and Research Scientist roles live; Series D press cites growing ML/AI engineering teams."
+      }
+    },
+    {
+      "id": "mary-technology",
+      "name": "Mary Technology",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · LegalTech",
+        "zh": "AI · 法律科技"
+      },
+      "tagline": "AI fact-management for litigation — sorts matter documents into source-linked facts, flags contradictions and builds chronologies.",
+      "sydney": "Founded in Sydney (2023); site footer lists Sydney first among Sydney, Austin and San Francisco, and press states Sydney HQ.",
+      "traction": "Firms shown on site include Clayton Utz, Maurice Blackburn, Shine Lawyers and Hall & Wilcox; 2026 press covers its US expansion.",
+      "funding": "A$7M seed (Mar 2026) led by OIF Ventures, with Sydney Angels and Empress Capital; earlier US$1.7M pre-seed (2025).",
+      "hiring": "No careers page or public ATS board found on the site today; openings surface via the company's LinkedIn page.",
+      "links": {
+        "website": "https://www.marytechnology.com",
+        "careers": "https://www.linkedin.com/company/mary-technology/jobs/"
+      },
+      "fields": {
+        "law": 3,
+        "ai-ml": 2,
+        "computer-science": 2,
+        "business": 1
+      },
+      "notes": {
+        "law": "The product serves litigation and disputes teams; legal domain knowledge drives product and customer work.",
+        "ai-ml": "LLM-based fact extraction, contradiction detection and MCP integrations (Claude, ChatGPT, Harvey) are core to the platform.",
+        "computer-science": "Post-seed product engineering build-out across Sydney and new US offices."
+      }
+    },
+    {
+      "id": "atomi",
+      "name": "Atomi",
+      "tier": "verified",
+      "sector": {
+        "en": "EdTech · School Learning",
+        "zh": "教育科技 · 中学学习"
+      },
+      "tagline": "Curriculum-aligned video lessons, interactive quizzes and AI-powered revision for high-school students, teachers and schools.",
+      "sydney": "Sydney HQ — careers page cites a 'centrally located office in Sydney, Australia'.",
+      "traction": "Over 1M students and teachers on the platform (company-reported); operates in Australia and Canada.",
+      "funding": "A$9M Series A (Dec 2021) led by OIF Ventures.",
+      "hiring": "One role live on its Lever board today: Business Development Representative (School Partnerships), Sydney or remote AU, plus an open talent community.",
+      "links": {
+        "website": "https://www.getatomi.com",
+        "careers": "https://jobs.lever.co/atomi"
+      },
+      "fields": {
+        "education": 3,
+        "design": 2,
+        "computer-science": 2,
+        "business": 2,
+        "marketing": 1
+      },
+      "notes": {
+        "education": "Curriculum-aligned school learning content is the product; teaching backgrounds map directly to content and partnerships roles.",
+        "design": "Video-first lesson design and student/teacher UX are core to the platform.",
+        "computer-science": "In-house platform engineering behind the learning product and AI feedback features.",
+        "business": "Current hiring is school-partnerships sales (BDR), a recurring non-engineering pathway."
+      }
+    },
+    {
+      "id": "earlywork",
+      "name": "Earlywork",
+      "tier": "verified",
+      "sector": {
+        "en": "Talent · Sales Training",
+        "zh": "人才 · 销售培训"
+      },
+      "tagline": "Sales training and employment pathways — a free program placing jobseekers into business/tech sales roles plus a commission-focused Sales Accelerator.",
+      "sydney": "Sydney-based — site footer states the team works 'on the country of the Gadigal people of the Eora nation in Sydney'.",
+      "traction": "3,000+ sales reps trained and 700+ jobseekers helped (company-reported); employer partner logos include BrightHR, Peninsula and eftsure.",
+      "funding": "A$1.5M seed (Nov 2023) led by No Brand, with Jelix Ventures and Archangel Ventures; A$700K pre-seed (2022) led by Square Peg.",
+      "hiring": "No internal roles advertised on the site today; the on-site 'Job Board' link is a placeholder — contact team@earlywork.co or watch LinkedIn.",
+      "links": {
+        "website": "https://www.earlywork.co",
+        "careers": "https://www.linkedin.com/company/earlyworkcareers/jobs/"
+      },
+      "fields": {
+        "business": 3,
+        "education": 2,
+        "psychology-hr": 2,
+        "marketing": 1
+      },
+      "notes": {
+        "business": "Sales careers and sales skills are the product — coaching, partnerships and operations roles dominate.",
+        "education": "Bootcamp curriculum design and training delivery are core activities.",
+        "psychology-hr": "Candidate screening, talent matching and employer placement are the other half of the business."
+      }
+    },
+    {
+      "id": "vow",
+      "name": "Vow",
+      "tier": "verified",
+      "sector": {
+        "en": "FoodTech · Cultured Meat",
+        "zh": "食品科技 · 培育肉"
+      },
+      "tagline": "Cultured-meat company growing real animal cells in tanks; sells cultivated Japanese quail under its Forged brand at restaurants.",
+      "sydney": "Sydney HQ and production — press describes its Sydney factory as the largest cultivated-meat facility in the Southern Hemisphere; sole careers listing is located Sydney.",
+      "traction": "First company to win FSANZ approval to sell cultivated meat in Australia/NZ (2025, third-party regulator), after earlier approval and launch in Singapore.",
+      "funding": "US$49.2M Series A (Nov 2022) co-led by Blackbird and Prosperity7 Ventures.",
+      "hiring": "Quiet today: one 'Expression of Interest' listing (Operations, Sydney) on its careers page; press in 2025 reported layoffs amid a tough cultivated-meat funding market.",
+      "links": {
+        "website": "https://www.eatvow.com",
+        "careers": "https://www.eatvow.com/careers"
+      },
+      "fields": {
+        "science-biotech": 3,
+        "engineering": 2,
+        "business": 1,
+        "marketing": 1
+      },
+      "notes": {
+        "science-biotech": "Cell culture and food science are the core of the product — growing meat from animal cells.",
+        "engineering": "Bioprocess and manufacturing engineering run the large-scale Sydney production facility."
+      }
+    },
+    {
+      "id": "deputy",
+      "name": "Deputy",
+      "tier": "verified",
+      "sector": {
+        "en": "SaaS · Workforce Management",
+        "zh": "SaaS · 排班与劳动力管理"
+      },
+      "tagline": "Shift-work management software — scheduling, timesheets, labor-law compliance, HR and payroll integrations for hourly workforces.",
+      "sydney": "Founded in Sydney (2008); careers page describes Sydney as its HQ ('melting pot of teams across Design, Engineering and Product'), alongside San Francisco and London offices.",
+      "traction": "Used by 390,000+ workplaces globally (company-reported); 750+ Capterra reviews at 4.6/5 (third-party review platform).",
+      "funding": "US$81M (A$111M) Series B (Nov 2018) led by IVP — reported at the time as Australia's largest Series B.",
+      "hiring": "Careers page lists Sydney HQ teams across engineering, product, design and sales, but its embedded Lever board showed no open postings today.",
+      "links": {
+        "website": "https://www.deputy.com",
+        "careers": "https://www.deputy.com/careers"
+      },
+      "fields": {
+        "computer-science": 3,
+        "ai-ml": 2,
+        "design": 2,
+        "business": 2,
+        "law": 1,
+        "psychology-hr": 1
+      },
+      "notes": {
+        "computer-science": "Sydney HQ hosts the core product engineering teams for a mature global SaaS platform.",
+        "ai-ml": "An AI agent and AI-assisted scheduling are now headline product features.",
+        "design": "Design is one of the three named Sydney HQ disciplines.",
+        "business": "Sales, customer success and core operations teams also sit in Sydney."
+      }
+    },
+    {
+      "id": "apate-ai",
+      "name": "Apate AI",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Scam Defence",
+        "zh": "AI · 反诈骗"
+      },
+      "tagline": "Conversational AI agents (voice and text) that intercept scam calls and messages, waste scammers' time and extract fraud intelligence for banks and telcos.",
+      "sydney": "Macquarie University (Sydney) spin-out; all roles on its careers page are located Sydney, Australia (hybrid).",
+      "traction": "TechCrunch (2026) reports CommBank saw a 76% drop in publicly reported scam losses and TPG Telecom has diverted ~590,000 calls to its agents; 2.5M scammer conversations (company-reported).",
+      "funding": "US$8.15M seed (reported 2026 by TechCrunch) from Lobby Capital, OIF Ventures, Investible, Concept Ventures and Baobab Ventures; lead not specified. Earlier ~A$2.5M round (2025).",
+      "hiring": "Careers page shows four Sydney hybrid roles (UX/UI Designer, Software Engineer (UX/UI), Product Manager, Growth Lead) but is marked 'no open roles at the moment' with apply links as placeholders — expressions of interest via Typeform.",
+      "links": {
+        "website": "https://apate.ai",
+        "careers": "https://www.apate.ai/careers"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "cybersecurity": 3,
+        "computer-science": 2,
+        "design": 2,
+        "data-science": 1,
+        "business": 1
+      },
+      "notes": {
+        "ai-ml": "Conversational AI voice/text agents are the product itself.",
+        "cybersecurity": "Scam disruption and fraud intelligence for banks, telcos and government is the domain.",
+        "computer-science": "Software engineering roles listed in Sydney build the agent and insights platform.",
+        "design": "UX/UI designer and UX-focused engineer are half of the currently listed roles."
+      }
+    },
+    {
+      "id": "mastt",
+      "name": "Mastt",
+      "tier": "verified",
+      "sector": {
+        "en": "ConTech · Capital Projects",
+        "zh": "建筑科技 · 基建项目管理"
+      },
+      "tagline": "Capital project and program management SaaS for construction project owners — cost, payments, risk, schedule, dashboards and an AI reporting agent.",
+      "sydney": "Careers page states the 'global HQ is located in Sydney's technology hub, Surry Hills'.",
+      "traction": "'Trusted by' logos include the Australian Department of Defence and Australian Army (site); 500+ projects worldwide reported at its 2022 raise (press).",
+      "funding": "A$9.5M Series A (Mar 2022) led by Our Innovation Fund (OIF); the deal's legal advisers reported it as A$9.4M.",
+      "hiring": "No open roles listed today — the careers page invites direct contact from candidates.",
+      "links": {
+        "website": "https://www.mastt.com",
+        "careers": "https://www.mastt.com/careers"
+      },
+      "fields": {
+        "built-environment": 3,
+        "finance": 2,
+        "computer-science": 2,
+        "ai-ml": 1,
+        "business": 1
+      },
+      "notes": {
+        "built-environment": "Construction and capital-works project delivery is the product domain — users are project owners and consultants.",
+        "finance": "Cost control, payment management and capital program finance are core modules.",
+        "computer-science": "SaaS platform and AI 'Agent' engineering is the product build."
+      }
+    },
+    {
+      "id": "amaka",
+      "name": "Amaka",
+      "tier": "verified",
+      "sector": {
+        "en": "FinTech · Accounting Automation",
+        "zh": "金融科技 · 会计自动化"
+      },
+      "tagline": "E-commerce/POS-to-accounting integrations plus AI bill automation (Amaka Bills) for Xero, QuickBooks Online, MYOB and Sage.",
+      "sydney": "Sydney listed as 'Headquarters' on its own About Us page (other offices: Wrocław, Atlanta, Clark PH); 120+ team globally.",
+      "traction": "90k+ businesses helped (company-reported); 1,400+ reviews on the Xero app store and MYOB 'premium developer partner' badge (third-party platforms).",
+      "funding": "Seed round of ~US$3.5M (Dec 2021) per CB Insights, with trackers also citing up to US$5M total and investors including OIF Ventures; no primary press announcement found, figures vary by tracker.",
+      "hiring": "10 roles live on its self-hosted jobs page today — engineering-heavy (Software Engineer, Flutter, Front End, QA, Product Analyst) plus sales, PPC/growth and talent roles; locations not stated per role.",
+      "links": {
+        "website": "https://amaka.com",
+        "careers": "https://amaka.com/jobs/"
+      },
+      "fields": {
+        "accounting-audit": 3,
+        "computer-science": 3,
+        "information-systems": 2,
+        "marketing": 2,
+        "business": 1,
+        "psychology-hr": 1
+      },
+      "notes": {
+        "accounting-audit": "Accounting integrations and automated reconciliation are the product; support staff hold Xero certifications.",
+        "computer-science": "Most live openings today are software engineering roles (full-stack, Flutter, front-end, QA).",
+        "information-systems": "Integration/BA work is explicit — a Product Analyst (Accounting Integration) role is open now.",
+        "marketing": "A PPC & Growth Specialist role is live, alongside recurring growth hiring."
+      }
+    },
+    {
+      "id": "linkby",
+      "name": "Linkby",
+      "tier": "verified",
+      "sector": {
+        "en": "AdTech · Performance PR",
+        "zh": "广告科技 · 效果公关"
+      },
+      "tagline": "CPC-based 'performance PR' marketplace connecting ecommerce brands with 400+ publishers — brands pay only when editorial coverage drives clicks.",
+      "sydney": "Founded in Sydney (2020, Linkby Pty Ltd); press describes it as a Sydney adtech startup, with teams across the US, UK and Australia.",
+      "traction": "10k+ brands and 400+ publishers on the platform (company-reported); case-study testimonials from New Balance, Anastasia Beverly Hills and Swisse.",
+      "funding": "US$15M (A$23M) Series B (Jul 2025) led by Volition Capital — its first Australian investment; earlier seed/Series A rounds backed by OIF Ventures and Perennial.",
+      "hiring": "4 roles live on its embedded Kula board today — all US/UK (engineering, marketing, sales); no Sydney openings right now.",
+      "links": {
+        "website": "https://linkby.com",
+        "careers": "https://linkby.com/careers"
+      },
+      "fields": {
+        "marketing": 3,
+        "business": 2,
+        "computer-science": 2,
+        "ai-ml": 1,
+        "design": 1
+      },
+      "notes": {
+        "marketing": "Performance marketing, PR and publisher monetisation are the product and the dominant roles.",
+        "business": "Partnerships and account management roles are the recurring hires (brand and publisher side).",
+        "computer-science": "In-house engineering builds the marketplace platform, with a senior full-stack role live now."
+      }
+    },
+    {
+      "id": "rokt",
+      "name": "Rokt",
+      "tier": "verified",
+      "sector": {
+        "en": "Ecommerce · Transaction Marketing",
+        "zh": "电商 · 交易营销"
+      },
+      "tagline": "AI 'transaction moment' platform serving relevant offers during checkout for clients like Ticketmaster, PayPal, Uber and Booking.com.",
+      "sydney": "Founded in Sydney, HQ now New York; maintains an active Sydney office in Surry Hills (listed on its careers page) that press has called its R&D hub, with one live Sydney role today.",
+      "traction": "Clients named on site include Ticketmaster, PayPal, Fanatics, Uber and Booking.com; press reported a US$3.5B valuation after a Jan 2025 secondary/tender.",
+      "funding": "US$325M Series E (Dec 2021) led by Tiger Global; Jan 2025 employee tender/secondary reported at a US$3.5B valuation.",
+      "hiring": "11 roles live on its Workable board today; one in Sydney (Strategic Account Manager, Customer Success). The paid early-career 'Rokt Residency' program is New York-based.",
+      "links": {
+        "website": "https://www.rokt.com",
+        "careers": "https://apply.workable.com/rokt/"
+      },
+      "fields": {
+        "computer-science": 3,
+        "ai-ml": 2,
+        "marketing": 2,
+        "business": 2,
+        "data-science": 1,
+        "design": 1
+      },
+      "notes": {
+        "computer-science": "Sydney has historically been Rokt's engineering/R&D base, with recurring Sydney engineering roles.",
+        "ai-ml": "The relevance platform ('Rokt Brain') is ML-driven offer targeting at transaction time.",
+        "marketing": "The product is ecommerce marketing itself — relevance, offers and ad network economics.",
+        "business": "Today's only Sydney opening is a Strategic Account Manager role; commercial roles recur locally."
+      }
+    },
+    {
+      "id": "eq8",
+      "name": "eQ8",
+      "tier": "verified",
+      "sector": {
+        "en": "HRTech · Workforce Planning",
+        "zh": "人力资源科技 · 劳动力规划"
+      },
+      "tagline": "Strategic workforce planning SaaS — scenario modelling and skills forecasting for large enterprises.",
+      "sydney": "Sydney HQ (stated in its Series A press release), with a US office in Austin, TX.",
+      "traction": "Customer logos on site include Nestlé, Suncorp and AMD, plus a Fortune 50 insurer case study (company-reported).",
+      "funding": "US$4M Series A (announced Dec 2022) led by OIF Ventures; CB Insights records it as US$3.72M (Nov 2022).",
+      "hiring": "No open roles listed on the careers page today ('Join the team' section is empty) — enquire via the contact page.",
+      "links": {
+        "website": "https://eq8.ai",
+        "careers": "https://eq8.ai/careers"
+      },
+      "fields": {
+        "psychology-hr": 3,
+        "data-science": 2,
+        "business": 2,
+        "computer-science": 2,
+        "information-systems": 1
+      },
+      "notes": {
+        "psychology-hr": "Strategic workforce planning for HR and people teams is the product domain.",
+        "data-science": "Skills forecasting and dynamic scenario modelling are the platform's analytical core.",
+        "business": "Enterprise customer success and SWP capability-building consulting are recurring functions.",
+        "computer-science": "SaaS platform engineering across Sydney and Austin."
+      }
+    },
+    {
+      "id": "advanced-navigation",
+      "name": "Advanced Navigation",
+      "tier": "verified",
+      "sector": {
+        "en": "Robotics · AI Inertial Navigation",
+        "zh": "机器人 · AI惯性导航"
+      },
+      "tagline": "Field-proven inertial navigation, acoustic positioning and robotics systems (Certus, Boreas, Hydrus) for GPS-denied land, air, sea and subsea environments.",
+      "sydney": "Sydney HQ at Level 12, 255 George Street, Sydney NSW 2000 (site footer); 11 of 17 open roles are Sydney-based today, plus manufacturing roles in Botany.",
+      "traction": "Company news page announces a EUR 16M supply agreement with KONGSBERG (company-reported, Nov 2026) and a manufacturing expansion in Huntsville, Alabama; backers named in press include KKR, Main Sequence and In-Q-Tel.",
+      "funding": "A$108M (US$68M) Series B (Nov 2022) led by KKR, with Main Sequence, In-Q-Tel and Our Innovation Fund returning; lifetime raise over A$134M (widely reported).",
+      "hiring": "Actively hiring: 17 open roles on the Rippling board today, 11 in Sydney — navigation/FOG engineering, embedded software, product management and technical sales.",
+      "links": {
+        "website": "https://www.advancednavigation.com",
+        "careers": "https://ats.rippling.com/advanced-navigation/jobs"
+      },
+      "fields": {
+        "engineering": 3,
+        "ai-ml": 2,
+        "computer-science": 2,
+        "business": 2,
+        "science-biotech": 2
+      },
+      "notes": {
+        "engineering": "Core products are inertial, photonic and acoustic navigation hardware — electrical/mechatronic and fibre-optic-gyroscope engineering roles dominate the Sydney job board.",
+        "ai-ml": "AI-based sensor fusion and navigation algorithms are a stated product and R&D focus.",
+        "computer-science": "Open Sydney roles today include senior embedded software engineers and a forward deployed engineer.",
+        "business": "Open Sydney roles today include account executives, technical SDRs and a senior product manager.",
+        "science-biotech": "Photonic and quantum sensing R&D recruits physics backgrounds."
+      }
+    },
+    {
+      "id": "avarni",
+      "name": "Avarni",
+      "tier": "verified",
+      "sector": {
+        "en": "Climate Tech · AI Carbon Accounting",
+        "zh": "气候科技 · AI碳核算"
+      },
+      "tagline": "AI-powered carbon accounting across Scope 1-3 that turns ERP and procurement data into audit-ready AASB S2 / ASRS climate disclosures.",
+      "sydney": "Sydney HQ at 180 George Street, Sydney NSW 2000 (site footer); describes itself as Australia-based and CSIRO-backed.",
+      "traction": "Claims 450+ organisations served, a 100% audit pass rate and $473B of enterprise accounting data analysed (company-reported); logos/testimonials include CSL, Maersk, Schneider Electric and Latitude Financial, and BDO publishes a joint carbon-accounting partnership page.",
+      "funding": "$3M seed (Dec 2022) led by Main Sequence with Vulpes and Common Sense Ventures; A$2.5M extension (Nov 2023) with Main Sequence returning plus Sprint and AfterWork (TechCrunch).",
+      "hiring": "No careers page on the site and no advertised roles found today (team size ~11-50 per directory listings); speculative applications via LinkedIn.",
+      "links": {
+        "website": "https://www.avarni.co",
+        "careers": "https://www.linkedin.com/company/avarni/jobs/"
+      },
+      "fields": {
+        "accounting-audit": 3,
+        "environment-sustainability": 3,
+        "ai-ml": 2,
+        "data-science": 2,
+        "computer-science": 2,
+        "finance": 1
+      },
+      "notes": {
+        "accounting-audit": "Audit-ready ASRS/AASB S2 disclosure reporting and a claimed 100% audit pass rate are the core value proposition — assurance and GRC skills map directly.",
+        "environment-sustainability": "Scope 1-3 emissions measurement and decarbonisation is the entire product domain.",
+        "ai-ml": "AI-assisted emissions calculation from ERP and procurement data is the product differentiator.",
+        "data-science": "The platform is built on analysing large-scale enterprise spend data (company claims $473B analysed).",
+        "computer-science": "SaaS platform engineering underpins the product in a small Sydney team."
+      }
+    },
+    {
+      "id": "lumachain",
+      "name": "Lumachain",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Food Supply Chain Vision",
+        "zh": "AI · 食品供应链视觉"
+      },
+      "tagline": "Computer-vision AI that monitors food-processing plants in real time for factory optimisation, animal welfare and supply-chain traceability.",
+      "sydney": "Company About page states headquarters in Sydney, Australia and Atlanta, Georgia; earlier funding press described it as Sydney-founded (lumachain.io now redirects to lumachain.ai).",
+      "traction": "Customers/testimonials include JBS Australia and Sustainable Beef; Chipotle is both a customer and an investor via its Cultivate Next fund (company news and CB Insights, Oct 2024); claims ~99% detection accuracy (company-reported) and a Forbes Cloud 100 Rising Star mention.",
+      "funding": "US$19.5M Series A (Aug 2022) led by Bessemer Venture Partners with existing investor Main Sequence; follow-on investment from Chipotle's Cultivate Next (Oct 2024, amount undisclosed).",
+      "hiring": "Careers page is live but lists no open roles today — expression-of-interest only; cites global teams across US, Australia, UK, Europe, India and the Philippines.",
+      "links": {
+        "website": "https://lumachain.ai",
+        "careers": "https://lumachain.ai/careers/"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "science-biotech": 1,
+        "engineering": 1
+      },
+      "notes": {
+        "ai-ml": "Real-time computer-vision monitoring of production plants is the product; the careers page cites an elite team including 12 PhDs and computer-vision AI engineers.",
+        "computer-science": "Software engineers are named among the core team roles the company builds around.",
+        "data-science": "Accuracy benchmarking against trained human evaluators and structured event signals for control systems are data-heavy workstreams."
+      }
+    },
+    {
+      "id": "presien",
+      "name": "Presien",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Industrial Safety Vision",
+        "zh": "AI · 工业安全视觉"
+      },
+      "tagline": "Plug-and-play on-machine AI vision (Blindsight) that alerts heavy-vehicle operators to people and hazards on construction and industrial sites.",
+      "sydney": "Sydney HQ (Built In profile lists Sydney, NSW with on-site workspace; CB Insights lists Eveleigh NSW); company site notes selection into the Google for Startups AI First Accelerator in Sydney. No street address is published on the site itself.",
+      "traction": "Site testimonials from Laing O'Rourke (its corporate origin) and Sydney Trains; Built In lists customers including Metro Trains Melbourne, Boral and Anglo American; claims 600k real-world operating hours (company-reported); partner logos include John Deere and BHP.",
+      "funding": null,
+      "hiring": "Careers link routes to the Main Sequence portfolio job board (jobs.mseq.vc); no Presien roles were visible there or on directory profiles today.",
+      "links": {
+        "website": "https://www.presien.com",
+        "careers": "https://jobs.mseq.vc"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "computer-science": 2,
+        "engineering": 2,
+        "built-environment": 2,
+        "business": 1
+      },
+      "notes": {
+        "ai-ml": "Edge computer-vision safety AI (Blindsight) is the product — detection models, risk scoring and video analytics.",
+        "computer-science": "Modular AI software, on-machine deployment and video reporting require embedded and application engineers.",
+        "engineering": "Reference hardware designs and integration onto heavy machinery are part of the offering.",
+        "built-environment": "Construction and infrastructure sites (Laing O'Rourke, Sydney Trains, Boral) are the primary customer environment, so site/construction domain knowledge recurs."
+      }
+    },
+    {
+      "id": "zabidou",
+      "name": "Zabidou",
+      "tier": "watchlist",
+      "sector": {
+        "en": "AI · Manufacturing Quality Control",
+        "zh": "AI · 制造业质检"
+      },
+      "tagline": "Laser-plus-camera 'ultra-vision' systems with edge AI for real-time, in-line quality control in heavy manufacturing — precast concrete and steel fabrication first.",
+      "sydney": "No office address published on the site. ABN registration for Zabidou Pty Ltd lists main business location North Sydney NSW 2060 (ABR), and founder Cibby Pulikkaseril previously co-founded Sydney lidar company Baraja — registration-level Sydney evidence only, hence watchlist.",
+      "traction": "Deployed at 15 sites across six customers, including a Brisbane rail-products manufacturer and a pet-food maker (Forbes Australia, Aug 2026; figures company-reported); profiled by Optica's OPN magazine (Jul/Aug 2026).",
+      "funding": "A$3.5M seed led by Black Nova, Main Sequence and Antler (Forbes Australia, Aug 2026); earlier pre-seed announced Nov 2025 with Shearwater, Main Sequence, Antler and Metagrove (pre-seed amount reported variously as $1.3M-$1.8M).",
+      "hiring": "No careers page and no advertised roles found today; website offers a contact form only.",
+      "links": {
+        "website": "https://www.zabidou.com",
+        "careers": "https://www.zabidou.com"
+      },
+      "fields": {
+        "ai-ml": 3,
+        "engineering": 3,
+        "computer-science": 2,
+        "data-science": 1,
+        "built-environment": 1
+      },
+      "notes": {
+        "ai-ml": "Edge-AI inspection models running on combined laser and RGB sensing are the core product.",
+        "engineering": "Laser/photonics sensing hardware designed and manufactured in Australia is the moat — the founder is an ex-lidar CTO with an electrical engineering doctorate.",
+        "computer-science": "In-line QA requires real-time software integrated with live production lines."
+      }
+    },
+    {
+      "id": "propeller-aero",
+      "name": "Propeller Aero",
+      "tier": "verified",
+      "sector": {
+        "en": "Drones · Worksite Mapping",
+        "zh": "无人机 · 工地测绘"
+      },
+      "tagline": "Cloud drone-surveying and 3D site-mapping platform (Propeller, AeroPoints, DirtMate, Propeller CAD) for construction, mining, quarries and earthworks.",
+      "sydney": "Own privacy policy states Propeller Aerobotics Pty Ltd 'is based in Sydney', registered at 115 Cooper St, Surry Hills NSW 2010, alongside a Denver, CO US entity (Propeller Aero Inc.).",
+      "traction": "Customer logos and testimonials on site include Cemex, RUDUS (a CRH company), Lhoist and Lehigh Hanson (company-published); displays a SOC 2 Type 2 badge.",
+      "funding": "US$15.35M round (Apr 2023) co-led by returning investors Blackbird and Costanoa Ventures — labelled Series C by CB Insights and a Series B extension by Sacra; Preqin reports it as A$22.8M with Aware Super and Saniel Ventures participating.",
+      "hiring": "Pinpoint job board is live but shows 0 open postings today; the careers page runs a register-your-interest talent form instead.",
+      "links": {
+        "website": "https://www.propelleraero.com",
+        "careers": "https://propelleraero.pinpointhq.com"
+      },
+      "fields": {
+        "built-environment": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "engineering": 2,
+        "ai-ml": 1,
+        "business": 1
+      },
+      "notes": {
+        "built-environment": "Surveying, earthworks design and site management for construction, mining and quarrying is the product domain — surveying/civil backgrounds map directly.",
+        "computer-science": "The cloud mapping and measurement platform is built by the Sydney-based product engineering organisation.",
+        "data-science": "Photogrammetry, LiDAR and PPK geospatial data-processing pipelines are core product machinery.",
+        "engineering": "GNSS hardware (AeroPoints ground control points, DirtMate machine receivers) is designed and shipped alongside the software."
+      }
+    },
+    {
+      "id": "sitemate",
+      "name": "Sitemate",
+      "tier": "verified",
+      "sector": {
+        "en": "Construction Tech · No-code & AI",
+        "zh": "建筑科技 · 无代码与AI"
+      },
+      "tagline": "No-code platform (Dashpivot, Flowsite) with AI data-capture agent 'Storm' that turns voice notes, photos, weather and location into structured, compliant records for the built world.",
+      "sydney": "Sydney is the first-listed of six global offices on the careers page (Sydney, Melbourne, London, Vancouver, Toronto, Austin); Series A was announced from Sydney (Dec 2024) and 2025-26 job ads place the office in Haymarket.",
+      "traction": "Headcount doubled from 70 to 140 in the year to Dec 2024 (company press release); Forbes Australia reported the Series A valued the company above $150M; site claims 1000+ global ratings (company-reported).",
+      "funding": "A$27.5M (US$18M) Series A (Dec 2024) led by Blackbird, with existing investors Shearwater Capital and Marbruck; preceded by a A$7.5M pre-Series A (Nov 2023) and A$5.2M seed (2022, Blackbird).",
+      "hiring": "Official Ashby board shows 0 open roles today with a talent-pool form open; Sydney sales, customer-success and recruiting roles recurred through 2025-26 on Blackbird's portfolio board.",
+      "links": {
+        "website": "https://sitemate.com",
+        "careers": "https://jobs.ashbyhq.com/Sitemate"
+      },
+      "fields": {
+        "computer-science": 3,
+        "ai-ml": 2,
+        "built-environment": 2,
+        "business": 2,
+        "design": 2,
+        "marketing": 1
+      },
+      "notes": {
+        "computer-science": "Full-stack engineers in the Sydney office build Dashpivot, Flowsite and Storm — engineering is the core hiring engine.",
+        "ai-ml": "Storm, an AI agent that converts voice/photo/context into compliant records, is now the headline product.",
+        "built-environment": "Safety, quality and field-reporting workflows (SWMS, ITPs, dayworks) for construction, energy and mining are the domain — built-world experience is valued.",
+        "business": "Sydney sales, account-management and customer-success roles recurred through 2025-26.",
+        "design": "Senior product design roles feature on the team page (e.g. Senior Product Design Manager, Sydney office-based)."
+      }
+    },
+    {
+      "id": "bugcrowd",
+      "name": "Bugcrowd",
+      "tier": "verified",
+      "sector": {
+        "en": "Cybersecurity · Crowdsourced Testing",
+        "zh": "网络安全 · 众包安全测试"
+      },
+      "tagline": "Crowdsourced security platform — bug bounty, vulnerability disclosure, pentest-as-a-service, red teaming and AI-powered 'Savant' products backed by a 500K+ hacker network.",
+      "sydney": "Founded in Sydney (2012). The company's who-we-are page still states headquarters 'in San Francisco, CA and Sydney, Australia' and names Australia a major employee location — but the careers page now lists only US office addresses (San Francisco, Bedford NH) and no Australian roles were open today, so a current physical Surry Hills office could not be re-confirmed.",
+      "traction": "Site testimonials name Atlassian, T-Mobile, NASA, Sophos and HP as customers (company-published); TechCrunch reported the 500K+ hacker network at the Feb 2024 raise; acquired Mayhem Security (company announcement).",
+      "funding": "US$102M Series E strategic growth round (Feb 2024) led by General Catalyst, with Rally Ventures and Costanoa Ventures; valuation reported above US$1B by VentureBeat citing unnamed sources.",
+      "hiring": "10 open roles on the Greenhouse board today — all US-remote, Mexico, Costa Rica, India or Huntsville AL; none in Sydney or Australia.",
+      "links": {
+        "website": "https://www.bugcrowd.com",
+        "careers": "https://www.bugcrowd.com/about/careers/"
+      },
+      "fields": {
+        "cybersecurity": 3,
+        "computer-science": 2,
+        "ai-ml": 2,
+        "business": 1,
+        "accounting-audit": 1
+      },
+      "notes": {
+        "cybersecurity": "Bug bounty, penetration testing and red teaming are the entire business — security engineering and triage roles dominate.",
+        "computer-science": "Platform and security engineering roles make up most of the current Greenhouse board.",
+        "ai-ml": "AI products (Savant, Pathseeker, Vista) are the current strategic push, including an open Reinforcement Learning Engineer role."
+      }
+    },
+    {
+      "id": "heaps-normal",
+      "name": "Heaps Normal",
+      "tier": "verified",
+      "sector": {
+        "en": "Consumer · Non-alcoholic Beer",
+        "zh": "消费品 · 无酒精啤酒"
+      },
+      "tagline": "Award-winning non-alcoholic craft beer brand (Quiet XPA, Half Day Hazy, Another Lager) plus AF sparkling wine, merch and a zero-proof venue.",
+      "sydney": "HQ is listed as Canberra, ACT on the company's LinkedIn (site terms are governed by ACT law) — not Sydney HQ as hinted — but there is a real, current Sydney presence: the permanent 'Heaps Normal Health Club' venue at 2/10 Brompton St, Marrickville (Time Out Sydney, Aug 2026) and a Sydney NSW location listed on LinkedIn.",
+      "traction": "Stocked in 2,000+ Australian retailers and venues as of the Series A (Startup Daily, Nov 2021); B Corp logo on site; Marrickville venue covered by Broadsheet and Time Out Sydney (Aug 2026).",
+      "funding": "A$8.5M Series A (Nov 2021), led internally by CEO Andy Miller with angels including Kate Morris (Adore Beauty), Simon Griffiths (Who Gives A Crap) and Bec Milgrom (Tripple), per Startup Daily; A$1.3M angel round earlier.",
+      "hiring": "One open role today — UK Sales & Brand Representative (London); otherwise speculative applications invited via careers@heapsnormal.com.",
+      "links": {
+        "website": "https://heapsnormal.com",
+        "careers": "https://heapsnormal.com/pages/join-our-team"
+      },
+      "fields": {
+        "marketing": 3,
+        "business": 2,
+        "science-biotech": 1,
+        "design": 1
+      },
+      "notes": {
+        "marketing": "A brand-led consumer company — campaigns, events, stockist growth and venue experiences are the engine; the sole open role is a sales & brand rep.",
+        "business": "Sales, distribution (international distributors page) and hospitality/venue operations are recurring non-technical functions."
+      }
+    },
+    {
+      "id": "archistar",
+      "name": "Archistar",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Property Planning & Design",
+        "zh": "AI · 房产规划与设计"
+      },
+      "tagline": "AI property platform for site feasibility, risk checks and generative building design, plus AI PreCheck automated plan review for councils and certifiers.",
+      "sydney": "HQ at Mezzanine, Levels 1-3, 388 George Street, Sydney NSW 2000 (site footer); careers page says the team works from Sydney and Vancouver offices.",
+      "traction": "Claims 130,000+ users, 1,000+ property firms and clients incl. NSW Government, Stockland and CBRE (company-reported); AI PreCheck claimed in use by 30+ cities and governments (company-reported).",
+      "funding": "A$11M round (2022) led by NAB Ventures with Skip Capital and others; earlier A$6M Series A (May 2020) led by AirTree Ventures.",
+      "hiring": "Workable board live: Regional Sales Director - Government Solutions open in Sydney (also Brisbane, Melbourne, Auckland, Wellington, Toronto) plus a Toronto SDR; no internships listed (checked 3 Dec 2026).",
+      "links": {
+        "website": "https://archistar.ai",
+        "careers": "https://apply.workable.com/archistar/"
+      },
+      "fields": {
+        "built-environment": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "ai-ml": 2,
+        "business": 1
+      },
+      "notes": {
+        "built-environment": "Property feasibility, zoning and generative building design for developers, councils and certifiers is the core product.",
+        "computer-science": "Platform engineering behind the property platform and the AI PreCheck plan-review product.",
+        "data-science": "Risk, valuation and feasibility analytics over property datasets (flood, bushfire, heritage, zoning).",
+        "ai-ml": "Generative design and AI plan-checking against local codes are headline features."
+      }
+    },
+    {
+      "id": "zoomo",
+      "name": "Zoomo",
+      "tier": "verified",
+      "sector": {
+        "en": "Mobility · E-bike Fleets",
+        "zh": "出行 · 电动自行车车队"
+      },
+      "tagline": "E-bike and light-electric-vehicle fleets for delivery and logistics - rental, purchase and aftersales servicing across Australia, the UK and Europe.",
+      "sydney": "Sydney-founded and headquartered (press incl. TechCrunch and Business News Australia); live Workable listing located in Surry Hills, NSW.",
+      "traction": "Live roles span Sydney, London, Manchester, Madrid, Barcelona and Paris, indicating multi-market operations; Series B backing from Grok Ventures and AirTree reported by Business News Australia and TechCrunch.",
+      "funding": "US$80M Series B - US$60M (Nov 2021) led by Grok Ventures plus a US$20M extension (Feb 2022); earlier US$11M Series A (2020) led by the CEFC.",
+      "hiring": "Workable board live with ~15 roles, mostly mechanic/operations positions across London, Manchester, Madrid, Barcelona and Paris; Sydney has a part-time Bicycle Mechanic (Surry Hills); one operations internship (Madrid).",
+      "links": {
+        "website": "https://www.ridezoomo.com",
+        "careers": "https://apply.workable.com/zoomo/"
+      },
+      "fields": {
+        "engineering": 3,
+        "business": 2,
+        "computer-science": 2,
+        "marketing": 1,
+        "data-science": 1
+      },
+      "notes": {
+        "engineering": "E-bike/LEV hardware, servicing and workshop roles (mechanics, lead mechanics) dominate hiring.",
+        "business": "City operations, fleet logistics and ops-lead roles recur across every market.",
+        "computer-science": "Fleet-management software and connected-vehicle platform underpin the offering."
+      }
+    },
+    {
+      "id": "heo-robotics",
+      "name": "HEO Robotics",
+      "tier": "verified",
+      "sector": {
+        "en": "SpaceTech · In-orbit Imaging",
+        "zh": "航天科技 · 在轨成像"
+      },
+      "tagline": "Non-Earth imaging: tasks sensors on partner satellites and its own payloads to photograph and assess other spacecraft, orchestrated by its Tessera software platform.",
+      "sydney": "Site footer lists Sydney, Australia first among offices (with Arlington VA, London, Tokyo, Paris); two live Sydney roles; Australian entity High Earth Orbit Robotics Pty Ltd.",
+      "traction": "Imagery and SDA agreements with Satellogic, BlackSky and Planet Labs announced on-site (company announcements); seven-figure US NRO contract and UK Space Agency selection cited; Series B covered by Startup Daily.",
+      "funding": "US$25M (A$37M) Series B (Sep 2026) led by Beaten Zone Venture Partners, incl. A$10M from Australia's National Reconstruction Fund Corporation, with Dcode Capital, AirTree and Salus; prior A$12M Series A (Aug 2023) led by AirTree.",
+      "hiring": "Breezy HR board live: Mission Integration Engineer (Sydney, full-time, A$145-170k) and Marketing Coordinator (Sydney, contract), plus Space Imagery Analyst (London); no internships listed.",
+      "links": {
+        "website": "https://www.heospace.com",
+        "careers": "https://heo.breezy.hr"
+      },
+      "fields": {
+        "engineering": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "ai-ml": 1,
+        "business": 1,
+        "marketing": 1
+      },
+      "notes": {
+        "engineering": "Mission integration, sensors and spacecraft-imaging systems engineering are core - a Mission Integration Engineer role is live in Sydney.",
+        "computer-science": "Tessera, the autonomous tasking and image-processing software platform, is the main product.",
+        "data-science": "Imagery processing and analyst roles (e.g. Space Imagery Analyst) interpret non-Earth imaging data."
+      }
+    },
+    {
+      "id": "harmony-intelligence",
+      "name": "Harmony Intelligence",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Cyber Defence & AI Safety",
+        "zh": "AI · 网络防御与AI安全"
+      },
+      "tagline": "AI agents that continuously pentest web apps, APIs, MCP servers and Chrome extensions, with human security experts in the loop and reproducible proof-of-concept findings.",
+      "sydney": "Remote-first; careers page lists the team across San Francisco, Sydney, Melbourne and Tokyo; press on its seed round describes the team as Sydney and San Francisco based.",
+      "traction": "Customer case studies name Town and 0x (company-reported); seed round covered by Business Wire and Startup Daily; individual backers include Eric Ries.",
+      "funding": "US$3M seed (Mar 2025) led by AirTree Ventures, with ~30 strategic investors incl. First Row Partners and Maxwell Capital.",
+      "hiring": "No open roles today - careers page offers an Airtable expression-of-interest form and flags likely future openings across engineering, research, sales, marketing and operations.",
+      "links": {
+        "website": "https://www.harmonyintelligence.com",
+        "careers": "https://www.harmonyintelligence.com/careers"
+      },
+      "fields": {
+        "cybersecurity": 3,
+        "ai-ml": 3,
+        "computer-science": 2,
+        "business": 1
+      },
+      "notes": {
+        "cybersecurity": "Continuous AI penetration testing of web apps, APIs, MCPs and extensions is the product.",
+        "ai-ml": "AI agents perform the offensive-security work, and the company has frontier AI-safety evaluation roots.",
+        "computer-science": "Engineering is flagged first among future openings; the product is deeply technical security tooling."
+      }
+    },
+    {
+      "id": "cipherstash",
+      "name": "CipherStash",
+      "tier": "verified",
+      "sector": {
+        "en": "Security · Encryption-in-use",
+        "zh": "安全 · 使用中加密"
+      },
+      "tagline": "Encryption-in-use: searchable-encryption SDK, drop-in Postgres proxy and ZeroKMS key service that keep sensitive data encrypted while still queryable.",
+      "sydney": "Fully remote; careers page lists Sydney first among team locations (eighteen people across Sydney, Melbourne, Tokyo, Cornwall, Kuala Lumpur and Denver); press describes it as a Sydney company.",
+      "traction": "Case studies name Journalia and BNDRY (company-reported) and a claimed 14x speed advantage over AWS KMS (company-reported benchmark); 2023 raise covered by SecurityWeek and SiliconANGLE.",
+      "funding": "US$3M seed round (Oct 2023) led by Skip Capital with SixThirty Ventures, taking total reported funding to ~US$6M; earlier A$3.3M seed (Oct 2021).",
+      "hiring": "No roles listed; the careers page's 'View open roles' currently routes to the contact page - no public hiring today.",
+      "links": {
+        "website": "https://cipherstash.com",
+        "careers": "https://cipherstash.com/careers"
+      },
+      "fields": {
+        "cybersecurity": 3,
+        "computer-science": 2,
+        "accounting-audit": 1,
+        "information-systems": 1
+      },
+      "notes": {
+        "cybersecurity": "Searchable encryption-in-use and key management (ZeroKMS) is the entire offering.",
+        "computer-science": "The products are developer SDKs, a database proxy and cryptographic infrastructure."
+      }
+    },
+    {
+      "id": "strong-compute",
+      "name": "Strong Compute",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Training Infrastructure",
+        "zh": "AI · 训练基础设施"
+      },
+      "tagline": "AI training cloud priced by performance: GPU cluster orchestration and software/hardware optimisations claimed to speed up neural-network training 10x-1000x.",
+      "sydney": "Sydney office and Sydney engineering roles (Built In Sydney lists an office at Kent St, Sydney NSW); press on its 2022 seed calls it a Sydney startup; also operates in San Francisco.",
+      "traction": "Y Combinator W22 alum; seed covered by TechCrunch; 10x-1000x training speed-up and a US$500B cloud market ambition are company-reported.",
+      "funding": "US$7.8M (A$10.9M) seed (May 2022); investors incl. Y Combinator, Blackbird, Folklore, Skip Capital and Sequoia India; lead investor not consistently reported.",
+      "hiring": "Engineering roles (PyTorch, platform, DevOps, game/3D visualisation) surface on Blackbird's talent board and Built In Sydney for Sydney and San Francisco; several older postings are marked closed, so status fluctuates; has also offered professional-placement programs.",
+      "links": {
+        "website": "https://strongcompute.com",
+        "careers": "https://jobs.blackbird.vc/companies/strong-compute"
+      },
+      "fields": {
+        "computer-science": 3,
+        "ai-ml": 2,
+        "engineering": 2,
+        "business": 1
+      },
+      "notes": {
+        "computer-science": "Systems and platform engineering (Rust, Elixir, PyTorch tooling, DevOps) is what it builds and hires for.",
+        "ai-ml": "The product exists to accelerate neural-network training pipelines; PyTorch engineer roles recur.",
+        "engineering": "GPU cluster and data-centre operations roles (Cluster Ops) involve physical compute infrastructure."
+      }
+    },
+    {
+      "id": "healthmatch",
+      "name": "HealthMatch",
+      "tier": "verified",
+      "sector": {
+        "en": "HealthTech · Clinical Trials",
+        "zh": "医疗科技 · 临床试验"
+      },
+      "tagline": "Digital health platform that matches patients to clinical trials to speed up trial recruitment.",
+      "sydney": "Sydney HQ - recent job ads state 'our HQ is in Sydney' (hybrid office near Town Hall); Australian entity HealthMatch Pty Ltd; Sydney press coverage of its raises.",
+      "traction": "Rounds covered by Startup Daily, DealStreetAsia and MobiHealthNews; job ads state roughly half the team and most customers are US-based (company-reported).",
+      "funding": "A$18M Series B (Dec 2020) led by Square Peg; A$10M Series C (Sep 2022) led by Folklore Ventures.",
+      "hiring": "No live careers board found today - the former Lever board (jobs.lever.co/health-match) returns 404, and late-2025 Sydney postings (product engineers, financial controller, senior full-stack) appear expired; watch the site and LinkedIn.",
+      "links": {
+        "website": "https://healthmatch.io",
+        "careers": "https://healthmatch.io"
+      },
+      "fields": {
+        "medicine-health": 3,
+        "computer-science": 2,
+        "data-science": 2,
+        "business": 1,
+        "design": 1
+      },
+      "notes": {
+        "medicine-health": "Clinical-trial matching requires clinical operations and medical oversight (past Sydney Medical Director role).",
+        "computer-science": "Mid/senior full-stack product engineer roles in Sydney were its main recent openings.",
+        "data-science": "Matching patients to trial eligibility criteria is a data/ML problem at the product's core."
+      }
+    },
+    {
+      "id": "simconverse",
+      "name": "SimConverse",
+      "tier": "verified",
+      "sector": {
+        "en": "AI · Healthcare Training Simulation",
+        "zh": "AI · 医疗模拟培训"
+      },
+      "tagline": "AI patient and role-play simulation platform for healthcare (and broader) communication training, with scenario authoring and rubric-based feedback.",
+      "sydney": "Sydney-based per press coverage of its seed round (MobiHealthNews, Business News Australia) and Built In's Sydney profile; no address is published on the site itself.",
+      "traction": "Press-named clients incl. King's College London, UNSW Sydney, Emory University and the Australian Defence Force (MobiHealthNews, 2023); site logos incl. Queensland Government and Villanova; a 62,000-learner cross-institutional study and university satisfaction stats are company-reported.",
+      "funding": "A$1.5M seed (Mar 2023) led by Folklore Ventures with Artesian participating.",
+      "hiring": "No public careers page live today (simconverse.com/careers returns 404 despite directory references); no open roles found - check the company's LinkedIn for openings.",
+      "links": {
+        "website": "https://www.simconverse.com",
+        "careers": "https://www.simconverse.com"
+      },
+      "fields": {
+        "medicine-health": 3,
+        "education": 2,
+        "ai-ml": 2,
+        "computer-science": 1
+      },
+      "notes": {
+        "medicine-health": "AI patient simulation for healthcare communication training is the core use case.",
+        "education": "Scenario authoring, rubrics and assessment serve universities and health educators.",
+        "ai-ml": "Generative-AI role-play characters and automated feedback engines are the product."
+      }
+    },
+    {
+      "id": "fair-supply",
+      "name": "Fair Supply",
+      "tier": "verified",
+      "sector": {
+        "en": "ESG · Supply Chain Risk",
+        "zh": "ESG · 供应链风险"
+      },
+      "tagline": "Supply-chain ESG risk intelligence - modern slavery, carbon (Scope 1-3) and biodiversity - modelled from just supplier names and spend via multi-regional input-output analysis.",
+      "sydney": "Sydney company per Forbes Australia coverage of its raises; site shows an Australian Acknowledgement of Country and .com.au LinkedIn entity; founded by human-rights lawyer Kimberly Randle and supply-chain academic Dr Arne Geschke.",
+      "traction": "Named customers incl. Ramsay Health Care, Jemena, AustralianSuper and Air New Zealand (company-reported logos/case studies); Forbes Australia dubbed it a 'Google for ESG'; AFR Sustainability Leaders 2026 finalist (company-cited).",
+      "funding": "A$6.3M Series A (Dec 2022) led by AirTree with Tidal, Minderoo Foundation and QIC; follow-on round (Dec 2024) led by Five V Capital, taking total raised past A$12M (Forbes Australia).",
+      "hiring": "Careers page live but lists no roles directly - it points to the company's LinkedIn page for openings; no internships mentioned.",
+      "links": {
+        "website": "https://fairsupply.com",
+        "careers": "https://www.fairsupply.com/careers"
+      },
+      "fields": {
+        "law": 3,
+        "accounting-audit": 2,
+        "environment-sustainability": 2,
+        "data-science": 2,
+        "finance": 1
+      },
+      "notes": {
+        "law": "Founded by a human-rights lawyer; modern-slavery due diligence under the Modern Slavery Act 2018 (Cth) is the flagship use case.",
+        "accounting-audit": "Supplier due diligence, questionnaires and audit-ready ESG reporting for reporting entities are core workflows.",
+        "environment-sustainability": "Carbon (Scope 1-3) and biodiversity risk assessment are core product modules.",
+        "data-science": "Multi-regional input-output (MRIO) modelling of supply chains from spend data drives the platform."
+      }
+    },
+    {
+      "id": "reejig",
+      "name": "Reejig",
+      "tier": "verified",
+      "sector": {
+        "en": "HR Tech · Workforce Intelligence",
+        "zh": "人力资源科技 · 劳动力智能"
+      },
+      "tagline": "Workforce intelligence 'Work OS' that maps jobs and tasks into a Work Context Graph and redesigns work for AI-powered organisations.",
+      "sydney": "Sydney HQ per Forbes Australia profile and business directories (founded in Sydney, first office at Westfield Sydney); the website publishes no street address, and the CEO now splits time with the US.",
+      "traction": "Customer logos incl. WPP, Australia Post and Microsoft (company-reported); WPP case study claims 55,000 job titles redesigned into 600 roles across 84,000 employees (company-reported); World Economic Forum Technology Pioneer 2022.",
+      "funding": "A$21M Series A led by Skip Capital (A$6M Oct 2021 plus A$15M top-up Feb 2022) with AirTree; a later US$17M Series B (Sep 2022) led by Salesforce Ventures is aggregator-reported.",
+      "hiring": "Site careers link points to Reejig's LinkedIn jobs page; no on-site job board, so openings fluctuate - no Sydney roles confirmable today.",
+      "links": {
+        "website": "https://www.reejig.com",
+        "careers": "https://www.linkedin.com/company/reejig/jobs/"
+      },
+      "fields": {
+        "psychology-hr": 3,
+        "data-science": 2,
+        "ai-ml": 2,
+        "information-systems": 1
+      },
+      "notes": {
+        "psychology-hr": "Workforce intelligence, skills architecture and job redesign for HR and talent teams is the product domain.",
+        "data-science": "The Work Context Graph and workforce analytics are data products at the platform's core.",
+        "ai-ml": "AI-powered work redesign and its work ontology (marketed as 'ethical AI') are central to the platform."
+      }
+    },
+    {
+      "id": "calven",
+      "name": "Calven",
+      "tier": "verified",
+      "sector": {
+        "en": "WorkTech · Hybrid Workplace",
+        "zh": "职场科技 · 混合办公"
+      },
+      "tagline": "Workplace experience and operations platform for hybrid work: desk and room booking, space planning, access control, visitor management and analytics.",
+      "sydney": "Careers page lists its open role in Sydney, Australia; press on its seed round describes a 'Sydney worktech startup' (People Matters, Business News Australia).",
+      "traction": "Customer logos incl. Canva, Officeworks, nib and AirTrunk with a Canva case study (company-reported); Canva also invested in the seed round (press).",
+      "funding": "A$6.8M seed (Feb 2022) led by AirTree, with Canva and Herbert Smith Freehills partner Michael Gonski participating.",
+      "hiring": "Customer Success Manager (junior) open in Sydney (listed Oct 2026), plus an evergreen 'dream job not listed' application (Sydney/remote); no internships listed.",
+      "links": {
+        "website": "https://www.calven.com",
+        "careers": "https://www.calven.com/careers"
+      },
+      "fields": {
+        "business": 3,
+        "computer-science": 2,
+        "information-systems": 2,
+        "design": 1,
+        "built-environment": 1
+      },
+      "notes": {
+        "business": "Workplace operations and employee experience is the product domain, and current hiring is in customer success.",
+        "computer-science": "SaaS platform engineering spans booking, access control, wayfinding and analytics features.",
+        "information-systems": "Enterprise deployments integrate with access-control, HR and workplace systems."
       }
     }
   ]

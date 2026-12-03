@@ -28,6 +28,13 @@ Every field weight **≥ 2** must have a matching entry in `notes` explaining *w
 - `2` — strong match: recurring roles or product areas use it
 - `1` — related: adjacent relevance (no note required)
 
+## Tiers
+
+Every company carries a `tier` (validator-enforced):
+
+- `verified` — Sydney presence confirmed **and** at least one of: publicly confirmed funding, named third-party evidence, or an established operating history.
+- `watchlist` — a real Sydney company worth tracking, but facts are thin or very early stage. Watchlist entries let the dataset grow in breadth without pretending to more certainty than the evidence supports. Promote to `verified` only with sources.
+
 ## Adding a field (major)
 
 Fields live in the `fields` array: `id` (kebab-case), `en` / `zh` labels, and at least 3 aliases covering common English and Chinese ways students name the major. Keep the taxonomy coarse — this is a radar, not a syllabus.
