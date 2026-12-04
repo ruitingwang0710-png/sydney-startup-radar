@@ -155,6 +155,50 @@ h1 { font-size: clamp(26px, 4.5vw, 40px); letter-spacing: -0.02em; line-height: 
 
 .rc-btn { cursor: pointer; }
 
+/* Role expander */
+.exp-row { margin: 10px 0 4px; max-width: none; }
+.exp-row input { font-size: 14.5px; padding: 10px 14px; }
+.exp-row button { font-size: 14.5px; padding: 10px 20px; }
+.exp-examples { justify-content: flex-start; margin: 8px 0 4px; }
+.exp-role { border-top: 1px solid var(--border); margin-top: 16px; padding-top: 12px; }
+.exp-role h3 { font-size: 16px; display: inline; margin-right: 8px; }
+.exp-def { color: var(--muted); font-size: 13.5px; margin: 6px 0 2px; }
+.exp-level { margin: 12px 0 0; }
+.exp-level h4 {
+  font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--accent-ink); margin: 10px 0 4px;
+}
+.exp-level .none { color: var(--muted); font-size: 13px; }
+.exp-item { font-size: 13.5px; margin: 4px 0 8px; }
+.exp-ev { color: var(--muted); font-size: 12.5px; margin-top: 1px; }
+.exp-obs-item { font-size: 13px; margin: 3px 0; }
+.exp-obs-item a { color: var(--accent-ink); text-decoration: none; }
+.exp-link { color: var(--accent-ink); font-weight: 600; cursor: pointer; text-decoration: none; }
+.exp-link:hover { text-decoration: underline; }
+.tag-prov {
+  display: inline-block; background: var(--warn-bg); color: var(--warn-ink);
+  border-radius: 999px; padding: 0 8px; font-size: 11px; margin-left: 6px; vertical-align: middle;
+}
+.tag-corr {
+  display: inline-block; color: var(--accent-ink);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: 999px; padding: 0 8px; font-size: 11px; margin-left: 6px; vertical-align: middle;
+}
+.exp-dir { color: var(--muted); font-size: 12px; margin-left: 6px; }
+.exp-chips-static .chip { cursor: default; }
+.exp-level .chips, .exp-results-chips { justify-content: flex-start; }
+.exp-code { display: flex; gap: 8px; align-items: center; margin: 4px 0 8px; }
+.exp-code code {
+  flex: 1; background: var(--accent-soft); color: var(--accent-ink);
+  padding: 8px 10px; border-radius: 8px; font-size: 12.5px;
+  overflow-x: auto; white-space: nowrap;
+}
+.exp-copy {
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  border-radius: 8px; padding: 6px 12px; font-size: 12.5px; cursor: pointer; white-space: nowrap;
+}
+.exp-copy:hover { border-color: var(--accent); color: var(--accent-ink); }
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);

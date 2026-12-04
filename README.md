@@ -41,6 +41,27 @@ Matching tells you *which companies to look at* — it is not a judgement of qua
 
 The blank template lives at [`templates/research_card_au_student.json`](templates/research_card_au_student.json). A blank card means *not researched yet* — never *no risk*, and unknown never means bad.
 
+## Role expander: search by function, not by title
+
+The same job hides under different names: Deloitte renamed "IT Audit" to *Digital Assurance* in 2026, Culture Amp's plain *Security Analyst* is GRC work, banks put cyber GRC under 2nd-line *Operational Risk* titles, and no Sydney graduate posting is titled "AI governance" at all. Searching only the titles you already know misses most of the market.
+
+The site's **Role expander** (and [`scripts/expand.py`](scripts/expand.py) for scan agents) takes a target role and returns five levels of search, each backed by real 2025–26 Australian postings:
+
+1. **Exact title & verified aliases** · 2. **Equivalent roles** · 3. **Functionally similar roles & program pipelines** (plus matching on posting duties) · 4. **The same function in other industries' vocabulary** · 5. **Career paths** — stepping-stone roles into the target, and roles your background transfers to (with the skills gap stated).
+
+It also lists **false friends** — titles that sound right but are different work — and flags programs that are **citizen/PR only**. Expansion widens discovery only: work rights, location and seniority are applied afterwards, never relaxed.
+
+Underneath is a **job ontology** — [`data/job_ontology.json`](data/job_ontology.json): 37 canonical roles, 101 observed postings (49 verified, each with its source), 46 typed relationships and 26 false friends. Six relationship types are kept strictly apart (equivalent ≠ similar ≠ cross-industry ≠ skill overlap ≠ career transition ≠ program pipeline), and an edge counts as *corroborated* only when verified postings exist on both sides — CI enforces this.
+
+**Does it work?** On a benchmark of 127 real postings labelled by their duties, compared with searching the five target titles literally:
+
+| Query | Literal titles | Ontology written *before* the research (out-of-sample) | Current ontology (in-sample) |
+|---|---|---|---|
+| IT-audit background → risk / AI governance / GRC / data roles | 27 % recall | **67 %** recall, 90 % precision | 91 % recall, 94 % precision |
+| Student pathways (internships, vacation & graduate programs) | 51 % recall | **70 %** recall, 100 % precision | 98 % recall, 100 % precision |
+
+Design, method and honest caveats: [`docs/job-ontology.md`](docs/job-ontology.md) · full per-level results: [`docs/expansion-report.md`](docs/expansion-report.md).
+
 ## Data honesty rules
 
 - Every fact was checked on **2026-12-03/04** against official company sites, official ATS boards (Ashby / Lever / JobAdder / Rippling), investor announcements or named press coverage.
@@ -58,10 +79,18 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. (Opening `index.html` directly from disk won't work — `fetch` needs a server.)
 
-Validate the dataset:
+Validate the dataset and the job ontology, and run the expansion benchmark:
 
 ```bash
 python3 scripts/validate_data.py
+python3 scripts/validate_ontology.py
+python3 scripts/eval_expansion.py --check
+```
+
+Get a leveled search plan for any target role:
+
+```bash
+python3 scripts/expand.py "AI governance" --background "IT audit"
 ```
 
 ## Contributing
@@ -72,6 +101,8 @@ Companies get stale; new ones deserve a spot. PRs welcome — see [CONTRIBUTING.
 
 - [x] Expand beyond the seed 14 — now 201 companies across 17 portfolios, global accelerators, incubators and funding press, with tiers
 - [x] Student research card — company-quality / risk / role-value / personal-fit worksheet per company, ported from Unicorn Scout CN v0.2
+- [x] Job ontology & role expander — five-level search by function, evidence-backed by real postings, with an out-of-sample benchmark and CI regression gate
+- [ ] Grow the ontology from every scan; close the listed gaps (IT compliance, RegTech, product analytics, decision science)
 - [ ] GitHub Action that pings each careers URL weekly and flags dead links
 - [ ] Open-roles snapshot per company (auto-pulled from public ATS APIs)
 - [ ] Chinese translations of company blurbs
@@ -84,6 +115,8 @@ Companies get stale; new ones deserve a spot. PRs welcome — see [CONTRIBUTING.
 这是一份开放数据集：201 家悉尼初创与成长期公司（185 家已核实 + 16 家观察名单，来自 17 家 VC/加速器的公开 portfolio、YC 与 Techstars 悉尼营、Cicada/Stone & Chalk/UNSW Founders 等孵化器名录及 2025–26 澳洲融资报道，逐家在官方渠道核实）× 18 个专业领域，匹配规则完全透明——每一个 2 分以上的匹配都附有书面理由（CI 强制校验），公司自述与第三方证据分开标注，分层标签保证广度不稀释证据标准。
 
 **学生求职两步法**：第一步在本站按专业发现公司；第二步对感兴趣的公司下载**研究卡**——移植自作者面向中国市场的 Unicorn Scout CN v0.2 求职研究框架，按四维公司质量（竞争优势/商业化/持续经营/成长质量，只用弱/中/强/未知评级）、独立的重大风险判断、按真实职位评估的岗位价值、学生特有的个人匹配（工签工时、学期时间、毕业入职窗口）逐项补证，并按「纳入候选 → 继续调查 → 优先联系 → Offer 比较」的阶梯推进。空白卡 ≠ 无风险；未知 ≠ 差；本工具永远不输出「应该加入」。
+
+**职位扩展器（按职能搜，不被职位名困住）**：同一份工作在不同雇主那里名字完全不同——德勤 2026 年把「IT Audit」改名「Digital Assurance」，银行把网安 GRC 放在「Operational Risk」职位里，悉尼没有任何毕业生岗位叫「AI governance」。输入目标职位，得到五级扩展：精确职位名与别名 → 同义职位 → 职能相近与项目通道 → 跨行业叫法 → 职业路径（进入目标的跳板职位、你的背景可迁移到的职位，并写明要补的差距），同时列出「假朋友」职位并标注仅限公民/PR 的项目。底层是一份有证据的职位本体（37 个规范职位、101 条 2025–26 澳洲真实招聘帖、46 条分类型关系），用调研前冻结的种子本体做样本外测试：召回从 27% 提到 67%、从 51% 提到 70%。扩展只放宽「发现」，工签、地点、资历等硬性条件一条不松。
 
 数据核实日期为 2026-12-03/04，申请前请务必在公司官方招聘页重新核实。欢迎提 PR 补充公司或更正信息。
 

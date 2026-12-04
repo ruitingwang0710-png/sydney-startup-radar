@@ -1,0 +1,1498 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "version": "0.1.0-seed",
+    "last_updated": "2026-12-04",
+    "market": "Australia — Sydney focus",
+    "audience": "students and early-career job seekers",
+    "method_note": "FROZEN SEED SNAPSHOT — written from prior domain knowledge BEFORE the 2025-26 posting research was read. Used only by scripts/eval_expansion.py as the out-of-sample system. Do not edit.",
+    "relationship_types": {
+      "equivalent": "substantially the same responsibilities under a different name — interchangeable in search",
+      "similar": "major responsibility overlap but not interchangeable",
+      "cross_industry": "the same function named differently in another industry",
+      "transferable": "different function with enough skill overlap for a realistic early-career transition"
+    },
+    "confidence_levels": {
+      "verified": "the posting (or official careers page) was opened and its responsibilities read",
+      "provisional": "title and employer confirmed only via a search snippet or single uncorroborated source"
+    },
+    "families": {
+      "technology-risk-assurance": {
+        "en": "Technology risk & assurance",
+        "zh": "科技风险与鉴证"
+      },
+      "ai-governance": {
+        "en": "AI governance & assurance",
+        "zh": "AI 治理与鉴证"
+      },
+      "cyber-grc-privacy": {
+        "en": "Cyber GRC & privacy",
+        "zh": "网络安全 GRC 与隐私"
+      },
+      "data-analytics": {
+        "en": "Data & analytics",
+        "zh": "数据与分析"
+      },
+      "student-pathways": {
+        "en": "Student pathways",
+        "zh": "学生通道"
+      },
+      "software-early-career": {
+        "en": "Software & technology early careers",
+        "zh": "软件与科技早期职业"
+      }
+    }
+  },
+  "roles": [
+    {
+      "id": "it-audit",
+      "canonical_title": "IT Auditor",
+      "zh": "IT 审计",
+      "family": "technology-risk-assurance",
+      "definition": "Tests IT general controls and application controls and reports findings, usually in support of financial-statement or compliance audits (external or co-sourced).",
+      "core_responsibilities": [
+        "Test ITGCs (access, change, operations) and application controls against frameworks",
+        "Walk through processes with control owners and collect audit evidence",
+        "Write findings and remediation recommendations for audit reports"
+      ],
+      "core_skills": [
+        "ITGC",
+        "SOX / IFC frameworks",
+        "process walkthroughs",
+        "evidence documentation",
+        "Excel / basic SQL"
+      ],
+      "aliases": [
+        "it audit",
+        "it auditor",
+        "technology audit",
+        "technology auditor",
+        "ict audit",
+        "information systems audit",
+        "is auditor",
+        "itgc",
+        "IT 审计",
+        "信息系统审计",
+        "科技审计"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "technology-risk",
+      "canonical_title": "Technology Risk Analyst",
+      "zh": "科技风险",
+      "family": "technology-risk-assurance",
+      "definition": "Identifies, assesses and monitors technology risk inside an organisation (line 1 or line 2), maintaining risk registers, control frameworks and remediation tracking.",
+      "core_responsibilities": [
+        "Run technology risk assessments and maintain risk registers",
+        "Advise delivery teams on controls and framework obligations (e.g. APRA CPS 230/234)",
+        "Track control gaps, incidents and remediation to closure"
+      ],
+      "core_skills": [
+        "risk assessment",
+        "control frameworks",
+        "APRA CPS 230/234 awareness",
+        "stakeholder interviews",
+        "reporting"
+      ],
+      "aliases": [
+        "technology risk",
+        "tech risk",
+        "it risk",
+        "ict risk",
+        "technology risk management",
+        "科技风险",
+        "技术风险",
+        "IT 风险"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "controls-assurance",
+      "canonical_title": "Controls Assurance / Testing Analyst",
+      "zh": "控制测试与鉴证",
+      "family": "technology-risk-assurance",
+      "definition": "Designs and executes controls testing programmes (ITGC, SOX, operational controls) and reports control effectiveness, often inside a bank or a professional-services assurance team.",
+      "core_responsibilities": [
+        "Execute design- and operating-effectiveness testing of controls",
+        "Document test results and exceptions to assurance standards",
+        "Support SOX / financial-controls programmes and regulator commitments"
+      ],
+      "core_skills": [
+        "controls testing",
+        "SOX",
+        "ITGC",
+        "workpaper documentation",
+        "sampling"
+      ],
+      "aliases": [
+        "controls assurance",
+        "controls testing",
+        "control testing",
+        "internal controls",
+        "sox testing",
+        "控制测试",
+        "内控测试",
+        "内部控制"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "internal-audit-tech",
+      "canonical_title": "Internal Auditor (Technology)",
+      "zh": "内部审计（科技）",
+      "family": "technology-risk-assurance",
+      "definition": "In-house third-line assurance over technology: plans and delivers audits of systems, cyber, projects and data, reporting to an audit committee rather than an external client.",
+      "core_responsibilities": [
+        "Plan and execute technology internal audits across systems, cyber and change programmes",
+        "Assess control design/effectiveness and agree management actions",
+        "Report to senior management and audit committee; follow up actions"
+      ],
+      "core_skills": [
+        "internal audit methodology",
+        "ITGC",
+        "risk-based audit planning",
+        "report writing",
+        "data analytics in audit"
+      ],
+      "aliases": [
+        "internal audit",
+        "internal auditor",
+        "group audit",
+        "group internal audit",
+        "technology internal audit",
+        "内部审计",
+        "内审"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "it-compliance",
+      "canonical_title": "IT Compliance Analyst",
+      "zh": "IT 合规",
+      "family": "technology-risk-assurance",
+      "definition": "Keeps technology operations compliant with regulatory and internal obligations: control attestations, policy compliance, audit liaison and evidence coordination.",
+      "core_responsibilities": [
+        "Map regulatory obligations to technology controls and monitor compliance",
+        "Coordinate audit/assurance requests and control attestations",
+        "Maintain policies, standards and exception registers"
+      ],
+      "core_skills": [
+        "compliance frameworks",
+        "policy mapping",
+        "control attestation",
+        "stakeholder coordination"
+      ],
+      "aliases": [
+        "it compliance",
+        "technology compliance",
+        "ict compliance",
+        "IT 合规",
+        "科技合规"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "tech-resilience",
+      "canonical_title": "Technology / Operational Resilience Analyst",
+      "zh": "科技韧性与运营韧性",
+      "family": "technology-risk-assurance",
+      "definition": "Ensures critical services survive disruption: business continuity, disaster recovery, incident and resilience testing, increasingly driven by APRA CPS 230.",
+      "core_responsibilities": [
+        "Maintain business continuity and disaster recovery plans and run tests",
+        "Map critical business services and tolerances (CPS 230 style)",
+        "Coordinate incident response exercises and post-incident reviews"
+      ],
+      "core_skills": [
+        "business continuity",
+        "disaster recovery",
+        "CPS 230",
+        "scenario testing",
+        "service mapping"
+      ],
+      "aliases": [
+        "technology resilience",
+        "operational resilience",
+        "business continuity",
+        "disaster recovery",
+        "科技韧性",
+        "运营韧性",
+        "业务连续性"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "ai-governance",
+      "canonical_title": "AI Governance Analyst",
+      "zh": "AI 治理",
+      "family": "ai-governance",
+      "definition": "Builds and operates the governance system for AI use: AI inventories/registers, risk assessment gates, policies and review boards, aligned to frameworks such as ISO/IEC 42001 and the NIST AI RMF.",
+      "core_responsibilities": [
+        "Maintain the AI use-case inventory and run risk/impact assessments",
+        "Operate AI review/approval processes and advise teams on obligations",
+        "Develop AI policies, standards and training aligned to external frameworks"
+      ],
+      "core_skills": [
+        "AI risk assessment",
+        "ISO/IEC 42001 / NIST AI RMF",
+        "policy drafting",
+        "model lifecycle awareness",
+        "stakeholder management"
+      ],
+      "aliases": [
+        "ai governance",
+        "artificial intelligence governance",
+        "ai assurance",
+        "ai audit",
+        "AI 治理",
+        "人工智能治理",
+        "AI 鉴证"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "responsible-ai",
+      "canonical_title": "Responsible AI Specialist",
+      "zh": "负责任 AI",
+      "family": "ai-governance",
+      "definition": "Works on fairness, transparency, safety and accountability of AI products in practice: bias testing, impact assessments, responsible-AI reviews embedded in delivery.",
+      "core_responsibilities": [
+        "Run responsible-AI / ethics reviews of models and products",
+        "Design and apply fairness, explainability and safety evaluations",
+        "Translate responsible-AI principles into engineering practice"
+      ],
+      "core_skills": [
+        "fairness/bias evaluation",
+        "model evaluation",
+        "AI impact assessment",
+        "Python (analysis)",
+        "communication"
+      ],
+      "aliases": [
+        "responsible ai",
+        "trustworthy ai",
+        "ai trust",
+        "ai safety",
+        "负责任 AI",
+        "可信 AI"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "ai-risk",
+      "canonical_title": "AI Risk Analyst",
+      "zh": "AI 风险",
+      "family": "ai-governance",
+      "definition": "Assesses and monitors risks from AI systems within an enterprise risk framework: use-case risk ratings, control requirements, incident and performance monitoring.",
+      "core_responsibilities": [
+        "Rate AI use-case risk and set control requirements",
+        "Monitor AI incidents, drift and control effectiveness",
+        "Integrate AI risk into enterprise risk reporting"
+      ],
+      "core_skills": [
+        "risk frameworks",
+        "AI/ML literacy",
+        "control design",
+        "reporting"
+      ],
+      "aliases": [
+        "ai risk",
+        "artificial intelligence risk",
+        "AI 风险"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "model-risk",
+      "canonical_title": "Model Risk Analyst (Validation)",
+      "zh": "模型风险与验证",
+      "family": "ai-governance",
+      "definition": "Independently validates models (credit, market, and increasingly AI/ML): challenges assumptions, tests performance, and enforces model governance standards — strongest in banking.",
+      "core_responsibilities": [
+        "Independently validate models: data, assumptions, performance, limitations",
+        "Document validation findings and track remediation",
+        "Maintain model inventory and governance standards"
+      ],
+      "core_skills": [
+        "statistics",
+        "model evaluation",
+        "Python/R",
+        "model governance",
+        "technical writing"
+      ],
+      "aliases": [
+        "model risk",
+        "model validation",
+        "model governance",
+        "模型风险",
+        "模型验证"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "ai-policy",
+      "canonical_title": "AI Policy Adviser",
+      "zh": "AI 政策",
+      "family": "ai-governance",
+      "definition": "Shapes rules for AI at government, regulator or corporate-affairs level: policy analysis, consultation responses, regulatory impact work.",
+      "core_responsibilities": [
+        "Analyse AI regulation and standards; brief decision-makers",
+        "Draft policy positions and consultation submissions",
+        "Coordinate with legal, risk and technical teams on obligations"
+      ],
+      "core_skills": [
+        "policy analysis",
+        "regulatory research",
+        "writing/briefing",
+        "AI literacy"
+      ],
+      "aliases": [
+        "ai policy",
+        "technology policy",
+        "digital policy",
+        "AI 政策",
+        "科技政策"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "data-ai-ethics",
+      "canonical_title": "Data & AI Ethics Adviser",
+      "zh": "数据与 AI 伦理",
+      "family": "ai-governance",
+      "definition": "Advises on ethical use of data and AI: ethics frameworks, impact assessments, review panels — adjacent to privacy and governance but values-focused.",
+      "core_responsibilities": [
+        "Run data/AI ethics impact assessments",
+        "Advise product and data teams on ethical use questions",
+        "Maintain ethics frameworks and review processes"
+      ],
+      "core_skills": [
+        "ethics frameworks",
+        "impact assessment",
+        "facilitation",
+        "policy writing"
+      ],
+      "aliases": [
+        "ai ethics",
+        "data ethics",
+        "digital ethics",
+        "AI 伦理",
+        "数据伦理"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "cyber-grc",
+      "canonical_title": "Cyber Security GRC Analyst",
+      "zh": "网安 GRC",
+      "family": "cyber-grc-privacy",
+      "definition": "Governance, risk and compliance for information security: security risk assessments, ISO 27001/Essential Eight alignment, security policies, audit support — not hands-on SOC work.",
+      "core_responsibilities": [
+        "Run security risk assessments and maintain the security risk register",
+        "Operate ISMS processes (ISO 27001, Essential Eight, NIST CSF) and policy lifecycle",
+        "Support security audits, certifications and client assurance questionnaires"
+      ],
+      "core_skills": [
+        "ISO 27001",
+        "Essential Eight / NIST CSF",
+        "risk assessment",
+        "security policy",
+        "audit support"
+      ],
+      "aliases": [
+        "grc",
+        "cyber grc",
+        "security grc",
+        "governance risk and compliance",
+        "cyber security grc",
+        "information security grc",
+        "网安 GRC",
+        "安全治理"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "security-compliance",
+      "canonical_title": "Security Compliance Analyst",
+      "zh": "安全合规",
+      "family": "cyber-grc-privacy",
+      "definition": "Keeps the organisation compliant with security standards and customer/regulator obligations: certification evidence, control monitoring, questionnaire responses.",
+      "core_responsibilities": [
+        "Maintain compliance with security certifications (ISO 27001, SOC 2, IRAP)",
+        "Collect and manage control evidence; respond to customer security reviews",
+        "Monitor control performance and drive remediation"
+      ],
+      "core_skills": [
+        "ISO 27001 / SOC 2",
+        "control evidence",
+        "GRC tooling",
+        "vendor questionnaires"
+      ],
+      "aliases": [
+        "security compliance",
+        "information security compliance",
+        "security assurance",
+        "soc 2",
+        "iso 27001",
+        "安全合规"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "cyber-risk",
+      "canonical_title": "Cyber Risk Analyst",
+      "zh": "网络风险",
+      "family": "cyber-grc-privacy",
+      "definition": "Quantifies and manages cyber risk at portfolio level: threat-informed risk assessments, risk reporting, control uplift prioritisation.",
+      "core_responsibilities": [
+        "Assess cyber risk across systems and projects",
+        "Report cyber risk posture to management",
+        "Prioritise and track control uplift programmes"
+      ],
+      "core_skills": [
+        "cyber risk frameworks",
+        "threat awareness",
+        "risk quantification basics",
+        "reporting"
+      ],
+      "aliases": [
+        "cyber risk",
+        "cyber security risk",
+        "information security risk",
+        "网络风险",
+        "网络安全风险"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "privacy",
+      "canonical_title": "Privacy Analyst / Officer",
+      "zh": "隐私",
+      "family": "cyber-grc-privacy",
+      "definition": "Operationalises privacy law (Privacy Act/APPs, GDPR exposure): privacy impact assessments, breach response support, privacy-by-design advice.",
+      "core_responsibilities": [
+        "Run privacy impact assessments on projects and products",
+        "Support data-breach assessment and notification processes",
+        "Advise teams on APPs/GDPR obligations and privacy by design"
+      ],
+      "core_skills": [
+        "Privacy Act / APPs",
+        "PIA methodology",
+        "data handling",
+        "advisory writing"
+      ],
+      "aliases": [
+        "privacy",
+        "privacy officer",
+        "privacy analyst",
+        "data protection",
+        "data privacy",
+        "隐私",
+        "数据保护"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "third-party-risk",
+      "canonical_title": "Third-Party Risk Analyst",
+      "zh": "第三方风险",
+      "family": "cyber-grc-privacy",
+      "definition": "Assesses and monitors risk from vendors and partners: due-diligence reviews, security assessments of suppliers, contract control requirements, ongoing monitoring.",
+      "core_responsibilities": [
+        "Run vendor security/risk assessments and due diligence",
+        "Track supplier risk remediation and ongoing monitoring",
+        "Maintain the third-party risk register and reporting"
+      ],
+      "core_skills": [
+        "vendor assessment",
+        "security questionnaires",
+        "contract control clauses",
+        "risk reporting"
+      ],
+      "aliases": [
+        "third party risk",
+        "third-party risk",
+        "vendor risk",
+        "supplier risk",
+        "tprm",
+        "第三方风险",
+        "供应商风险"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "operational-risk-tech",
+      "canonical_title": "Operational Risk Analyst (Technology)",
+      "zh": "运营风险（科技）",
+      "family": "cyber-grc-privacy",
+      "definition": "Line-2 oversight of non-financial risk with a technology flavour: incident analysis, control assurance reviews, risk-in-change, loss events.",
+      "core_responsibilities": [
+        "Review and challenge line-1 risk and control self-assessments",
+        "Analyse operational incidents and loss events; track actions",
+        "Provide risk oversight of technology change programmes"
+      ],
+      "core_skills": [
+        "operational risk frameworks",
+        "RCSA",
+        "incident analysis",
+        "challenge and reporting"
+      ],
+      "aliases": [
+        "operational risk",
+        "op risk",
+        "non-financial risk",
+        "运营风险",
+        "操作风险"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "regtech-compliance",
+      "canonical_title": "RegTech / Compliance Automation Analyst",
+      "zh": "合规自动化",
+      "family": "cyber-grc-privacy",
+      "definition": "Builds or configures technology that automates compliance work (AML/KYC screening, obligation management, reporting) — the engineering-adjacent side of compliance.",
+      "core_responsibilities": [
+        "Configure/implement compliance platforms and rules",
+        "Translate regulatory obligations into system logic and workflows",
+        "Analyse compliance data and improve monitoring coverage"
+      ],
+      "core_skills": [
+        "compliance domain (AML/KYC or obligations)",
+        "SQL / data analysis",
+        "workflow tooling",
+        "requirements writing"
+      ],
+      "aliases": [
+        "regtech",
+        "compliance automation",
+        "regulatory technology",
+        "aml analyst",
+        "kyc analyst",
+        "合规自动化",
+        "合规科技",
+        "监管科技"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "data-analyst",
+      "canonical_title": "Data Analyst",
+      "zh": "数据分析",
+      "family": "data-analytics",
+      "definition": "Turns business questions into analysis: SQL over warehouse data, dashboards, insight narratives. In the AU market the same title spans pure reporting through to light modelling — the posting decides.",
+      "core_responsibilities": [
+        "Query and prepare data (SQL) to answer business questions",
+        "Build and maintain dashboards and regular reporting",
+        "Communicate insights and recommendations to stakeholders"
+      ],
+      "core_skills": [
+        "SQL",
+        "Excel",
+        "a BI tool (Tableau/Power BI/Looker)",
+        "stakeholder communication",
+        "basic statistics"
+      ],
+      "aliases": [
+        "data analyst",
+        "data analytics",
+        "insights analyst",
+        "reporting analyst",
+        "analytics analyst",
+        "数据分析",
+        "数据分析师"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "bi-analyst",
+      "canonical_title": "Business Intelligence Analyst",
+      "zh": "商业智能",
+      "family": "data-analytics",
+      "definition": "Specialises in the reporting layer: semantic models, dashboards, self-service BI enablement — in many AU postings interchangeable with Data Analyst.",
+      "core_responsibilities": [
+        "Design and build BI dashboards and semantic models",
+        "Manage reporting pipelines and data definitions",
+        "Enable self-service analytics for business teams"
+      ],
+      "core_skills": [
+        "Power BI / Tableau",
+        "SQL",
+        "data modelling",
+        "DAX or LookML"
+      ],
+      "aliases": [
+        "business intelligence",
+        "bi analyst",
+        "bi developer",
+        "商业智能",
+        "BI 分析"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "product-analyst",
+      "canonical_title": "Product Analyst",
+      "zh": "产品分析",
+      "family": "data-analytics",
+      "definition": "Analytics embedded in a product team: funnels, experiments/A-B tests, feature metrics — the startup/tech industry's name for a data analyst close to product decisions.",
+      "core_responsibilities": [
+        "Define and track product metrics and funnels",
+        "Design and analyse experiments (A/B tests)",
+        "Partner with PMs/engineers on data-informed product decisions"
+      ],
+      "core_skills": [
+        "SQL",
+        "experimentation/statistics",
+        "product analytics tools (Amplitude/Mixpanel)",
+        "communication"
+      ],
+      "aliases": [
+        "product analyst",
+        "product analytics",
+        "growth analyst",
+        "产品分析",
+        "增长分析"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "analytics-engineer",
+      "canonical_title": "Analytics Engineer",
+      "zh": "分析工程",
+      "family": "data-analytics",
+      "definition": "Builds the transformed data layer analysts use: dbt/SQL models, testing, documentation — between data engineering and analysis.",
+      "core_responsibilities": [
+        "Build and test SQL/dbt transformation models",
+        "Define metrics layers and data documentation",
+        "Improve data quality and warehouse usability"
+      ],
+      "core_skills": [
+        "SQL",
+        "dbt",
+        "git",
+        "data modelling",
+        "a cloud warehouse (Snowflake/BigQuery)"
+      ],
+      "aliases": [
+        "analytics engineer",
+        "analytics engineering",
+        "dbt",
+        "分析工程师"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "data-engineer",
+      "canonical_title": "Data Engineer",
+      "zh": "数据工程",
+      "family": "data-analytics",
+      "definition": "Builds and operates data pipelines and platforms: ingestion, orchestration, warehousing, data quality at the infrastructure level.",
+      "core_responsibilities": [
+        "Build and maintain data pipelines and integrations",
+        "Operate warehouse/lake platforms and orchestration",
+        "Implement data quality, testing and monitoring"
+      ],
+      "core_skills": [
+        "Python",
+        "SQL",
+        "orchestration (Airflow etc.)",
+        "cloud (AWS/GCP/Azure)",
+        "data modelling"
+      ],
+      "aliases": [
+        "data engineer",
+        "data engineering",
+        "etl developer",
+        "data platform engineer",
+        "数据工程",
+        "数据工程师"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "data-governance",
+      "canonical_title": "Data Governance Analyst",
+      "zh": "数据治理",
+      "family": "data-analytics",
+      "definition": "Manages how data is defined, owned, controlled and kept fit for use: catalogues, lineage, data quality rules, stewardship — controls thinking applied to data.",
+      "core_responsibilities": [
+        "Maintain data catalogues, definitions and ownership",
+        "Define and monitor data quality rules and issues",
+        "Support compliance uses of data (privacy, retention, lineage)"
+      ],
+      "core_skills": [
+        "data quality",
+        "metadata/catalog tools",
+        "SQL",
+        "policy and stewardship processes"
+      ],
+      "aliases": [
+        "data governance",
+        "data quality",
+        "data steward",
+        "metadata",
+        "数据治理",
+        "数据质量"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "data-scientist",
+      "canonical_title": "Data Scientist",
+      "zh": "数据科学",
+      "family": "data-analytics",
+      "definition": "Builds statistical and machine-learning models for prediction and decision-making; in AU grad programs often rotates with analytics.",
+      "core_responsibilities": [
+        "Frame problems and build predictive/ML models",
+        "Evaluate model performance and communicate limitations",
+        "Ship analyses or models with engineering partners"
+      ],
+      "core_skills": [
+        "Python",
+        "machine learning",
+        "statistics",
+        "SQL",
+        "experiment design"
+      ],
+      "aliases": [
+        "data scientist",
+        "data science",
+        "machine learning",
+        "数据科学",
+        "数据科学家",
+        "机器学习"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "decision-scientist",
+      "canonical_title": "Decision Scientist",
+      "zh": "决策科学",
+      "family": "data-analytics",
+      "definition": "Applied data science aimed directly at business decisions — a tech-industry name for the analysis-heavy end of data science.",
+      "core_responsibilities": [
+        "Model business decisions and trade-offs quantitatively",
+        "Run causal/experimental analyses",
+        "Advise decision-makers with quantified recommendations"
+      ],
+      "core_skills": [
+        "statistics/causal inference",
+        "SQL",
+        "Python/R",
+        "communication"
+      ],
+      "aliases": [
+        "decision scientist",
+        "decision science",
+        "决策科学"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "graduate-program",
+      "canonical_title": "Graduate Program",
+      "zh": "毕业生项目",
+      "family": "student-pathways",
+      "definition": "Structured entry program for recent graduates, usually rotational, hired by stream (technology, risk, data…). The stream name, not 'graduate', carries the function.",
+      "core_responsibilities": [
+        "Rotate across teams within a stream (e.g. technology, risk, data)",
+        "Deliver supervised work with formal training and a cohort",
+        "Convert to a permanent role on completion"
+      ],
+      "core_skills": [
+        "varies by stream",
+        "learning agility",
+        "communication"
+      ],
+      "aliases": [
+        "graduate program",
+        "graduate programme",
+        "grad program",
+        "technology graduate",
+        "risk graduate",
+        "data graduate",
+        "毕业生项目",
+        "管培生",
+        "校招"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "vacation-program",
+      "canonical_title": "Vacation Program (Summer/Winter Vacationer)",
+      "zh": "假期实习项目",
+      "family": "student-pathways",
+      "definition": "Australia's name for the structured summer (Nov–Feb) or winter internship at banks and professional firms — usually the pipeline into the graduate program.",
+      "core_responsibilities": [
+        "Work in one team for 4–12 weeks over university vacation",
+        "Complete a program of training and networking events",
+        "Be assessed for a graduate-program return offer"
+      ],
+      "core_skills": [
+        "varies by stream",
+        "penultimate-year standing (often)"
+      ],
+      "aliases": [
+        "vacation program",
+        "vacationer",
+        "summer vacation program",
+        "winter vacation program",
+        "summer intern",
+        "vacation clerk",
+        "假期实习",
+        "暑期实习"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "internship",
+      "canonical_title": "Internship",
+      "zh": "实习",
+      "family": "student-pathways",
+      "definition": "General fixed-term student work experience outside the vacationer convention — common at tech companies, startups and year-round.",
+      "core_responsibilities": [
+        "Deliver a scoped project or team work for a fixed term",
+        "Learn under a named supervisor/mentor"
+      ],
+      "core_skills": [
+        "varies by role",
+        "current enrolment (usually required)"
+      ],
+      "aliases": [
+        "internship",
+        "intern",
+        "student placement",
+        "实习",
+        "实习生"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "industry-placement",
+      "canonical_title": "Industry Placement",
+      "zh": "行业实习安置",
+      "family": "student-pathways",
+      "definition": "Work term arranged as part of a degree (work-integrated learning), often credit-bearing; length and pay vary — check both before applying.",
+      "core_responsibilities": [
+        "Complete a degree-linked work term with academic requirements",
+        "Report learning outcomes to the university"
+      ],
+      "core_skills": [
+        "varies by degree",
+        "enrolment in an eligible program"
+      ],
+      "aliases": [
+        "industry placement",
+        "placement",
+        "work integrated learning",
+        "wil",
+        "行业实习",
+        "实习安置"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "cadetship",
+      "canonical_title": "Cadetship",
+      "zh": "学员制",
+      "family": "student-pathways",
+      "definition": "Earn-while-you-study arrangement: part-time work during the degree plus structured development, historically strong in accounting and engineering.",
+      "core_responsibilities": [
+        "Work part-time during study with structured training",
+        "Progress to full-time on graduation"
+      ],
+      "core_skills": [
+        "varies by field",
+        "capacity to work part-time year-round"
+      ],
+      "aliases": [
+        "cadetship",
+        "cadet",
+        "学员制"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "co-op",
+      "canonical_title": "Co-op Program",
+      "zh": "产学合作项目",
+      "family": "student-pathways",
+      "definition": "University-run industry scholarship programs combining sponsored study with employer placements (e.g. UNSW Co-op); entry is via the university, not job boards.",
+      "core_responsibilities": [
+        "Complete sponsored placements with partner employers during the degree",
+        "Meet the scholarship's academic and participation requirements"
+      ],
+      "core_skills": [
+        "varies by program",
+        "entry via university application rounds"
+      ],
+      "aliases": [
+        "co-op",
+        "coop",
+        "co-op scholarship",
+        "co-op program",
+        "产学合作"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "software-engineer-grad",
+      "canonical_title": "Software Engineer (Graduate / Junior)",
+      "zh": "软件工程（毕业生/初级）",
+      "family": "software-early-career",
+      "definition": "Early-career software development: building features under review, learning the codebase and engineering practice. Titles vary widely across employers.",
+      "core_responsibilities": [
+        "Implement features and fixes under code review",
+        "Write tests and participate in engineering process",
+        "Learn the team's stack and architecture"
+      ],
+      "core_skills": [
+        "a programming language (Python/Java/TypeScript…)",
+        "git",
+        "testing",
+        "CS fundamentals"
+      ],
+      "aliases": [
+        "graduate software engineer",
+        "junior software engineer",
+        "software engineer",
+        "software developer",
+        "graduate developer",
+        "junior developer",
+        "associate software engineer",
+        "软件工程师",
+        "初级开发",
+        "开发工程师"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "technology-analyst",
+      "canonical_title": "Technology Analyst",
+      "zh": "科技分析师",
+      "family": "software-early-career",
+      "definition": "Banks' and consultancies' umbrella title for early-career technology roles — the actual work (engineering, support, analysis) is defined by the team, not the title.",
+      "core_responsibilities": [
+        "Deliver technology work within an assigned team (build, support or analysis)",
+        "Document and improve processes/systems"
+      ],
+      "core_skills": [
+        "varies by team",
+        "SQL or a programming language",
+        "communication"
+      ],
+      "aliases": [
+        "technology analyst",
+        "tech analyst",
+        "it analyst",
+        "technology consultant",
+        "科技分析师",
+        "技术分析师"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    },
+    {
+      "id": "it-graduate",
+      "canonical_title": "IT / Digital Graduate",
+      "zh": "IT 毕业生",
+      "family": "software-early-career",
+      "definition": "Government and corporate naming for technology graduate intakes ('ICT Graduate', 'Digital Graduate') — usually rotational across infrastructure, data, cyber and delivery.",
+      "core_responsibilities": [
+        "Rotate across technology functions in a structured graduate intake",
+        "Deliver supervised project work per rotation"
+      ],
+      "core_skills": [
+        "varies by rotation",
+        "learning agility"
+      ],
+      "aliases": [
+        "it graduate",
+        "ict graduate",
+        "digital graduate",
+        "technology graduate program",
+        "IT 毕业生",
+        "数字化毕业生"
+      ],
+      "seniority_variants": {},
+      "observed_titles": []
+    }
+  ],
+  "relationships": [
+    {
+      "type": "equivalent",
+      "from": "data-analyst",
+      "to": "bi-analyst",
+      "evidence": "Many AU postings use the two titles for the same responsibilities (SQL + dashboarding + stakeholder reporting); where a posting is dashboard-platform-centric it leans BI, but the sets are interchangeable in search.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "equivalent",
+      "from": "vacation-program",
+      "to": "internship",
+      "evidence": "In the AU market 'Summer Vacationer' / 'Vacation Program' is the professional-services and banking name for a summer internship; tech companies advertise the same thing as 'Intern'. Searching one and not the other halves student recall.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "equivalent",
+      "from": "ai-governance",
+      "to": "responsible-ai",
+      "evidence": "Industry postings frequently merge the two ('Responsible AI Governance'); governance-flavoured postings emphasise process and registers, responsible-AI-flavoured ones emphasise evaluation practice, but duties largely coincide.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "it-audit",
+      "to": "internal-audit-tech",
+      "evidence": "Both test technology controls, document findings and agree actions; they differ in posture (external/co-source client service vs in-house third line reporting to an audit committee).",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "it-audit",
+      "to": "controls-assurance",
+      "evidence": "Controls testing (ITGC/SOX design and operating effectiveness) is the shared core; controls-assurance roles sit inside programmes rather than audits and usually carry no audit opinion.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "it-audit",
+      "to": "technology-risk",
+      "evidence": "Shared control-framework knowledge and risk assessment; audit assures controls after the fact while technology risk advises and monitors in-line (line 1/2 vs line 3 and external).",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "technology-risk",
+      "to": "operational-risk-tech",
+      "evidence": "Both run risk assessments and control oversight; operational risk is broader than technology and usually line 2 challenge rather than embedded advice.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "technology-risk",
+      "to": "cyber-risk",
+      "evidence": "Cyber risk is the security-specific subset of technology risk; registers, assessment method and reporting lines largely coincide.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "technology-risk",
+      "to": "tech-resilience",
+      "evidence": "CPS 230 pushed resilience work into technology-risk teams; service mapping, scenario testing and incident oversight appear in both sets of postings.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "cyber-grc",
+      "to": "security-compliance",
+      "evidence": "Both operate ISMS processes and evidence; GRC roles skew to risk assessment and policy, compliance roles to certifications and customer assurance.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "cyber-grc",
+      "to": "cyber-risk",
+      "evidence": "Security risk assessment is shared; cyber-risk roles focus on portfolio risk reporting, GRC roles add policy/compliance operations.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "cyber-grc",
+      "to": "third-party-risk",
+      "evidence": "Vendor security assessment is a standing GRC duty; dedicated TPRM roles do the same assessment work at depth across a supplier portfolio.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "it-compliance",
+      "to": "security-compliance",
+      "evidence": "Shared obligation-to-control mapping and attestation work; differs mainly in scope (all technology obligations vs security standards).",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "it-compliance",
+      "to": "regtech-compliance",
+      "evidence": "Both translate obligations into controls/processes; RegTech roles implement them in software and lean on data/configuration skills.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "privacy",
+      "to": "data-ai-ethics",
+      "evidence": "Impact-assessment method and advisory posture are shared; privacy is law-anchored (APPs) while ethics extends beyond legal compliance.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "privacy",
+      "to": "data-governance",
+      "evidence": "Retention, access and lawful-use obligations make privacy and data governance overlap on data handling controls, catalogues and lineage.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "ai-risk",
+      "to": "model-risk",
+      "evidence": "Both assess model behaviour, limitations and controls; model risk is the regulated banking discipline with independent validation standards, AI risk the broader enterprise version.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "ai-governance",
+      "to": "ai-policy",
+      "evidence": "Policy roles write the external/internal rules; governance roles operationalise them. Postings share framework literacy (ISO 42001, NIST AI RMF, EU AI Act awareness).",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "ai-governance",
+      "to": "ai-risk",
+      "evidence": "AI risk assessment is the core shared activity; governance adds inventories, review boards and policy lifecycle.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "ai-governance",
+      "to": "data-governance",
+      "evidence": "AI governance frameworks sit on data governance foundations (lineage, quality, ownership); postings increasingly combine them as 'Data & AI Governance'.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "data-analyst",
+      "to": "product-analyst",
+      "evidence": "SQL-plus-insight work is shared; product analysts add experimentation and sit in product teams rather than central analytics.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "data-analyst",
+      "to": "data-scientist",
+      "evidence": "Graduate-level postings overlap heavily (SQL, Python, statistics); data-science roles add model building as the deliverable.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "data-scientist",
+      "to": "decision-scientist",
+      "evidence": "Same toolkit (statistics, causal inference, Python/SQL); decision-science postings weight business-decision framing over model shipping.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "analytics-engineer",
+      "to": "data-engineer",
+      "evidence": "Both build pipeline/transformation code with testing and git; analytics engineering stays in SQL/dbt on the warehouse while data engineering owns ingestion and platform.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "analytics-engineer",
+      "to": "bi-analyst",
+      "evidence": "Both own the reporting data layer; analytics engineers build the models BI analysts consume, and smaller companies merge the two.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "internship",
+      "to": "industry-placement",
+      "evidence": "Both are fixed-term student work; placements are degree-linked and sometimes unpaid/credit-bearing — pay and credit terms must be checked per posting.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "similar",
+      "from": "cadetship",
+      "to": "graduate-program",
+      "evidence": "Both are structured employer programs with training and conversion; cadetships run during the degree part-time, graduate programs after it full-time.",
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "cross_industry",
+      "from": "it-audit",
+      "to": "technology-risk",
+      "evidence": "The same ITGC/controls function is advertised as 'IT External Audit' or 'Technology Assurance' in professional services, 'Technology Risk' in banks and insurers, and 'ICT Audit' in government — one function, three industry vocabularies.",
+      "industries": [
+        "professional services",
+        "banking & insurance",
+        "government"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "cross_industry",
+      "from": "model-risk",
+      "to": "ai-risk",
+      "evidence": "Banks govern AI models inside existing model-risk/validation functions; tech and corporates advertise the same oversight work as 'AI Risk'. A student searching only one vocabulary misses the other industry entirely.",
+      "industries": [
+        "banking",
+        "technology & corporate"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "cross_industry",
+      "from": "product-analyst",
+      "to": "bi-analyst",
+      "evidence": "Startups/tech name the analysis function 'Product Analyst'; corporates and banks advertise comparable duties as 'BI/Insights Analyst'.",
+      "industries": [
+        "technology & startups",
+        "banking & corporate"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "cross_industry",
+      "from": "decision-scientist",
+      "to": "data-scientist",
+      "evidence": "'Decision Scientist' is largely a tech-industry label for applied, analysis-heavy data science advertised elsewhere as 'Data Scientist'.",
+      "industries": [
+        "technology",
+        "general"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "cross_industry",
+      "from": "technology-analyst",
+      "to": "software-engineer-grad",
+      "evidence": "Banks and consultancies title early-career engineers 'Technology Analyst' / 'Analyst, Technology'; tech companies advertise the same entry work as 'Graduate Software Engineer'.",
+      "industries": [
+        "banking & consulting",
+        "technology"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "cross_industry",
+      "from": "it-graduate",
+      "to": "graduate-program",
+      "evidence": "Government intakes advertise 'ICT/Digital Graduate' programs; the private sector lists the same rotational entry as a 'Technology stream' of its graduate program.",
+      "industries": [
+        "government",
+        "private sector"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "transferable",
+      "from": "it-audit",
+      "to": "cyber-grc",
+      "evidence": "Audit's control-framework fluency, risk assessment and evidence discipline map directly onto ISMS and security-risk work; the gap is security-specific standards knowledge.",
+      "shared_skills": [
+        "control frameworks",
+        "risk assessment",
+        "evidence collection & documentation",
+        "audit/assurance process"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "transferable",
+      "from": "it-audit",
+      "to": "data-governance",
+      "evidence": "Controls thinking (ownership, quality rules, lineage, attestation) is the substance of data governance; audit backgrounds are routinely hired into it.",
+      "shared_skills": [
+        "controls design",
+        "data quality testing",
+        "documentation",
+        "stakeholder interviews"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "transferable",
+      "from": "it-audit",
+      "to": "ai-governance",
+      "evidence": "AI governance is assurance applied to the AI lifecycle: inventories, risk gates, independent review — audit method plus AI literacy.",
+      "shared_skills": [
+        "assurance method",
+        "risk assessment",
+        "framework mapping",
+        "report writing"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "transferable",
+      "from": "it-audit",
+      "to": "data-analyst",
+      "evidence": "Audit data testing (CAATs, reconciliations, sampling in SQL/Excel) builds the same muscles as analyst reporting work; the gap is BI tooling and business-metric fluency.",
+      "shared_skills": [
+        "SQL",
+        "Excel",
+        "data testing",
+        "written analysis"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "transferable",
+      "from": "data-scientist",
+      "to": "model-risk",
+      "evidence": "Model validation hires the same statistics/ML skills applied adversarially: challenge assumptions, test performance, document limitations.",
+      "shared_skills": [
+        "statistics",
+        "model evaluation",
+        "Python/R",
+        "technical writing"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "transferable",
+      "from": "data-analyst",
+      "to": "analytics-engineer",
+      "evidence": "Analysts who version their SQL and learn dbt are the standard pipeline into analytics engineering.",
+      "shared_skills": [
+        "SQL",
+        "data modelling",
+        "warehouse fluency"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "transferable",
+      "from": "data-engineer",
+      "to": "software-engineer-grad",
+      "evidence": "Both are software engineering with different domains; pipelines, testing and cloud transfer directly.",
+      "shared_skills": [
+        "Python",
+        "git",
+        "testing",
+        "cloud services"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    },
+    {
+      "type": "transferable",
+      "from": "privacy",
+      "to": "ai-governance",
+      "evidence": "Privacy impact assessment practice extends naturally to AI impact assessment; both operationalise principles into review gates.",
+      "shared_skills": [
+        "impact assessment",
+        "regulatory mapping",
+        "advisory writing"
+      ],
+      "urls": [],
+      "confidence": "provisional",
+      "status": "provisional"
+    }
+  ]
+}

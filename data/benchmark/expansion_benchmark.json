@@ -1,0 +1,2369 @@
+{
+  "meta": {
+    "version": "0.1.0",
+    "created": "2026-12-04",
+    "labelling": "Labels are the research agents' responsibility-based classifications (made while reading each posting, before any matching code existed), adjudicated by hand in 5 cases listed below. kind=false_friend marks postings whose title sounds like a target role but whose duties are different; label_role is set only when the duties belong to another known role. False-friend seniority is read from the title (Graduate/Intern) because trap records carry no seniority field.",
+    "adjudications": [
+      "AI Risk Specialist -> {'confidence': 'provisional'}",
+      "Technology Cyber Graduate Program (Cyber Specialist Grad) -> {'suggested_canonical': 'graduate-program'}",
+      "NSW Government Graduate Program (Digital Stream) -> {'suggested_canonical': 'it-graduate'}",
+      "Australian Government Graduate Program - Digital (Including ICT) Stream -> {'suggested_canonical': 'it-graduate'}",
+      "ASD 2027 Graduate Program (streams incl. 'Technologist') -> {'suggested_canonical': 'it-graduate'}",
+      "UBS 2026 Women's Insight Program - Global Banking, Sydney -> {'suggested_canonical': 'insight-program'}",
+      "Optiver Career Kickstarter: trap -> insight-program (it is an insight event; insight programs are now a role)",
+      "Westpac Technology & Cyber Graduate Program: dropped as a tech-risk trap (verified program page shows a cyber rotation program incl. a governance rotation)"
+    ],
+    "caveat": "Corpus and ontology observed titles come from the same research. Out-of-sample results use the frozen seed ontology (data/benchmark/ontology_seed_v0.1.0.json), written before this research was read."
+  },
+  "items": [
+    {
+      "title": "Senior Consultant - Technology Risk - Financial Services",
+      "employer": "EY",
+      "location": "Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Support financial audit teams by identifying financial-reporting IT risks",
+        "Evaluate ITGC design and operating effectiveness; test application controls",
+        "Deliver controls assurance reporting (GS 007, ASAE 3150, SOC 1, SOC 2)",
+        "Technology risk services for regulatory compliance incl. CPS 234 and CPS 230",
+        "Assess third-party/vendor technology risk"
+      ],
+      "skills": [
+        "ITGC",
+        "application controls",
+        "SOC 1/2",
+        "ASAE 3150",
+        "GS 007",
+        "CPS 230/234",
+        "financial services domain"
+      ],
+      "label_role": "it-audit",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://careers.ey.com/ey/job/Sydney-Senior-Consultant-Technology-Risk-Financial-Services-NSW-2000/1419494333/"
+    },
+    {
+      "title": "Digital Assurance - Multiple Opportunities Available",
+      "employer": "Deloitte",
+      "location": "Sydney NSW (also Melbourne, Brisbane, Perth)",
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [
+        "Deliver audits of clients' systems, data and cybersecurity controls",
+        "Engagement planning and leading components of fieldwork",
+        "Evaluate control design and test effectiveness across IT processes",
+        "Third-party assurance (SOC 1, SOC 2, ASAE 3150/3402/3100)",
+        "Support internal audit and controls advisory engagements"
+      ],
+      "skills": [
+        "SOC 1/2",
+        "ASAE 3150/3402/3100",
+        "CPS 230/234",
+        "IT internal audit",
+        "CISA or CA"
+      ],
+      "label_role": "it-audit",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs.deloitte.com.au/job/Sydney-IT-Audit-Multiple-Opportunities-Available-NSW/1330502666/"
+    },
+    {
+      "title": "Vacationer Program | A&A | IT Controls",
+      "employer": "Deloitte",
+      "location": "Sydney NSW",
+      "seniority": "intern",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "it-audit",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.deloitte.com.au/job/Sydney-Vacationer-Program-A&A-IT-Controls-NSW/1356795866/"
+    },
+    {
+      "title": "Graduate Program | A&A | IT Controls",
+      "employer": "Deloitte",
+      "location": "Perth WA (program also ran in other cities)",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "CISA study support mentioned on Deloitte student pages for the Technology Audit team"
+      ],
+      "label_role": "it-audit",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.deloitte.com.au/job/Perth-Graduate-Program-A&A-IT-Controls-WA/1356795566"
+    },
+    {
+      "title": "Senior Consultant - IT Audit",
+      "employer": "KPMG Australia",
+      "location": "Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "search snippet cited minimum 2 years audit/risk experience and technology risk and controls knowledge"
+      ],
+      "label_role": "it-audit",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.smartrecruiters.com/KPMGAustralia1/6000000000903548"
+    },
+    {
+      "title": "Manager - Tech Risk Assurance",
+      "employer": "KPMG Australia",
+      "location": "Sydney NSW (or Melbourne/Brisbane)",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [
+        "Search snippet: IS Auditor in the national Audit Professional Practice Department's Tech Risk Assurance (TRA) team",
+        "Leads technology risk engagements and IT general controls work supporting audits"
+      ],
+      "skills": [
+        "IS audit",
+        "ITGC"
+      ],
+      "label_role": "it-audit",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://www.jobsearch.com.au/job/1367437c-8c9e-4f8c-ab7a-f0b0020b6cd4"
+    },
+    {
+      "title": "Technology Assurance Senior Consultant",
+      "employer": "Pitcher Partners",
+      "location": "Melbourne VIC",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Search snippet: IT audit procedures supporting financial statement audits",
+        "Reports into Technology Assurance & Advisory practice (external audit support plus technology audit/advisory)"
+      ],
+      "skills": [],
+      "label_role": "it-audit",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://www.pitcher.com.au/job-offer/technology-assurance-senior-consultant/"
+    },
+    {
+      "title": "Senior Associate, Technology Risk",
+      "employer": "Grant Thornton Australia",
+      "location": "Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Lead technical assessments of clients' IT environments",
+        "Interview users and business leaders to identify IT risks",
+        "Find security vulnerabilities, misconfigurations and control gaps; recommend fixes",
+        "Manage on-site engagements and oversee junior staff",
+        "Review report quality and present findings"
+      ],
+      "skills": [
+        "technology general controls",
+        "SOC 2",
+        "NIST CSF",
+        "ISO 27001",
+        "CPS 234",
+        "change/project management"
+      ],
+      "label_role": "technology-risk",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtin.com/job/senior-associate-technology-risk/7273095"
+    },
+    {
+      "title": "BDO Graduate Program - Technology Risk & Advisory",
+      "employer": "BDO",
+      "location": "Canberra ACT",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "technology-risk",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/bdo/jobs/bdo-graduate-program-technology-risk-advisory-2/"
+    },
+    {
+      "title": "Manager Technology Risk",
+      "employer": "Commonwealth Bank (CBA)",
+      "location": "Sydney NSW",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [
+        "Search snippet: in-house technology risk role; ideal background includes Technology Audit, Software Engineering or related field"
+      ],
+      "skills": [],
+      "label_role": "technology-risk",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://www.efinancialcareers.co.uk/jobs-Australia-Sydney-Manager_Technology_Risk.id24765022"
+    },
+    {
+      "title": "Head of Information Technology, Information Security and Project Delivery Risk",
+      "employer": "Rest (Rest Super)",
+      "location": "Sydney NSW (or Melbourne)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Lead the Information & Transformation Risk team (line 2)",
+        "Independent challenge to technology/data/delivery teams on IT, cyber, project and data risks",
+        "Design and maintain information and transformation risk frameworks aligned to regulation",
+        "Lead second-line controls testing, assurance and risk reviews",
+        "Risk reporting to executive forums and boards"
+      ],
+      "skills": [
+        "CISSP/CISA (desired)",
+        "COBIT",
+        "NIST",
+        "ISO 27001",
+        "SPS 220",
+        "CPS 230/234",
+        "SOCI",
+        "Voluntary AI Safety Standard",
+        "board reporting"
+      ],
+      "label_role": "technology-risk",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs.smartrecruiters.com/Rest1/744000122222539"
+    },
+    {
+      "title": "Consultant and Senior Consultant - Business Assurance and Advisory Services - Technology Assurance",
+      "employer": "EY",
+      "location": "Sydney NSW",
+      "seniority": "junior",
+      "eligibility": null,
+      "responsibilities": [
+        "Run assurance/advisory projects: process walkthroughs, risk assessments, controls evaluation",
+        "Design and implement business process and financial controls frameworks",
+        "Assurance work across financial risk, SOX and other regulatory frameworks",
+        "Controls transformation and process improvement",
+        "Prepare findings reports; mentor juniors"
+      ],
+      "skills": [
+        "business process controls",
+        "SOX",
+        "ITGC exposure (desirable)",
+        "data analytics/automation/AI tools (desirable)",
+        "CA/CIA/CPA/CISA (advantageous)"
+      ],
+      "label_role": "controls-assurance",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://careers.ey.com/ey/job/Sydney-Consultant-and-Senior-Consultant-Business-Assurance-and-Advisory-Services-Technology-Assurance-NSW-2000/1366539233/"
+    },
+    {
+      "title": "Analyst | IT Controls Assurance | Sydney",
+      "employer": "Deloitte",
+      "location": "Sydney NSW",
+      "seniority": "junior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "search snippet cited ASAE 3150, SOC 1 and SOC 2 as highly regarded"
+      ],
+      "label_role": "controls-assurance",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.deloitte.com.au/job/Sydney-Analyst-IT-Controls-Assurance-Sydney-NSW/1358137866/"
+    },
+    {
+      "title": "Manager Line 1 Assurance",
+      "employer": "Macquarie Group",
+      "location": "Sydney NSW",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [
+        "Design, build and maintain automated assurance tests for critical controls",
+        "Conduct risk and controls assurance reviews",
+        "Work with technology, data and risk teams",
+        "Share data-driven insights with stakeholders",
+        "Support actions strengthening control effectiveness"
+      ],
+      "skills": [
+        "automated controls assurance",
+        "continuous monitoring",
+        "external audit or operational risk background",
+        "AI-driven control testing (desirable)"
+      ],
+      "label_role": "controls-assurance",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Automated-Assurance-Manager/23592"
+    },
+    {
+      "title": "Manager - Technology Controls Assurance",
+      "employer": "Hostplus",
+      "location": "Melbourne VIC",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "controls-assurance",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://www.livehire.com/careers/hostplus/job/QR3GD"
+    },
+    {
+      "title": "Senior Analyst, Technology Audit",
+      "employer": "Westpac Group",
+      "location": "Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Search snippet: execution of selected technology audits across the Westpac Group",
+        "Identify key technology risks within an audit unit; evaluate whether technology controls are adequate and effective"
+      ],
+      "skills": [
+        "~5 years experience typically required"
+      ],
+      "label_role": "internal-audit-tech",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://hatch.team/role/ext_202573"
+    },
+    {
+      "title": "Manager, Technology and Cyber Audit",
+      "employer": "Commonwealth Bank (CBA)",
+      "location": "Sydney NSW",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [
+        "Search snippet: team gives assurance over the bank's technology platforms, systems and controls (Technology & Cyber team within Group Audit)"
+      ],
+      "skills": [],
+      "label_role": "internal-audit-tech",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://www.efinancialcareers.com/jobs-Australia-Sydney-Manager_Technology_and_Cyber_Audit.id24868065"
+    },
+    {
+      "title": "Senior Technology Auditor",
+      "employer": "Suncorp Group",
+      "location": "Sydney NSW (also advertised Brisbane)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Search snippet: independent assurance across technology controls and risk environments",
+        "Deliver audits across platforms including cloud, applications and security"
+      ],
+      "skills": [],
+      "label_role": "internal-audit-tech",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.y-axis.com/jobs/senior-technology-auditor-suncorp-group"
+    },
+    {
+      "title": "IT Internal Audit Manager",
+      "employer": "QBE Insurance",
+      "location": "Sydney NSW",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [
+        "Lead end-to-end Technology and Cyber audit engagements (scoping, timelines, stakeholders)",
+        "Ensure audits follow the Group Audit Manual",
+        "Assess risks and design audit work programs",
+        "Evaluate design and operating effectiveness of controls",
+        "Communicate findings, track remediation, coach juniors"
+      ],
+      "skills": [
+        "CISA",
+        "CISSP",
+        "CRISC",
+        "COBIT",
+        "ITIL",
+        "ISO 27001",
+        "NIST",
+        "data analytics",
+        "financial services"
+      ],
+      "label_role": "internal-audit-tech",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtinsydney.au/job/it-internal-audit-manager/7337386"
+    },
+    {
+      "title": "Technology Resilience Lead",
+      "employer": "Rest (Rest Super)",
+      "location": "Sydney NSW (Melbourne considered)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Lead annual disaster-recovery testing programme (scenarios, exercises, reporting)",
+        "Drive remediation: log issues in BCM/GRC tools, track owners, escalate overdue items",
+        "Coordinate with BCM, vendor management and compliance to meet regulatory requirements",
+        "Vendor assurance: validate DR capabilities and follow up remediation",
+        "Own the ServiceNow DR module; embed DR/test planning org-wide"
+      ],
+      "skills": [
+        "BCM/DR/operational resilience",
+        "APRA standards",
+        "ServiceNow GRC",
+        "IT infrastructure/cloud background",
+        "stakeholder engagement"
+      ],
+      "label_role": "tech-resilience",
+      "label_family": "technology-risk-assurance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs.smartrecruiters.com/Rest1/744000099673186-technology-resilience-lead"
+    },
+    {
+      "title": "Manager - Assurance AI Client Services",
+      "employer": "EY (Ernst & Young Australia)",
+      "location": "Sydney NSW (hybrid; other AU locations possible)",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [
+        "Lead AI assurance and advisory engagements covering AI governance, controls, AI-ready data, and AI systems/models",
+        "Perform AI data and model assurance: data readiness/quality, model performance, explainability, fairness, risk",
+        "Manage end-to-end client delivery (workplans, budgets, stakeholders, project teams)",
+        "Build the AI Client Services practice: offerings, proposals, reusable assets, guidance for audit and technology risk teams"
+      ],
+      "skills": [
+        "AI governance/risk/controls",
+        "ML concepts and model lifecycle",
+        "model testing and validation",
+        "data quality/readiness assessment",
+        "audit analytics / technology risk background accepted",
+        "cloud AI platforms (Azure/AWS/GCP) desirable"
+      ],
+      "label_role": "ai-governance",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://careers.ey.com/ey/job/Sydney-Manager-Assurance-AI-Client-Services-NSW-2000/1416687933/"
+    },
+    {
+      "title": "Head of AI Governance",
+      "employer": "NAB (AI Centre of Excellence)",
+      "location": "Sydney CBD NSW (also advertised Melbourne)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "enterprise AI governance frameworks and decision forums",
+        "AI policies and controls",
+        "regulatory engagement, audits, external AI reporting"
+      ],
+      "label_role": "ai-governance",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://careers.pageuppeople.com/410/fb/en/job/807815/head-of-ai-governance"
+    },
+    {
+      "title": "Senior Manager Data & AI Governance",
+      "employer": "Australian Financial Complaints Authority (AFCA)",
+      "location": "Sydney NSW (hybrid)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Own and maintain data and AI governance frameworks aligned with regulation and Australia's AI Ethics Principles",
+        "Set data quality standards; evaluate AI tools for accuracy, bias, reliability and fitness for purpose",
+        "Integrate data/AI governance with privacy, information management and information security",
+        "Lead cross-functional governance forums; maintain enterprise inventories of approved data and AI tools"
+      ],
+      "skills": [
+        "GRC or technology experience with AI/data governance focus",
+        "AI/emerging-tech governance framework design in regulated environments",
+        "cross-functional governance committees",
+        "stakeholder management"
+      ],
+      "label_role": "ai-governance",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtin.com/job/senior-manager-data-ai-governance/9833971"
+    },
+    {
+      "title": "AI Governance Analyst",
+      "employer": "Transgrid",
+      "location": "Sydney NSW",
+      "seniority": "junior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "AI risk management and model governance (per listing snippet)",
+        "NSW AI Assurance Framework familiarity",
+        "responsible AI frameworks (e.g. OWASP)"
+      ],
+      "label_role": "ai-governance",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://careers.transgrid.com.au/job/Sydney-AI-Governance-Analyst-NSW/1366552666/"
+    },
+    {
+      "title": "AI Governance Lead",
+      "employer": "Western Sydney University (Data Office)",
+      "location": "Parramatta NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Design and implement an enterprise-wide AI governance model across education, research and operations",
+        "Create governance frameworks, policies, standards and controls for AI adoption",
+        "Act as central contact for AI governance advice on risk, compliance, regulation and responsible AI",
+        "Lead AI risk and assurance work including bias, privacy, cyber security and transparency",
+        "Embed governance into the AI lifecycle from design through monitoring"
+      ],
+      "skills": [
+        "governance, risk and compliance experience",
+        "AI governance frameworks and responsible AI principles",
+        "policy and framework drafting",
+        "stakeholder advisory"
+      ],
+      "label_role": "ai-governance",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://careers.westernsydney.edu.au/job/ai-governance-lead-in-parramatta-au-jid-440"
+    },
+    {
+      "title": "AI Corporate Governance Specialist",
+      "employer": "University of Technology Sydney (Human Technology Institute)",
+      "location": "Ultimo, Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Research how AI is used and governed in Australian for-profit and not-for-profit organisations",
+        "Draft thought-leadership pieces to inform the market",
+        "Develop case studies with organisations applying AI",
+        "Create practical AI governance tools and templates",
+        "Engage directors and senior leaders; contribute to workshops and events"
+      ],
+      "skills": [
+        "corporate governance knowledge",
+        "tech sector / AI experience",
+        "responsible technology commitment (human rights, social justice)",
+        "research and executive engagement"
+      ],
+      "label_role": "ai-governance",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.ethicaljobs.com.au/members/uts/ai-and-corporate-governance-specialist-1"
+    },
+    {
+      "title": "AI Governance Lead",
+      "employer": "Intelligen Group",
+      "location": "Sydney NSW (hybrid)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Help clients build AI governance frameworks, operating models and decision-making processes",
+        "Evaluate AI use cases for governance, privacy, security, ethical and regulatory concerns",
+        "Create responsible AI principles, governance guardrails and risk assessment methods",
+        "Work with solution architects and AI specialists to embed governance into AI design and delivery"
+      ],
+      "skills": [
+        "7+ years AI/data governance, tech risk, responsible AI, model risk or compliance",
+        "responsible AI principles and emerging regulation",
+        "governance framework/policy/control drafting",
+        "consulting and stakeholder engagement"
+      ],
+      "label_role": "ai-governance",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://apply.workable.com/intelligen-group/jobs/view/87EC989AD7.md"
+    },
+    {
+      "title": "Intern - Data & AI Governance",
+      "employer": "APA Group",
+      "location": "Melbourne VIC (non-Sydney)",
+      "seniority": "intern",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "12-week summer internship (Nov 2026 - Feb 2027 intake)"
+      ],
+      "label_role": "ai-governance",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/apa-group/jobs/apa-group-intern-electrical-engineer-2-2-4-2-2-4/"
+    },
+    {
+      "title": "Consultant - Trustworthy AI",
+      "employer": "Deloitte",
+      "location": "Sydney NSW / Brisbane QLD",
+      "seniority": "junior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "AI governance best practices",
+        "AI-related regulations and ethical standards",
+        "NIST AI RMF",
+        "ISO/IEC 42001",
+        "AIGP accreditation (desirable)"
+      ],
+      "label_role": "responsible-ai",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.deloitte.com.au/job/Sydney-Consultant-Trustworthy-AI-SydneyBrisbane-NSW/1332127066"
+    },
+    {
+      "title": "Responsible AI Manager",
+      "employer": "KPMG Australia (Trusted AI Office)",
+      "location": "Sydney NSW",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "operationalising KPMG Trusted AI Framework",
+        "emerging AI regulatory requirements"
+      ],
+      "label_role": "responsible-ai",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://aijobs.net/job/661844-responsible-ai-manager"
+    },
+    {
+      "title": "Executive Manager, Responsible AI (9 Month Max-Term Contract)",
+      "employer": "Westpac Group",
+      "location": "Sydney NSW (hybrid)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "enterprise Responsible AI strategy",
+        "end-to-end Responsible AI governance framework design (transparency, bias mitigation, explainability)"
+      ],
+      "label_role": "responsible-ai",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.y-axis.com/jobs/executive-manager-responsible-ai-9-month-max-term-contract-westpac-group"
+    },
+    {
+      "title": "Senior Manager - Data, AI and Records Risk Management and Transformation",
+      "employer": "EY (Ernst & Young Australia)",
+      "location": "Sydney NSW",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Manage delivery of advisory, assurance and transformation engagements in data risk, AI risk and records management",
+        "Translate regulatory expectations (APRA, ASIC) into governance, operating model, risk and control solutions",
+        "Coordinate multidisciplinary business and technology teams across the data lifecycle and risk assurance",
+        "Oversee engagement plans, budgets, quality and reporting; coach team members"
+      ],
+      "skills": [
+        "risk governance advisory for financial services",
+        "AI risk",
+        "data management/records management",
+        "APRA and ASIC regulatory knowledge",
+        "engagement and stakeholder management"
+      ],
+      "label_role": "ai-risk",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://careers.ey.com/ey/job/Sydney-Senior-Manager-and-Director-Data%2C-AI-and-Records-Risk-Management-and-Transformation-NSW-2000/1412584633/"
+    },
+    {
+      "title": "Data Governance and AI Risk Director - Data and AI",
+      "employer": "PwC Australia",
+      "location": "Sydney NSW",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "trusted/responsible AI governance frameworks",
+        "C-suite and board stakeholder engagement"
+      ],
+      "label_role": "ai-risk",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://grabjobs.co/australia/job/full-time/others/data-governance-and-ai-risk-director-data-and-ai-154683002"
+    },
+    {
+      "title": "AI Risk Business Partner - Line 1 Risk",
+      "employer": "Commonwealth Bank (Bankwest division)",
+      "location": "Sydney NSW (also North Sydney / Parramatta; in-office or remote)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Act as primary Line 1 risk partner for AI initiatives, ensuring controls, evidence and approvals before go-live",
+        "Translate Group AI policy into practical obligations for the division; escalate policy conflicts",
+        "Assess new/changed AI use cases, assign risk tiers and governance pathways, route to risk forums",
+        "Oversee Line 1 monitoring of the Group Model Register for AI; join the AI technical review forum",
+        "Lead Line 1 responses to AI and model incidents; maintain AI risk governance materials"
+      ],
+      "skills": [
+        "operational/model risk in financial services",
+        "AI/ML and generative AI (LLM) risks and controls",
+        "model testing and validation concepts",
+        "incident management and remediation",
+        "senior stakeholder influence"
+      ],
+      "label_role": "ai-risk",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtinsydney.au/job/ai-risk-business-partner-line-1-risk/8740242"
+    },
+    {
+      "title": "Associate Director, AI Validation",
+      "employer": "NAB (Enterprise Model Validation)",
+      "location": "Melbourne CBD VIC (non-Sydney)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "validation of high-materiality models",
+        "validation reports and ratings",
+        "negotiating remedial actions with model owners"
+      ],
+      "label_role": "model-risk",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://careers.nab.com.au/jobs/associate-director-ai-validation-vic-melbourne-cbd-vic-australia"
+    },
+    {
+      "title": "Analyst/Senior Analyst - Model Risk Management - Trading Models",
+      "employer": "Macquarie Group",
+      "location": "Sydney NSW",
+      "seniority": "junior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "independent validation of pricing and risk models",
+        "quantitative background"
+      ],
+      "label_role": "model-risk",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Analyst-Senior-Analyst-Model-Risk-Management-Trading-Models/21816"
+    },
+    {
+      "title": "Junior Model Risk Analyst",
+      "employer": "FDM Group",
+      "location": "Sydney NSW or Melbourne VIC",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [
+        "open to graduates of actuarial science, quantitative finance, mathematics, statistics, economics, physics, engineering, computer science",
+        "entry route into model governance"
+      ],
+      "label_role": "model-risk",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/fdm-group/jobs/fdm-group-junior-model-risk-analyst/"
+    },
+    {
+      "title": "AI Risk Specialist",
+      "employer": "Australian AI Safety Institute (Department of Industry, Science and Resources)",
+      "location": "Australia-wide, flexible/remote (agency federal; advertised APS6 and EL1 levels)",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Provide technical AI governance advice to government",
+        "Translate AI safety research into policy insights for policymakers",
+        "Monitor frontier AI developments and emerging risks",
+        "Collaborate with industry, academia and international stakeholders"
+      ],
+      "skills": [
+        "AI governance and risk analysis",
+        "research-to-policy translation",
+        "Australian citizenship required (APS)",
+        "stakeholder collaboration"
+      ],
+      "label_role": "ai-policy",
+      "label_family": "ai-governance",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://forum.effectivealtruism.org/posts/RiCymhRw5Bgf7fwNm/join-the-founding-team-australia-s-ai-safety-institute"
+    },
+    {
+      "title": "Cyber GRC Analyst",
+      "employer": "Betashares",
+      "location": "Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Own and maintain information security policies, standards and procedures",
+        "Translate APRA CPS 234 / CPS 230 and ISO 27001 requirements into practical controls",
+        "Coordinate control assessments, audits and regulatory reviews incl. evidence collection and remediation tracking",
+        "Support third-party security risk assessments incl. CPS 230 material service provider requirements",
+        "Board and committee reporting on technology risk and remediation"
+      ],
+      "skills": [
+        "APRA CPS 234",
+        "APRA CPS 230",
+        "ISO 27001",
+        "ServiceNow IRM / Vanta / Drata",
+        "CISA / CRISC / CISSP",
+        "cloud, IAM, vulnerability management context"
+      ],
+      "label_role": "cyber-grc",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://employmenthero.com/jobs/position/betashares-cyber-grc-analyst-wrzkr/"
+    },
+    {
+      "title": "GRC Security Consultant",
+      "employer": "MyCISO Pty Ltd",
+      "location": "Sydney NSW (hybrid)",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Onboard customers onto the SecurityOS platform, map applicable frameworks, baseline security posture",
+        "Build and maintain prioritised security improvement roadmaps for a customer portfolio",
+        "Deliver security workshops, risk assessments, framework assessment reviews and vCISO-style advisory",
+        "Prepare client reports/dashboards and support board and executive security reporting",
+        "Monitor customer health and platform adoption"
+      ],
+      "skills": [
+        "3-4 yrs security consulting / GRC / customer success",
+        "Essential Eight",
+        "ISO 27001",
+        "NIST CSF",
+        "SOC 2",
+        "APRA CPS 234",
+        "CISSP/CISM/ISO 27001 LA advantage"
+      ],
+      "label_role": "cyber-grc",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://employmenthero.com/jobs/position/myciso-pty-ltd-grc-security-consultant-a345c/"
+    },
+    {
+      "title": "Graduate Cyber Risk & Compliance Consultant",
+      "employer": "Thales (Cyber Services Australia & NZ)",
+      "location": "Sydney NSW (Barangaroo; hybrid)",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [
+        "Support implementation and maintenance of cybersecurity controls",
+        "Perform threat, risk and compliance assessments",
+        "Develop and contribute security documentation, policies and procedures",
+        "Learn and apply Australian and international cybersecurity frameworks"
+      ],
+      "skills": [
+        "cyber/IT/CS degree (recent or upcoming)",
+        "risk analysis",
+        "security standards knowledge",
+        "Defence security clearance eligibility (AU citizen)"
+      ],
+      "label_role": "cyber-grc",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtinsydney.au/job/graduate-cyber-risk-compliance-consultant/8619079"
+    },
+    {
+      "title": "GRC Consultant",
+      "employer": "Unnamed Sydney-based global technology company (via Michael Page)",
+      "location": "Sydney NSW (hybrid, AU$800-945/day contract)",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Build and implement governance, risk and compliance frameworks",
+        "Carry out risk assessments and recommend mitigation steps",
+        "Ensure adherence to regulatory and industry standards",
+        "Embed GRC practices into daily operations with cross-functional teams",
+        "Track and report compliance metrics and risk performance"
+      ],
+      "skills": [
+        "GRC frameworks and regulatory standards",
+        "AWS/Azure cloud",
+        "API security (MTLS, PKI)",
+        "risk assessment",
+        "documentation and stakeholder communication"
+      ],
+      "label_role": "cyber-grc",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.michaelpage.com.au/job-detail/grc-consultant/ref/jn-082026-7080195"
+    },
+    {
+      "title": "Senior Cyber Pattern Governance Analyst",
+      "employer": "Telstra",
+      "location": "Melbourne VIC (also remote Australia)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Security and compliance SME oversight of architecture pattern assessments aligned to Telstra policy",
+        "Run lifecycle and baseline compliance reviews against Telstra and industry standards",
+        "Maintain pattern governance tooling; prioritise security improvements with technical teams",
+        "Contribute to security policies, standards and programs",
+        "Drive continuous improvement in assessment practice and training"
+      ],
+      "skills": [
+        "5+ yrs cyber security incl. leading a cyber risk program",
+        "NIST, ISO 27001, ASD/ISM, TSSR",
+        "ICT security risk management",
+        "CISA / ISO Lead Auditor desirable"
+      ],
+      "label_role": "cyber-grc",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtinmelbourne.com/job/senior-cyber-pattern-governance-analyst/8929081"
+    },
+    {
+      "title": "Senior Analyst - Manager (Cyber GRC)",
+      "employer": "McGrathNicol",
+      "location": "Sydney NSW",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "cyber-grc",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://careers.mcgrathnicol.com/job/Sydney-Senior-Analyst-Manager-%28Cyber-GRC%29-NSW-2000/1361373466/"
+    },
+    {
+      "title": "Cyber GRC Lead",
+      "employer": "CreditorWatch",
+      "location": "Sydney NSW (CBD, hybrid)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "cyber-grc",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.workable.com/jobs/0ff68529-7cce-47bf-a138-ca6d8aeed730.md"
+    },
+    {
+      "title": "nbn Summer Internship 2026 - Cyber Security",
+      "employer": "nbn (NBN Co)",
+      "location": "Sydney NSW or Melbourne VIC",
+      "seniority": "intern",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "cyber-grc",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/nbn/jobs/nbn-nbn-summer-internship-2026-cyber-security/"
+    },
+    {
+      "title": "Security Analyst",
+      "employer": "Culture Amp",
+      "location": "Sydney NSW",
+      "seniority": "junior",
+      "eligibility": null,
+      "responsibilities": [
+        "Manage third-party vendor security reviews under the Third-Party Security Management Standard, with Procurement and Legal",
+        "Answer customer security questionnaires and maintain the SafeBase trust center",
+        "Support GRC compliance programs (ISO 27001, SOC 2) incl. evidence gathering and control attestations",
+        "Run security awareness campaigns and a security champions program",
+        "Track and report customer security review SLAs/KPIs to leadership"
+      ],
+      "skills": [
+        "1-3 yrs security assurance / third-party risk / GRC",
+        "SOC 2",
+        "ISO 27001",
+        "SafeBase trust center",
+        "Security+ / CISA / CRISC desirable"
+      ],
+      "label_role": "security-compliance",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs.blackbird.vc/companies/culture-amp/jobs/61931812-security-analyst"
+    },
+    {
+      "title": "Cyber Security Risk & Compliance Specialist",
+      "employer": "Telstra",
+      "location": "Australia (hybrid; Sydney listed on aggregator)",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Lead security assessments and reviews supporting Telstra's Security of Critical Infrastructure (SOCI) Act obligations",
+        "Act as trusted security advisor, turning cyber risks into practical business guidance",
+        "Report to stakeholders on security status, controls and remediation progress"
+      ],
+      "skills": [
+        "security assessments and compliance audits",
+        "SOC 2 / NIST / ISO 27001",
+        "stakeholder influence in matrixed environment",
+        "gap identification and remediation"
+      ],
+      "label_role": "security-compliance",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://hatch.team/job/cyber-security-risk-compliance-specialist-job_3C5GQQWCmMT6KkaA4vcKpdXkCeK"
+    },
+    {
+      "title": "Director, SOCI & Cyber Compliance",
+      "employer": "Optus (Singtel Group)",
+      "location": "Sydney NSW",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "security-compliance",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://groupcareers.singtel.com/job/Director%2C-SOCI-&-Cyber-Compliance-Sydn/1359487966"
+    },
+    {
+      "title": "Senior Cyber Risk Metrics & Reporting Analyst",
+      "employer": "Reserve Bank of Australia",
+      "location": "Sydney NSW (hybrid)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Build and maintain cyber risk, compliance and assurance dashboards in Power BI",
+        "Produce executive/Board metrics, KRIs and KPIs on cyber risk posture and control effectiveness",
+        "Aggregate data from incidents, vulnerabilities, audits, controls and risk registers to identify trends",
+        "Align metrics with CPS 234, ISO 27001 and ACSC guidance; support audits and Line 1/Line 2 reporting",
+        "Automate reporting and document metric definitions and data sources"
+      ],
+      "skills": [
+        "Power BI",
+        "CPS 234",
+        "ISO 27001",
+        "NIST CSF",
+        "Essential Eight",
+        "GRC systems / risk registers",
+        "Baseline security clearance eligibility"
+      ],
+      "label_role": "cyber-risk",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtin.com/job/senior-cyber-grc-analyst/8208209"
+    },
+    {
+      "title": "Senior Cyber Security Risk Assurance Lead",
+      "employer": "Telstra",
+      "location": "Anywhere in Australia (remote; Telstra HQ Melbourne)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Lead cyber security risk assessments across Telstra projects",
+        "Work with project teams to identify and close security gaps",
+        "Translate complex technical issues into business terms",
+        "Manage stakeholder expectations and support decisions",
+        "Improve team processes and engagement models"
+      ],
+      "skills": [
+        "10+ yrs cyber security",
+        "hands-on technical risk assessment",
+        "ISO, PCI, NIST, Essential Eight",
+        "architecture/testing/assurance background"
+      ],
+      "label_role": "cyber-risk",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtin.com/job/senior-cyber-security-risk-assurance-lead/8383654"
+    },
+    {
+      "title": "Coordinator Cyber Risk and Compliance",
+      "employer": "NSW Ambulance (NSW Health)",
+      "location": "Sydney Olympic Park NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "cyber-risk",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.health.nsw.gov.au/jobs/coordinator-cyber-risk-and-compliance-298892"
+    },
+    {
+      "title": "Data Protection Manager - Assistant Director",
+      "employer": "EY (Ernst & Young Australia)",
+      "location": "Sydney NSW (also Melbourne/Perth/Brisbane, hybrid)",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [
+        "Provide risk-based data protection and privacy advice on business initiatives, AI use and data handling",
+        "Support data incident response: triage, risk assessment, stakeholder coordination, escalation",
+        "Support implementation and administration of the firm's Data Loss Prevention (DLP) program",
+        "Deliver data-risk projects, controls and training",
+        "Identify opportunities to strengthen controls and processes"
+      ],
+      "skills": [
+        "5+ yrs technology risk / data privacy / data protection",
+        "CIPM",
+        "AIGP (AI governance)",
+        "DLP programs",
+        "data & AI governance"
+      ],
+      "label_role": "privacy",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://careers.ey.com/ey/job/Sydney-Data-Protection-Manager-NSW-2000/1452739633/"
+    },
+    {
+      "title": "Privacy Officer - 12-Month Contract",
+      "employer": "Experian",
+      "location": "North Sydney NSW (hybrid; Sydney or Melbourne)",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Advise the business on privacy risks and regulatory requirements incl. consumer data rights, credit reporting, open banking",
+        "Support investigation, reporting and remediation of privacy risks; assess impact of privacy law changes",
+        "Maintain privacy obligation records in Archer; run Privacy Impact Assessments and recommend mitigations",
+        "Support privacy policies/standards, OneTrust adoption across A/NZ, privacy training and awareness",
+        "Prepare privacy committee materials and regulatory reports"
+      ],
+      "skills": [
+        "2+ yrs privacy/regulatory compliance advisory, assurance or audit",
+        "AU/NZ privacy law",
+        "CIPP/CIPM preferred",
+        "OneTrust / TrustArc",
+        "Archer"
+      ],
+      "label_role": "privacy",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs.experian.com/job/privacy-officer-12-month-contract-in-north-sydney-australia-jid-6692"
+    },
+    {
+      "title": "Third Party Cyber Risk Analyst",
+      "employer": "Endeavour Group",
+      "location": "Surrey Hills VIC (other AU; in-office or remote)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [
+        "Lead cyber risk assessments of third-party vendors to identify vulnerabilities and weaknesses",
+        "Develop and enforce vendor due diligence processes against organisational security standards",
+        "Review vendor security certifications, audits and penetration test results for ongoing compliance",
+        "Point of contact for third-party security incidents; escalate unresolved risks to senior leadership",
+        "Continuously monitor vendors and build a framework for assessment across the vendor lifecycle"
+      ],
+      "skills": [
+        "5+ yrs cybersecurity, 3+ yrs third-party cyber risk",
+        "NIST",
+        "ISO 27001",
+        "SOC 2",
+        "cloud/vendor/outsourcing risk"
+      ],
+      "label_role": "third-party-risk",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtin.com/job/third-party-cyber-risk-analyst/3609771"
+    },
+    {
+      "title": "Third Party Security Manager",
+      "employer": "Commonwealth Bank",
+      "location": "Sydney NSW",
+      "seniority": "manager",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "third-party-risk",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://www.efinancialcareers.com/jobs-Australia-Sydney-Third_Party_Security_Manager.id24526924"
+    },
+    {
+      "title": "Senior Analyst, Operational Risk, Cyber and Technology Risk Management",
+      "employer": "Macquarie Group",
+      "location": "Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Provide independent (Line 2) oversight of cyber and technology risks",
+        "Review and challenge First Line management of cyber/technology risks and key control design and operation",
+        "Analyse risk and incident data and report insights to senior management",
+        "Perform assurance activities and support cyber/technology risk management frameworks",
+        "Deliver training and awareness on cyber and technology risk policies"
+      ],
+      "skills": [
+        "cyber/technology risk management or cybersecurity governance experience",
+        "risk/assurance/audit background",
+        "operational risk principles",
+        "stakeholder influencing"
+      ],
+      "label_role": "operational-risk-tech",
+      "label_family": "cyber-grc-privacy",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Senior-Analyst-Operational-Risk-Cyber-and-Technology-Risk-Management/22135"
+    },
+    {
+      "title": "Data & Performance Analyst (Sydney/Melbourne/Brisbane)",
+      "employer": "JMC Academy (JMC Pty Ltd)",
+      "location": "Sydney NSW (or Melbourne/Brisbane campus)",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Build and manage data pipelines into a Microsoft Fabric lakehouse from ERP, student management system, LMS and HubSpot CRM; transform with SQL",
+        "Maintain HubSpot CRM data quality, segmentation and integrations",
+        "Analyse external admissions, government and labour-market datasets for student demand and competitor positioning",
+        "Own digital analytics across GA4 and Google/Meta/Microsoft ad platforms (conversion, attribution)",
+        "Design and maintain Power BI dashboards covering lead-to-enrolment journey"
+      ],
+      "skills": [
+        "SQL",
+        "Microsoft Fabric / Azure Data Factory / Synapse",
+        "Power BI + DAX",
+        "HubSpot CRM",
+        "GA4",
+        "Google/Meta Ads",
+        "Python or R (regarded)"
+      ],
+      "label_role": "data-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://employmenthero.com/jobs/position/jmc-pty-ltd-data-performance-analyst-sydneymelbournebrisbane-f5hqi/"
+    },
+    {
+      "title": "2026 Data Analyst Graduate Program",
+      "employer": "QBE Insurance",
+      "location": "Sydney NSW (hybrid)",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/qbe/jobs/qbe-insurance-2026-data-analyst-graduate-program/"
+    },
+    {
+      "title": "Graduate Data and AI Analyst",
+      "employer": "Quantium",
+      "location": "Sydney NSW (also Brisbane, Melbourne)",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/quantium/jobs/quantium-graduate-data-and-ai-analyst/"
+    },
+    {
+      "title": "Data & Analytics Graduate Program 2027",
+      "employer": "IAG (Insurance Australia Group)",
+      "location": "Sydney NSW or Melbourne VIC (commences Feb 2027)",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/iag/jobs/iag-data-analytics-graduate-program-2027/"
+    },
+    {
+      "title": "Project Grace: Data Analyst Graduate Program",
+      "employer": "FDM Group",
+      "location": "Sydney NSW or Melbourne VIC (salary A$60,000-70,000)",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/fdm-group/jobs/fdm-group-project-grace-data-analyst-graduate-program-australia-3-2/"
+    },
+    {
+      "title": "Insights Analyst",
+      "employer": "Ausgrid",
+      "location": "Sydney NSW (Haymarket, hybrid)",
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.ausgrid.com.au/Ausgrid/job/Insights-Analyst/1363628566/"
+    },
+    {
+      "title": "Category Insights Consultant | FMCG",
+      "employer": "Quantium",
+      "location": "Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4000945201"
+    },
+    {
+      "title": "COMMERCIAL SALES ANALYST",
+      "employer": "Winc Australia",
+      "location": "Mascot, Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://careers.winc.com.au/job/Mascot-COMMERCIAL-SALES-ANALYST-NSW-2020/1358250066/"
+    },
+    {
+      "title": "Data Analyst",
+      "employer": "Zip Co",
+      "location": "Sydney NSW",
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://job-boards.greenhouse.io/zipcolimited/jobs/4618596006"
+    },
+    {
+      "title": "Senior Business Intelligence Analyst",
+      "employer": "NSW Department of Climate Change, Energy, the Environment and Water (DCCEEW)",
+      "location": "Parramatta or Newcastle NSW (other AU: NSW; hybrid)",
+      "seniority": "senior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "bi-analyst",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://careers.pageuppeople.com/795/cw/en/job/550318"
+    },
+    {
+      "title": "Analytics Engineer - Personalisation",
+      "employer": "Canva",
+      "location": "Sydney NSW (Surry Hills campus, hybrid)",
+      "seniority": "junior",
+      "eligibility": null,
+      "responsibilities": [
+        "Build, test and maintain dbt models and Snowflake semantic views for product, data science and engineering teams",
+        "Own data integration between the Personalisation admin portal and Snowflake",
+        "Write well-tested SQL to answer business questions and support self-serve analytics",
+        "Maintain pipelines and models behind experiment reporting and Personalisation dashboards",
+        "Onboard key metrics into Canva's Metrics Platform and root-cause data issues"
+      ],
+      "skills": [
+        "SQL (advanced)",
+        "dbt",
+        "Snowflake",
+        "data modelling",
+        "Python",
+        "data warehousing / schema design",
+        "AI-assisted workflows"
+      ],
+      "label_role": "analytics-engineer",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs.blackbird.vc/companies/canva/jobs/84062345-analytics-engineer-personalisation"
+    },
+    {
+      "title": "Analytics Engineer - 12M FTC",
+      "employer": "Rest (Retail Employees Superannuation Trust)",
+      "location": "Sydney NSW (hybrid)",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Build and maintain scalable data models and analytics-ready data products for member communications and campaigns",
+        "Support flow of audience data into marketing automation platforms (Marketo)",
+        "Help build AI-enabled tools for sizing and selecting member audiences; automate campaign processes",
+        "Measure campaign engagement and whether communications drive member actions",
+        "Contribute to semantic modelling, data governance and data quality improvements"
+      ],
+      "skills": [
+        "SQL",
+        "Snowflake",
+        "data modelling",
+        "Marketo / MarTech (regarded)",
+        "Python (advantageous)",
+        "Microsoft Copilot / AI tooling"
+      ],
+      "label_role": "analytics-engineer",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.shecodes.io/jobs/analytics-engineer-12m-ftc-rest-34ddc2"
+    },
+    {
+      "title": "Analytics Engineer",
+      "employer": "Macquarie Group",
+      "location": "Sydney NSW",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "analytics-engineer",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Analytics-Engineer/21556"
+    },
+    {
+      "title": "Data Engineer Intern, 2026 Summer Australia",
+      "employer": "Atlassian",
+      "location": "Sydney NSW (remote or in-office; 12-week paid internship Nov 2026 - Feb 2027)",
+      "seniority": "intern",
+      "eligibility": null,
+      "responsibilities": [
+        "Define metrics for product experience and engagement",
+        "Instrument logging and ingest/acquire data",
+        "Architect, model and transform data",
+        "Help ensure data quality, governance and enablement",
+        "Support alerting, visualisation and reporting at scale"
+      ],
+      "skills": [
+        "Python or another OO language",
+        "SQL and relational databases",
+        "data structures",
+        "enrolled in CS/software engineering degree graduating by Jan 2028"
+      ],
+      "label_role": "data-engineer",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://builtin.com/job/data-engineer-intern-2026-summer-australia/8501938"
+    },
+    {
+      "title": "Data Engineer",
+      "employer": "Optus (Singtel Group)",
+      "location": "Melbourne VIC (Sydney candidates also considered)",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [
+        "Build and maintain high-volume data ingestion pipelines feeding the Scams Workbench platform",
+        "Design and manage Bronze/Silver/Gold Delta Lake layers",
+        "Develop transformation and enrichment pipelines for scam detection, ML models and analyst investigations",
+        "Ensure data quality via validation, monitoring, alerting and schema management",
+        "Apply governance and security controls for sensitive customer data (access, lineage, auditability)"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "Databricks",
+        "Spark/PySpark",
+        "Delta Lake",
+        "streaming/near-real-time data",
+        "data contracts & observability",
+        "fraud/AML domain (preferred)"
+      ],
+      "label_role": "data-engineer",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://groupcareers.singtel.com/job/Data-Engineer-Sydn/1366584366/"
+    },
+    {
+      "title": "Junior Data Engineer - Sydney",
+      "employer": "GrainCorp",
+      "location": "Sydney NSW (Barangaroo)",
+      "seniority": "junior",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-engineer",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://jobs.graincorp.com.au/job/Barangaroo-Junior-Data-Engineer-Sydney-New/1330004766"
+    },
+    {
+      "title": "Commercial Data Analyst",
+      "employer": "Coles Group",
+      "location": "Hawthorn East, Melbourne VIC (other AU; noted: not Sydney)",
+      "seniority": "mid",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-governance",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://careers.colesgroup.com.au/job/Hawthorn-East-Melbourne-Commercial-Data-Analyst-VIC-3123/1361961966/"
+    },
+    {
+      "title": "Data Scientist, 2026 Graduate Australia & New Zealand",
+      "employer": "Atlassian",
+      "location": "Sydney NSW (remote-friendly, ANZ)",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [
+        "Analyse large volumes of product data to find trends and turn insights into product decisions",
+        "Design and analyse experiments and product launches to measure impact of product strategy",
+        "Share insights and recommendations with peers and leadership",
+        "Work within the Analytics and Data Science team with mentoring from experienced analysts"
+      ],
+      "skills": [
+        "SQL",
+        "R or Python",
+        "quantitative degree (stats/maths/physics/econometrics/CS)",
+        "experiment analysis",
+        "communication / stakeholder presentation"
+      ],
+      "label_role": "data-scientist",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs.accel.com/companies/atlassian/jobs/47455414-data-scientist-2026-graduate-australia-new-zealand"
+    },
+    {
+      "title": "Data Science & Advanced Analytics (Graduate Program)",
+      "employer": "Commonwealth Bank (CommBank)",
+      "location": "Sydney NSW (Data Science also Melbourne VIC)",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [
+        "Rotate through retail banking customer analytics teams (channels: voice, messaging, branch; products: Everyday Banking, Home Buying, Digital) over 18 months (Advanced Analytics pathway)",
+        "Complete Data Science Essentials Bootcamp and a modelling project on a real business problem (Data Science pathway, 12-18 months, 2-3 rotations)",
+        "Work with large, complex datasets to uncover insights informing customer-focused decisions",
+        "Contribute to customer-facing capabilities such as chatbots, personalisation and fraud detection"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "AWS",
+        "Teradata",
+        "machine learning / LLMs",
+        "quantitative and predictive modelling",
+        "stakeholder communication"
+      ],
+      "label_role": "data-scientist",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs/data-science-and-analytics.html"
+    },
+    {
+      "title": "2027 Graduate Program - Data Science and Analytics",
+      "employer": "Macquarie Group",
+      "location": "Sydney NSW or Melbourne VIC",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-scientist",
+      "label_family": "data-analytics",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/macquarie-group/jobs/macquarie-group-2027-graduate-program-data-science-and-analytics/"
+    },
+    {
+      "title": "Technology Cyber Graduate Program (Cyber Specialist Grad)",
+      "employer": "Westpac Group",
+      "location": "Sydney NSW",
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [
+        "Two 6-month rotations across cyber functions over 12 months",
+        "Rotation areas include Cyber Strategy and Governance, Critical Protective Controls, Cyber Defence and Response, Threat Intelligence, Cyber Transformation",
+        "Design, build and strengthen tools, controls and frameworks protecting systems and data",
+        "Career paths named: Security Analyst, Security Engineer, Security Architect"
+      ],
+      "skills": [
+        "final-year student or graduated within 3 years",
+        "AU/NZ citizenship or PR",
+        "frameworks and controls exposure"
+      ],
+      "label_role": "graduate-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.westpac.com.au/about-westpac/careers/graduate-program/technology-cyber/"
+    },
+    {
+      "title": "Technology & AI Graduate Programs (page names streams: Engineering 'Tech Graduate Program', Data Science & AI, Advanced Analytics, Cyber Security)",
+      "employer": "Commonwealth Bank (CommBank)",
+      "location": "Sydney, Melbourne, Adelaide, Perth",
+      "seniority": "graduate",
+      "eligibility": "Not stated on the program page itself; search snippets of the 2027 campaign cite a credit average (65 GPA/WAM) minimum, WAM 70 for Technology: Engineering",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "graduate-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs/technology.html"
+    },
+    {
+      "title": "Technology Rotational Graduate Program",
+      "employer": "Westpac Group",
+      "location": "Primarily Sydney NSW; also Adelaide, Melbourne, Brisbane, Gold Coast, Perth",
+      "seniority": "graduate",
+      "eligibility": "Must be in final year of a university degree or have completed an undergraduate or postgraduate degree within the past three years; must be an Australian or New Zealand citizen, or an Australian permanent resident, when you apply",
+      "responsibilities": [
+        "Rotate through areas such as software engineering, AI, data, cyber security, cloud and automation",
+        "Start with a curated first rotation then shape your own path",
+        "Also offered business-analysis, digital delivery and experience-design rotations"
+      ],
+      "skills": [],
+      "label_role": "graduate-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.westpac.com.au/about-westpac/careers/graduate-program/technology-rotational/"
+    },
+    {
+      "title": "Telstra Graduate Program (pathways incl. Software Engineering, Network Engineering, Information and Cybersecurity, Technology Consulting and Solutions)",
+      "employer": "Telstra",
+      "location": "National (Australia)",
+      "seniority": "graduate",
+      "eligibility": "Completed at least an undergraduate degree at an Australian university within the last three years before program start; must be eligible to work in Australia; international students with a visa allowing unrestricted work may apply to technical pathways only",
+      "responsibilities": [
+        "Software Engineering pathway: assist with analysis, design, building, testing, implementation and maintenance of system applications"
+      ],
+      "skills": [
+        "Degrees sought: IT (Software Engineering), Applied Data Science, Business IT, Computer Science"
+      ],
+      "label_role": "graduate-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.telstra.com.au/careers/students-and-graduates/telstra-graduate-program"
+    },
+    {
+      "title": "Macquarie Graduate Program - Technology (ATS/board titles: '2027 Graduate Program - Technology', '2027 Graduate Program - Information Systems / Technology')",
+      "employer": "Macquarie Group",
+      "location": "Sydney, Melbourne",
+      "seniority": "graduate",
+      "eligibility": "Not stated on page; preferred degrees listed incl. computer science, software engineering, data science, cybersecurity, information systems",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "graduate-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.macquarie.com/au/en/careers/graduates-and-interns/explore-opportunities/technology.html"
+    },
+    {
+      "title": "Graduate Program | T&T | Operations, Industry & Domain Solutions",
+      "employer": "Deloitte Australia",
+      "location": "Sydney NSW",
+      "seniority": "graduate",
+      "eligibility": "Position now filled; parallel Deloitte 2027 graduate listings require final-year students or recent graduates (within two years), PR or Australian citizen",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "graduate-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs.deloitte.com.au/job/Sydney-Graduate-Program-T&T-Operations%2C-Industry-&-Domain-Solutions-NSW/1362901066/"
+    },
+    {
+      "title": "2026/27 CommBank Summer Intern Program - Technology & AI - Advanced Analytics",
+      "employer": "Commonwealth Bank (CommBank)",
+      "location": "Sydney NSW",
+      "seniority": "penultimate",
+      "eligibility": "Penultimate-year students (prior 2025/26 cycle targeted penultimate year); exact 2026/27 wording not opened",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "vacation-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://joblink.bond.edu.au/campaign/commbank-202627-commbank-summer-intern-program-technology-ai-advanced-analytics"
+    },
+    {
+      "title": "NAB Summer Intern Program (page also uses 'Summer Internship Program'; tech stream named 'Digital, Data & AI')",
+      "employer": "National Australia Bank (NAB)",
+      "location": "Melbourne (all streams); Sydney (several streams); Brisbane, Perth (Business Banking)",
+      "seniority": "penultimate",
+      "eligibility": "Second-last year of an undergraduate or postgraduate degree; Australian or New Zealand citizen or permanent resident at the time of applying; full-time availability late November to January",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "vacation-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.nab.com.au/about-us/careers/early-careers/summer-intern-program"
+    },
+    {
+      "title": "Vacation Program (participants called 'Vacationers'; ATS campaign titles like 'FY26 Vacationer - Technology')",
+      "employer": "PwC Australia",
+      "location": "National; Technology offered Sydney and Melbourne but not Perth",
+      "seniority": "penultimate",
+      "eligibility": "Second last (penultimate) year of an undergraduate or postgraduate degree, completing degree in 2027; Australian citizen, New Zealand citizen, or Australian permanent resident; 'We're not able to offer visa sponsorship for our Early Careers programs'",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "vacation-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs-au.pwc.com/au/en/vacation-program"
+    },
+    {
+      "title": "Software Engineering Intern (Software Engineering), Summer 2026/2027",
+      "employer": "Atlassian",
+      "location": "Sydney (remote-friendly, Australia)",
+      "seniority": "penultimate",
+      "eligibility": "Not opened; Atlassian intern cycles target students completing degrees the following year",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "internship",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/atlassian/jobs/atlassian-software-engineering-intern-software-engineering-summer-20262027/"
+    },
+    {
+      "title": "Software Engineer Intern Frontend/Backend 2026/27 (earlier cycle: 'Software Engineer Internship (Frontend / Backend) 2025/26 - ANZ')",
+      "employer": "Canva",
+      "location": "Sydney NSW (remote-friendly within AU/NZ)",
+      "seniority": "intern",
+      "eligibility": "Currently enrolled and completing studies between 2027 and mid-2028; must be based in Australia or New Zealand with working rights; Canva 'will not be able to sponsor visas and relocate for Early Talent roles'; applications accepted until 1 May 2026",
+      "responsibilities": [
+        "Design, develop, test and maintain an intern project with an assigned team",
+        "Write and maintain documentation for software development processes",
+        "Collaborate with stakeholders, supported by a dedicated Host and Buddy"
+      ],
+      "skills": [
+        "OOP fundamentals",
+        "Java and/or JavaScript",
+        "interest in using AI tools in workflow"
+      ],
+      "label_role": "internship",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://jobs.blackbird.vc/companies/canva/jobs/73009844-software-engineer-intern-frontend-backend-2026-27"
+    },
+    {
+      "title": "Career Accelerator Programs - Cadet 2027 - Greater Sydney",
+      "employer": "Transport for NSW",
+      "location": "Greater Sydney NSW",
+      "seniority": "penultimate",
+      "eligibility": "Current students (cadets work part-time while studying); exact wording not opened",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "cadetship",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/transport-for-nsw/jobs/transport-for-nsw-career-accelerator-programs-cadet-2027-greater-sydney/"
+    },
+    {
+      "title": "Rabobank Women in Tech Cadetship",
+      "employer": "Rabobank Australia",
+      "location": "Sydney NSW",
+      "seniority": "unspecified",
+      "eligibility": "First or second-year female IT students",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "cadetship",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://joblink.bond.edu.au/campaign/rabobank-women-in-tech-cadetship"
+    },
+    {
+      "title": "UNSW Co-op Program - Computer Science (CMP)",
+      "employer": "UNSW Sydney (placements with sponsors e.g. Reserve Bank of Australia)",
+      "location": "Sydney NSW",
+      "seniority": "unspecified",
+      "eligibility": "Co-op internship ads (e.g. 2027 RBA Computer Science internship) require Australian citizens or permanent residents; scholarship ads cite credit-average/WAM minimums",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "co-op",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.unsw.edu.au/co-op-program/programs/computer-science"
+    },
+    {
+      "title": "Engineering Specialist Graduate Program (navigation name: Technology - Specialist)",
+      "employer": "Westpac Group",
+      "location": "Sydney, Melbourne, Gold Coast",
+      "seniority": "graduate",
+      "eligibility": "Final year of a university degree, or completed an undergraduate or postgraduate degree within the past three years; Australian or New Zealand citizen or Australian Permanent Resident when you apply",
+      "responsibilities": [
+        "Work within a specialised engineering stream (Enterprise Technology, Consumer Finance Tech, Digital Tech, or Institutional Banking Tech)",
+        "Contribute to projects from day one with mentor support",
+        "Exit roles named: Software Engineer, Platform Engineer, Cloud Engineer, Automation Engineer, Solutions Designer"
+      ],
+      "skills": [],
+      "label_role": "software-engineer-grad",
+      "label_family": "software-early-career",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.westpac.com.au/about-westpac/careers/graduate-program/technology-specialist/"
+    },
+    {
+      "title": "Software Engineer, 2026 Graduate Australia & New Zealand",
+      "employer": "Atlassian",
+      "location": "Sydney, Australia (remote option)",
+      "seniority": "graduate",
+      "eligibility": "Open to students completing degree studies by December 2025 or who completed a Bachelor's or Master's the previous year; applications accepted from Australian and New Zealand citizens, Australian permanent residents, and holders of appropriate student visas with full post-graduation work rights; no visa sponsorship per aggregator",
+      "responsibilities": [
+        "Work on front-end, back-end, full-stack or mobile development",
+        "Virtual interviews; graduate cohort onboarding"
+      ],
+      "skills": [],
+      "label_role": "software-engineer-grad",
+      "label_family": "software-early-career",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://www.themuse.com/jobs/atlassian/software-engineer-2026-graduate-australia-new-zealand"
+    },
+    {
+      "title": "Expressions of Interest - Graduate Software Developer 2027",
+      "employer": "Optiver",
+      "location": "Sydney NSW",
+      "seniority": "graduate",
+      "eligibility": "Final year university student or recent graduate; Australian or New Zealand citizen, Australian permanent resident, or able to provide evidence of full working rights; studying Computer Science, Software/Electrical/Mechatronic Engineering or similarly technical degree",
+      "responsibilities": [
+        "Develop ultra-low latency exchange protocol encoders and decoders",
+        "Fine-tune automated trading strategies and pricing models",
+        "Ship code to production in a fast development cycle; initial training at Optiver Tech Academy in Amsterdam"
+      ],
+      "skills": [
+        "C++, Java or Python (required for technical assessment)",
+        "object-oriented design"
+      ],
+      "label_role": "software-engineer-grad",
+      "label_family": "software-early-career",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.optiver.com/join-us/jobs/technology/sydney/expressions-of-interest-graduate-software-developer-2027/"
+    },
+    {
+      "title": "Software Development Graduate, AWS, 2026 Sydney",
+      "employer": "Amazon Web Services (Amazon Support Services Pty Ltd)",
+      "location": "Sydney NSW",
+      "seniority": "graduate",
+      "eligibility": "In final semester/trimester or completed university studies within the past 24 months (Jun 2024 - Jun 2026); able to start between March and June 2026; degree in computer science, computer engineering, IT or relevant field; work rights not stated",
+      "responsibilities": [
+        "Own software development from stakeholder requirements through to operating what you build",
+        "Work with a global team on new challenges"
+      ],
+      "skills": [
+        "OO design and coding (C/C++ and/or Java on UNIX/Linux)",
+        "scripting",
+        "distributed systems, algorithms, relational databases"
+      ],
+      "label_role": "software-engineer-grad",
+      "label_family": "software-early-career",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.amazon.jobs/en/jobs/10378826/software-development-graduate-aws-2026-sydney"
+    },
+    {
+      "title": "Technology Analyst/Graduate Program 2027 - Canberra, Melbourne, Sydney & Ballarat (related listings: 'Graduate Analyst - Technology', 'Technology Analyst - Junior Integration Developer - Early Careers')",
+      "employer": "Accenture Australia",
+      "location": "Canberra, Melbourne, Sydney, Ballarat",
+      "seniority": "graduate",
+      "eligibility": "Not opened (GradConnection pages now redirect to SEEK Grad); Accenture Canberra roles typically require citizenship for clearance-adjacent work - unconfirmed",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "technology-analyst",
+      "label_family": "software-early-career",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/accenture/jobs/accenture-technology-analystgraduate-program-2027-canberra-melbourne-sydney-ballarat/"
+    },
+    {
+      "title": "NSW Government Graduate Program (Digital Stream)",
+      "employer": "NSW Government (Public Service Commission)",
+      "location": "NSW (Sydney and regional)",
+      "seniority": "graduate",
+      "eligibility": "Australian/NZ citizens and permanent residents need no work-rights document; visa holders must provide proof of working rights covering up to August 2028; digital stream requires an information technology-related degree (per iworkfor.nsw.gov.au 2026 wording); applicants select up to two stream preferences",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "it-graduate",
+      "label_family": "software-early-career",
+      "kind": "observed",
+      "confidence": "verified",
+      "source_url": "https://www.nswgraduateprogram.nsw.gov.au/"
+    },
+    {
+      "title": "Australian Government Graduate Program - Digital (Including ICT) Stream",
+      "employer": "Australian Public Service (multi-agency; stream page hosted by DEWR; agencies incl. DTA, ABS)",
+      "location": "National (mostly Canberra; some agencies offer other cities)",
+      "seniority": "graduate",
+      "eligibility": "Australian citizens; Bachelor-level qualification in a digital or technical field completed (or to be completed) by 31 Dec 2026 (one page cites completion window 1 Jan 2022 - 31 Dec 2026); police/character checks and ability to obtain and maintain a security clearance",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "it-graduate",
+      "label_family": "software-early-career",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://www.dewr.gov.au/graduate-and-entry-level-programs/graduate-program/digital-including-ict-stream"
+    },
+    {
+      "title": "ASD 2027 Graduate Program (streams incl. 'Technologist')",
+      "employer": "Australian Signals Directorate",
+      "location": "Majority Canberra ACT",
+      "seniority": "graduate",
+      "eligibility": "Australian citizen; minimum Bachelor degree completed within 5 years prior to commencing; comprehensive security assessment; psychological assessments mandatory",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "it-graduate",
+      "label_family": "software-early-career",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://www.asd.gov.au/careers/im-starting-my-career"
+    },
+    {
+      "title": "UBS 2026 Women's Insight Program - Global Banking, Sydney",
+      "employer": "UBS",
+      "location": "Sydney NSW (parallel Melbourne event)",
+      "seniority": "penultimate",
+      "eligibility": "Pre-penultimate and penultimate-year students (Melbourne listing wording); successful penultimate candidates eligible for early 2026-27 Summer Internship offers",
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "insight-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/ubs/jobs/ubs-2026-womens-insight-program-global-banking-sydney/"
+    },
+    {
+      "title": "Optiver Career Kickstarter - Sydney Technology (March 2026)",
+      "employer": "Optiver",
+      "location": "Sydney NSW",
+      "seniority": "penultimate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "insight-program",
+      "label_family": "student-pathways",
+      "kind": "observed",
+      "confidence": "provisional",
+      "source_url": "https://au.gradconnection.com/employers/optiver/jobs/optiver-career-kickstarter-sydney-technology-march-2026-engineering/"
+    },
+    {
+      "title": "Manager - Audit Technology",
+      "employer": "KPMG Australia",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "it-audit",
+      "why_different": "Word-order trap: sits in KPMG's audit automation/innovation team building tooling for auditors — a technology product role, not IT audit.",
+      "source_url": "https://careers.outforundergrad.org/companies/kpmg-2-68db0558-a4a0-4f9c-a76b-7eb01765dabe/jobs/76160857-manager-audit-technology"
+    },
+    {
+      "title": "Audit Senior",
+      "employer": "RSM Australia",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "it-audit",
+      "why_different": "Pure financial-statement audit in the Audit & Assurance team; no IT controls or technology scope.",
+      "source_url": "https://builtin.com/job/audit-senior/7558112"
+    },
+    {
+      "title": "Behavioural Assurance Manager",
+      "employer": "PwC Australia",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "controls-assurance",
+      "why_different": "'Assurance' trap: conduct/behavioural risk assurance, not technology or IT controls.",
+      "source_url": "https://jobs.accaglobal.com/job/9002876/behavioural-assurance-manager/"
+    },
+    {
+      "title": "Senior Technical Business Analyst",
+      "employer": "Suncorp",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "technology-risk",
+      "why_different": "Delivery/BA role inside Bank Technology; 'technical' and bank context but no risk, audit or controls responsibilities.",
+      "source_url": "https://careers.pageuppeople.com/346/cdw/en/job/670050/senior-technical-business-analyst"
+    },
+    {
+      "title": "AI Engineer",
+      "employer": "Deloitte",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "ai-governance",
+      "why_different": "Pure build role (ML, GenAI, LLM, Python, Azure) in the same firms that run Trustworthy AI/AI Assurance practices - no governance or assurance responsibilities.",
+      "source_url": "https://jobs.deloitte.com.au/job/Sydney-AI-Engineer-ML%2C-GenAI%2C-LLM%2C-Python%2C-Azure-Sydney-NSW/1361379466/"
+    },
+    {
+      "title": "Responsible AI Data Science Engineer",
+      "employer": "KPMG Australia",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "responsible-ai",
+      "why_different": "Despite 'Responsible AI' in the title, it builds technical guardrails and AI solutions - an engineering role under the Trusted AI Framework, not a governance/assurance role.",
+      "source_url": "https://app.joinrise.co/jobs/kpmg-australia-responsible-ai-data-science-engineer-xv6b"
+    },
+    {
+      "title": "AI Data Governance Lead",
+      "employer": "Unnamed employer (Built In listing)",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-governance",
+      "label_family": "data-analytics",
+      "kind": "false_friend",
+      "looks_like": "ai-governance",
+      "why_different": "Primarily data-management/metadata/data-platform governance for AI pipelines, not AI risk, ethics or assurance of AI systems.",
+      "source_url": "https://builtin.com/job/ai-data-governance-lead/8973274"
+    },
+    {
+      "title": "AI Safety Engineer",
+      "employer": "Australian AI Safety Institute",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "ai-governance",
+      "why_different": "Builds and operates evaluation/safety-testing tooling for frontier models - an engineering role, unlike the Institute's AI Risk Specialist policy/governance roles.",
+      "source_url": "https://forum.effectivealtruism.org/posts/RiCymhRw5Bgf7fwNm/join-the-founding-team-australia-s-ai-safety-institute"
+    },
+    {
+      "title": "Machine Learning Engineer - Content Safety Platform",
+      "employer": "Canva",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "responsible-ai",
+      "why_different": "Trust & Safety-adjacent but an ML build role (safety systems for AI-generated content); Canva's safety hiring in 2026 skews to engineering, product and legal rather than AI governance.",
+      "source_url": "https://jobs.blackbird.vc/companies/canva/jobs/68650299-machine-learning-engineer-content-safety-platform-au-remote"
+    },
+    {
+      "title": "Head of AI Trust Products",
+      "employer": "NAB",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "responsible-ai",
+      "why_different": "Product leadership for AI trust/secure-deployment tooling in the AI Centre of Excellence - a product management role that merely requires AI risk/governance exposure.",
+      "source_url": "https://careers.pageuppeople.com/410/fb/en/job/807826/head-of-ai-trust-products"
+    },
+    {
+      "title": "Data, Digital & AI Graduate Program - AI Science pathway",
+      "employer": "Westpac Group",
+      "location": null,
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": "data-scientist",
+      "label_family": "data-analytics",
+      "kind": "false_friend",
+      "looks_like": "responsible-ai",
+      "why_different": "Graduate pathway that builds/trains/deploys ML and GenAI models; 'an understanding of responsible AI' is only a valued attribute, not the job.",
+      "source_url": "https://www.westpac.com.au/about-westpac/careers/graduate-program/digital/"
+    },
+    {
+      "title": "Graduate | T&T | Cyber Operate",
+      "employer": "Deloitte",
+      "location": null,
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "cyber-grc",
+      "why_different": "Live SOC monitoring and incident triage with night-shift work - operational defence, not governance/compliance.",
+      "source_url": "https://jobs.deloitte.com.au/job/Sydney-Graduate-T&T-Cyber-Operate-NSW/1362915166/"
+    },
+    {
+      "title": "Cyber Defence Engineer",
+      "employer": "Optus",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "cyber-grc",
+      "why_different": "Real-time threat monitoring/response engineering in Cyber Defence Operations, not the GRC team Optus lists separately.",
+      "source_url": "https://groupcareers.singtel.com/job/Cyber-Defence-Engineer-Sydn/1363392166/"
+    },
+    {
+      "title": "Graduate SOC Engineer",
+      "employer": "Thales",
+      "location": null,
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "cyber-grc",
+      "why_different": "Security operations centre engineering; contrast with Thales' separate Graduate Cyber Risk & Compliance Consultant role.",
+      "source_url": "https://au.gradconnection.com/employers/thales/jobs/thales-graduate-soc-engineer/"
+    },
+    {
+      "title": "Graduate Penetration Tester",
+      "employer": "Thales",
+      "location": null,
+      "seniority": "graduate",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "cyber-grc",
+      "why_different": "Offensive security testing (hands-on exploitation), out of scope for GRC despite sitting in the same cyber practice.",
+      "source_url": "https://globalcareers.curtin.edu.au/campaign/thales-graduate-penetration-tester"
+    },
+    {
+      "title": "Cyber Threat Landscape Analyst",
+      "employer": "Macquarie Group",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "cyber-risk",
+      "why_different": "Threat intelligence analysis, not control assessment or compliance; sits apart from Macquarie's operational-risk cyber roles.",
+      "source_url": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Cyber-Threat-Landscape-Analyst/22854"
+    },
+    {
+      "title": "Senior Insider Threat Analyst",
+      "employer": "Optus",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "cyber-risk",
+      "why_different": "Detection and investigation of insider activity - monitoring/forensics work, not governance.",
+      "source_url": "https://groupcareers.singtel.com/job/Senior-Insider-Threat-Analyst-Sydn/1365045766/"
+    },
+    {
+      "title": "Product Analyst",
+      "employer": "Iress",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "product-analyst",
+      "why_different": "Despite the data-sounding title, this is junior product management/business analysis: writing specifications and user stories, maintaining product backlogs, go-to-market enablement - not product analytics. Contrast with product-analytics roles at startups/Quantium.",
+      "source_url": "https://www.shecodes.io/jobs/product-analyst-iress-4a2037"
+    },
+    {
+      "title": "Intelligence Analyst",
+      "employer": "NSW Department of Customer Service",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "data-analyst",
+      "why_different": "Investigations/compliance intelligence work, not business data analytics, though it appears in 'analyst' search results.",
+      "source_url": "https://au.indeed.com/Intelligence-Analyst-jobs-in-Sydney-NSW"
+    },
+    {
+      "title": "Master Data Consultant",
+      "employer": "Optus",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "data-analyst",
+      "why_different": "Master data management operations (reference-data stewardship in ERP/CRM), not analytics or insight generation.",
+      "source_url": "https://groupcareers.singtel.com/job/Master-Data-Consultant-Sydn/1361852866/"
+    },
+    {
+      "title": "Data Business Analyst",
+      "employer": "Macquarie Group",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "data-analyst",
+      "why_different": "A business-analyst role gathering requirements for data projects (governance, quality, management practices) - BA delivery work rather than hands-on analysis.",
+      "source_url": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Data-Business-Analyst/22672"
+    },
+    {
+      "title": "Senior Workforce & Resourcing Analyst",
+      "employer": "Quantium",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "data-analyst",
+      "why_different": "Internal workforce planning/resourcing operations at a data firm - not client-facing data analytics despite the employer and 'Analyst' title.",
+      "source_url": "https://job-boards.anz.greenhouse.io/quantium/jobs/4000945201"
+    },
+    {
+      "title": "Associate Software Developer",
+      "employer": "Transport for NSW",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "software-engineer-grad",
+      "why_different": "Despite the junior-sounding 'Associate', this is a permanent mid-level role advertised at $124,810-$139,787 - not a graduate/entry role.",
+      "source_url": "https://jobs.transport.nsw.gov.au/job/Parramatta-Associate-Software-Developer-NSW-2150/1366754766/"
+    },
+    {
+      "title": "Associate Software Developer (Early Career Programme) - _nology",
+      "employer": "_nology",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "software-engineer-grad",
+      "why_different": "Hire-train-deploy consultancy contract (train then be placed at client sites), not direct graduate employment; advertised as a Contract position.",
+      "source_url": "https://apply.workable.com/nology/jobs/view/F1E5560290.md"
+    },
+    {
+      "title": "2027 Asset Management Analyst Program - Full Time - Sydney",
+      "employer": "JPMorgan Chase",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "graduate-program",
+      "why_different": "'Analyst Program' here is investment banking's entry rank for finance roles - a full-time graduate job, not an internship and not a technology role, despite surfacing in 'analyst' searches.",
+      "source_url": "https://www.themuse.com/jobs/jpmorganchase/2027-asset-management-analyst-program-full-time-sydney"
+    },
+    {
+      "title": "NAB Technology Talent Program",
+      "employer": "NAB",
+      "location": null,
+      "seniority": "unspecified",
+      "eligibility": null,
+      "responsibilities": [],
+      "skills": [],
+      "label_role": null,
+      "label_family": null,
+      "kind": "false_friend",
+      "looks_like": "graduate-program",
+      "why_different": "Linked from NAB's Summer Intern page as the IT career route - a separate talent program whose name resembles a student program but is not the penultimate-year internship; verify level before classifying.",
+      "source_url": "https://www.nab.com.au/about-us/careers/early-careers/summer-intern-program"
+    }
+  ]
+}

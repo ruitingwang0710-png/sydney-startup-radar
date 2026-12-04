@@ -13,5 +13,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate dataset
+      - name: Validate company dataset
         run: python3 scripts/validate_data.py
+      - name: Validate job ontology (evidence & promotion rules)
+        run: python3 scripts/validate_ontology.py
+      - name: Expansion benchmark regression gate
+        run: python3 scripts/eval_expansion.py --check

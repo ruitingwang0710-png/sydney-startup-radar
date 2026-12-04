@@ -41,4 +41,19 @@ Fields live in the `fields` array: `id` (kebab-case), `en` / `zh` labels, and at
 
 ## Scope
 
-Sydney-based startups and growth-stage companies with a verified Sydney team. Big-4 firms, banks and pure job-board aggregation are out of scope.
+Sydney-based startups and growth-stage companies with a verified Sydney team. Big-4 firms, banks and pure job-board aggregation are out of scope **for the company dataset**.
+
+## Contributing to the job ontology
+
+[`data/job_ontology.json`](data/job_ontology.json) maps how roles are *actually named* across the Australian market, so its evidence comes from any employer — Big 4, banks and government included. Design and rules: [`docs/job-ontology.md`](docs/job-ontology.md).
+
+- **New job titles** — put the postings you read in a research file (format in the docstring of [`scripts/ingest_observed_titles.py`](scripts/ingest_observed_titles.py)) and run it. Classify by the posting's **responsibilities**, never by its title. `verified` means you opened the posting and read its duties; a search-snippet sighting is `provisional`.
+- **Relationships** are curated by hand, with written evidence. Use the right type — `equivalent`, `similar`, `pipeline`, `cross_industry`, `skill_overlap` or `transition` are not interchangeable. New edges start `provisional`; `canonical` needs at least two verified postings of the endpoint roles (one per side for symmetric types), which the validator checks.
+- **False friends** (titles that sound like a role but are different work) are as valuable as matches — add them with the reason and a source.
+- Before opening a PR, all three must pass:
+  ```bash
+  python3 scripts/validate_ontology.py
+  python3 scripts/eval_expansion.py --check
+  python3 scripts/validate_data.py
+  ```
+- Never edit [`data/benchmark/ontology_seed_v0.1.0.json`](data/benchmark/ontology_seed_v0.1.0.json): it is the frozen out-of-sample baseline.
