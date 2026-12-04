@@ -1,0 +1,130 @@
+{
+  "record_kind": "blank_template",
+  "framework_id": "radar_au_student_v0_1",
+  "framework_version": "0.1.0",
+  "ported_from": "unicorn_scout_cn_v0_2 (the author's company-research framework; discovery and evaluation separated, evidence-first, unknowns stay unknown)",
+  "company_id": null,
+  "as_of": null,
+  "researcher": null,
+  "identity": {
+    "legal_name": null,
+    "abn_or_acn": null,
+    "brand_names": [],
+    "group_parent": null,
+    "funded_entity": null,
+    "operating_entity": null,
+    "employing_entity": null,
+    "identity_status": "unknown",
+    "note": "The entity on your employment contract may differ from the brand. Check ABN Lookup (abr.business.gov.au) and the contract itself. Facts (funding, awards, risks) do not transfer between entities without evidence they are the same."
+  },
+  "discovery": {
+    "source": "sydney-startup-radar dataset",
+    "dataset_version": null,
+    "matched_fields": [],
+    "tier": null,
+    "tier_meaning": "verified = Sydney presence confirmed plus public funding, named third-party evidence or operating history; watchlist = real Sydney company, thin facts. Neither is a quality score.",
+    "prefilled_facts": {
+      "sydney": null,
+      "traction": null,
+      "funding": null,
+      "hiring_as_seen": null,
+      "links": {"website": null, "careers": null}
+    }
+  },
+  "company_quality": {
+    "rating_scale": "weak | moderate | strong | unknown — missing information is unknown, never weak; a strong needs counter-evidence handled, not just positive mentions",
+    "moat": {
+      "rating": "unknown",
+      "rationale": null,
+      "checks": {
+        "advantage_vs_alternatives": {"status": "unknown", "evidence": null},
+        "switching_or_requalification_cost": {"status": "unknown", "evidence": null},
+        "replication_constraints": {"status": "unknown", "evidence": null},
+        "value_capture": {"status": "unknown", "evidence": null}
+      },
+      "open_questions": []
+    },
+    "commercialization": {
+      "rating": "unknown",
+      "rationale": null,
+      "checks": {
+        "paid_delivery": {"status": "unknown", "evidence": null},
+        "retention_repeat_expansion": {"status": "unknown", "evidence": null},
+        "customer_concentration": {"status": "unknown", "evidence": null},
+        "payment_quality": {"status": "unknown", "evidence": null}
+      },
+      "open_questions": []
+    },
+    "resilience": {
+      "rating": "unknown",
+      "rationale": null,
+      "note": "Announced funding is not available cash. Distinguish announced vs settled, equity vs debt, free vs restricted. Never infer runway from the date of the last round alone.",
+      "checks": {
+        "available_liquidity": {"status": "unknown", "evidence": null},
+        "operating_cash_consumption": {"status": "unknown", "evidence": null},
+        "near_term_obligations": {"status": "unknown", "evidence": null},
+        "liquidity_events_verified": {"status": "unknown", "evidence": null}
+      },
+      "open_questions": []
+    },
+    "growth_quality": {
+      "rating": "unknown",
+      "rationale": null,
+      "checks": {
+        "repeatable_demand": {"status": "unknown", "evidence": null},
+        "delivery_scalability": {"status": "unknown", "evidence": null},
+        "unit_economics": {"status": "unknown", "evidence": null},
+        "growth_constraints": {"status": "unknown", "evidence": null}
+      },
+      "open_questions": []
+    }
+  },
+  "material_risk": {
+    "state": "needs_clarification",
+    "state_meaning": "needs_clarification = not yet researched, NOT a problem found; hold = a confirmed unresolved critical event directly affecting employment or continuity, and it overrides every positive signal; no_material_issue_identified_within_scope = the agreed checks found nothing, which is not the same as 'safe'",
+    "defined_review_scope": "e.g. last 24 months of press, court lists, Fair Work actions, layoff reports, founder departures",
+    "review_completed": false,
+    "events": [],
+    "open_questions": []
+  },
+  "role_value": {
+    "note": "Evaluated per actual vacancy, never inferred from company quality.",
+    "current_vacancy": {"status": "unknown", "detail": null},
+    "employing_entity": {"status": "unknown", "detail": null},
+    "responsibilities": {"status": "unknown", "detail": null},
+    "manager_and_resources": {"status": "unknown", "detail": null},
+    "transferable_skills": {"status": "unknown", "detail": null},
+    "fixed_compensation": {"status": "unknown", "detail": null},
+    "variable_compensation": {"status": "unknown", "detail": null},
+    "equity_terms": {"status": "unknown", "detail": "Record grant, vesting, exercise, dilution and liquidity separately. Never count equity at a marketing valuation as cash."},
+    "working_conditions": {"status": "unknown", "detail": null}
+  },
+  "personal_fit": {
+    "note": "Your constraints. The card never fills these for you, and company quality can never override a hard constraint.",
+    "work_rights": {"user_requirement": "e.g. student visa in-term hour cap, post-study work visa timing, citizenship/PR requirements in the ad", "hard_constraint": true, "assessment": "unknown", "basis": null},
+    "study_timetable": {"user_requirement": "e.g. hours available during semester vs breaks; exam periods", "hard_constraint": null, "assessment": "unknown", "basis": null},
+    "graduation_timing": {"user_requirement": "e.g. graduate-program intake windows vs your completion date; internship-to-grad conversion", "hard_constraint": null, "assessment": "unknown", "basis": null},
+    "career_goals": {"user_requirement": null, "hard_constraint": null, "assessment": "unknown", "basis": null},
+    "location": {"user_requirement": null, "hard_constraint": null, "assessment": "unknown", "basis": null},
+    "compensation_floor": {"user_requirement": null, "hard_constraint": null, "assessment": "unknown", "basis": null},
+    "working_conditions": {"user_requirement": null, "hard_constraint": null, "assessment": "unknown", "basis": null},
+    "risk_constraints": {"user_requirement": null, "hard_constraint": null, "assessment": "unknown", "basis": null}
+  },
+  "evidence_rules": {
+    "three_checks": [
+      "retrieved: did you read the original page, or only a search snippet?",
+      "supports: does the content actually support the claim — same entity, same period, same scope?",
+      "corroborated: is there an independent source, or only reposts of one press release?"
+    ],
+    "labels": "What a company says about itself proves only that the company said it — label it company-reported. Third-party facts name the source."
+  },
+  "decision": {
+    "action": "research_next",
+    "action_ladder": ["candidate", "research_next", "contact_priority", "offer_comparison_conditional", "offer_comparison", "defer", "not_fit"],
+    "ladder_rules": "contact_priority needs: a traceable quality signal, a role that plausibly fits your goals, no hold, no unresolved major risk lead. defer whenever a hold exists or a decisive fact is unresolved. not_fit is a personal-fit conclusion, not a verdict on the company. This framework never outputs 'you should join' — that decision stays with you, against a real offer.",
+    "rationale": null,
+    "unresolved_conditions": [],
+    "next_evidence_actions": []
+  },
+  "usage_note": "A blank card means research not yet done — it never means no risk, and unknown never means bad. Fill evidence before ratings; one piece of evidence may support several claims but may not pose as several independent sources."
+}
