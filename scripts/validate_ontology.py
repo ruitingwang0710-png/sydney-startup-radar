@@ -21,6 +21,9 @@ Rules enforced:
     therefore cannot be promoted by editing a label.
   - false friends name the role they look like, explain why they differ and
     carry an https source URL
+  - eligibility read from a page other than the posting carries
+    eligibility_source (https), eligibility_source_kind and eligibility_checked
+    (ISO); the OK line reports the work-rights split
 Run:  python3 scripts/validate_ontology.py
 """
 import json
@@ -35,6 +38,11 @@ DIRECTED = {"transition", "pipeline"}
 CONFIDENCE = {"verified", "provisional"}
 STATUS = {"canonical", "provisional"}
 SENIORITY = {"intern", "graduate", "junior", "penultimate", "mid", "senior", "manager", "unspecified"}
+ELIG_KEYS = ("eligibility_source", "eligibility_source_kind", "eligibility_checked")
+ELIG_KINDS = {"posting", "job_board_copy", "official_program_page", "official_faq", "search_snippet"}
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from eval_expansion import work_rights  # noqa: E402  (one rule for site, eval and validator)
 
 errors = []
 
@@ -63,6 +71,7 @@ def main() -> int:
     role_ids = []
     verified_urls = {}          # source_url -> role id, verified postings only
     n_obs = n_ver = 0
+    wr_counts = {"citizen_pr_only": 0, "open": 0, "unknown": 0}
     for r in data.get("roles", []):
         rid = r.get("id", "<missing>")
         role_ids.append(rid)
@@ -107,6 +116,16 @@ def main() -> int:
             if o.get("confidence") == "verified":
                 n_ver += 1
                 verified_urls[o.get("source_url")] = rid
+            # Work-rights provenance: eligibility read from a page other than the
+            # posting itself must name that page, its kind and the check date.
+            if any(k in o for k in ELIG_KEYS):
+                if not str(o.get("eligibility_source", "")).startswith("https://"):
+                    err(f"{where}: eligibility_source must be https")
+                if o.get("eligibility_source_kind") not in ELIG_KINDS:
+                    err(f"{where}: eligibility_source_kind must be one of {sorted(ELIG_KINDS)}")
+                if not iso(o.get("eligibility_checked")):
+                    err(f"{where}: eligibility_checked must be an ISO date")
+            wr_counts[work_rights(o.get("eligibility"))] += 1
     if len(role_ids) != len(set(role_ids)):
         err("duplicate role ids")
     known = set(role_ids)
@@ -176,6 +195,10 @@ def main() -> int:
         f"{n_e} relationships ({n_canonical} canonical), "
         f"{len(data.get('false_friends', []))} false friends, "
         f"ontology v{meta.get('version')} updated {meta.get('last_updated')}"
+    )
+    print(
+        f"   work rights: {wr_counts['citizen_pr_only']} need PR/citizenship · "
+        f"{wr_counts['open']} open to visa holders · {wr_counts['unknown']} uncertain"
     )
     return 0
 

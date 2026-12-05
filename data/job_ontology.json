@@ -1,8 +1,8 @@
 {
   "meta": {
-    "schema_version": "0.1.0",
-    "version": "0.1.0",
-    "last_updated": "2026-12-04",
+    "schema_version": "0.1.1",
+    "version": "0.1.1",
+    "last_updated": "2026-12-05",
     "market": "Australia — Sydney focus",
     "audience": "students and early-career job seekers",
     "method_note": "Roles are classified by the responsibilities real postings describe, never by title alone. Every observed title carries a source URL, a last-seen date and a confidence label. Seed written from domain knowledge, then corrected against 100+ real 2025-26 Australian postings collected on 2026-12-04. See docs/job-ontology.md.",
@@ -64,6 +64,11 @@
         "version": "0.1.0",
         "date": "2026-12-04",
         "change": "Evaluation-driven pruning: removed aliases 'ai safety' and 'ai trust' from responsible-ai — every posting in the sample carrying those words was an engineering or product role (false friends: AI Safety Engineer, Head of AI Trust Products). In-sample change; noted in docs/expansion-report.md."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-05",
+        "change": "Work-rights eligibility re-read at source for all 34 student-level postings (intern, penultimate, graduate, junior, cadet, insight) that were 'unknown': 17 now need citizenship/PR, 6 are open to visa holders with work rights, 11 stay unknown because neither the ad nor the program page states it. Source is the posting, a copy of the same posting, or the employer's own program page/FAQ for that program; firm-wide FAQs were never applied to experienced-hire ads. Reviewer downgraded UBS Women's Insight to unknown (only a job board's tag, contradicted by its prior-year listing). Schema 0.1.1 adds optional eligibility_source, eligibility_source_kind and eligibility_checked. Benchmark eligibility synced; recall and precision unchanged."
       }
     ]
   },
@@ -148,7 +153,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-06",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Penultimate-year students graduating 2027 (Graduate Program 2028). Deloitte FAQ: \"Our programs are only open to Australian and New Zealand citizens and Permanent Residents.\" Canberra: citizens only.",
+          "eligibility_source": "https://deloitte.com/au/en/careers/students/how-we-hire.html",
+          "eligibility_source_kind": "official_faq",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Graduate Program | A&A | IT Controls",
@@ -160,7 +169,11 @@
           "source_url": "https://jobs.deloitte.com.au/job/Perth-Graduate-Program-A&A-IT-Controls-WA/1356795566",
           "source_platform": "employer_ats",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Final-year students or graduated within 24 months; Jan/Mar 2027 start. Deloitte FAQ: \"Our programs are only open to Australian and New Zealand citizens and Permanent Residents.\" Canberra: citizens only.",
+          "eligibility_source": "https://deloitte.com/au/en/careers/students/how-we-hire.html",
+          "eligibility_source_kind": "official_faq",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Senior Consultant - IT Audit",
@@ -273,7 +286,11 @@
           "source_platform": "gradconnection",
           "posting_period": "2026-03",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Final-year students or graduated within 24 months. BDO welcomes international students who \"currently reside in and have the right to work in Australia\" and can keep those work rights (e.g. 485); no PR sponsorship. Canberra role: confirm in the ad.",
+          "eligibility_source": "https://www.bdo.com.au/en-au/studentrecruitment",
+          "eligibility_source_kind": "official_program_page",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Manager Technology Risk",
@@ -365,7 +382,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: open EY posting (listed 10 Nov 2026) asks for a bachelor's degree and 3+ years controls/audit experience; it mentions only employment screening, no citizenship or visa wording.",
+          "eligibility_source": "https://careers.ey.com/ey/job/Sydney-Consultant-and-Senior-Consultant-Business-Assurance-and-Advisory-Services-Technology-Assurance-NSW-2000/1366539233/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Analyst | IT Controls Assurance | Sydney",
@@ -378,7 +399,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-04",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Deloitte posting (req 40823) is closed and shows no description; no readable SEEK/LinkedIn/Indeed copy found; Wayback not reachable. Grad FAQ not applied (analyst role).",
+          "eligibility_source": "https://jobs.deloitte.com.au/job/Sydney-Analyst-IT-Controls-Assurance-Sydney-NSW/1358137866/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Manager Line 1 Assurance",
@@ -687,7 +712,8 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-08",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Transgrid posting (dated 28 Aug 2026) now shows only 'position has been filled' with no description; no job-board copy found (jobsearch.com.au copy 404)."
         },
         {
           "title": "AI Governance Lead",
@@ -739,7 +765,11 @@
           "source_platform": "gradconnection",
           "posting_period": "2026",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "2026/27 Summer Intern (12 weeks from 30 Nov 2026, Melbourne): penultimate-year Data Sci/Eng/IT/CS, credit average 65+; must be an Australian or NZ citizen or Australian permanent resident.",
+          "eligibility_source": "https://au.prosple.com/graduate-employers/apa-group/jobs-internships/intern-data-ai-governance",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -798,7 +828,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-01",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Deloitte posting (req 40359) is closed and shows no description; no readable SEEK/LinkedIn/Indeed copy found; Wayback not reachable. Grad FAQ not applied (consultant role).",
+          "eligibility_source": "https://jobs.deloitte.com.au/job/Sydney-Consultant-Trustworthy-AI-SydneyBrisbane-NSW/1332127066",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Responsible AI Manager",
@@ -969,7 +1003,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-06",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: archived copy of the posting (Job ID 21816, dated 15-Jul-2026, Sydney, entry to 5 yrs exp) read in full; no citizenship, residency or visa wording. Live posting now 404.",
+          "eligibility_source": "https://web.archive.org/web/20260718185228/https://recruitment.macquarie.com/en_US/careers/JobDetail/Analyst-Senior-Analyst-Model-Risk-Management-Trading-Models/21816",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Junior Model Risk Analyst",
@@ -982,7 +1020,8 @@
           "source_platform": "gradconnection",
           "posting_period": "2026",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated in any page I could read: GradConnection now redirects to SEEK Grad and no other copy of the Australian posting loaded; bank model-risk role in Sydney/Melbourne."
         }
       ],
       "signals": [
@@ -1148,7 +1187,11 @@
           "source_platform": "job_board",
           "posting_period": "2026-03",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Graduate (recent or near-complete Bachelor in cyber/IT/CS/IS). Defence security clearance required: applicants must be Australian citizens able to obtain and maintain a clearance; DTCA applies.",
+          "eligibility_source": "https://builtinsydney.au/job/graduate-cyber-risk-compliance-consultant/8619079",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "GRC Consultant",
@@ -1212,7 +1255,11 @@
           "source_platform": "gradconnection",
           "posting_period": "2026-07",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Summer Internship Nov 2026-Feb 2027 (Sydney/Melbourne): penultimate-year students available full-time; must be a citizen of Australia/NZ or an Australian permanent resident.",
+          "eligibility_source": "https://au.prosple.com/graduate-employers/nbn/jobs-internships/summer-internship-cyber-security",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -1273,7 +1320,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2025-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Blackbird and Built In copies of Culture Amp's GRC Security Analyst posting (1-3 yrs experience; removed 18 Dec 2025) have no citizenship or visa wording.",
+          "eligibility_source": "https://jobs.blackbird.vc/companies/culture-amp/jobs/61931812-security-analyst",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Cyber Security Risk & Compliance Specialist",
@@ -1667,7 +1718,11 @@
           "source_platform": "gradconnection",
           "posting_period": "2025",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "2026 intake: degree completed end-2023 to end-2025; QBE grad pages require unrestricted Australian working rights. Caveat: 'unrestricted' may exclude capped student visas; board tags list citizen/PR only.",
+          "eligibility_source": "https://www.qbe.com/au/careers/graduate/application-process",
+          "eligibility_source_kind": "search_snippet",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Graduate Data and AI Analyst",
@@ -1679,7 +1734,11 @@
           "source_url": "https://au.gradconnection.com/employers/quantium/jobs/quantium-graduate-data-and-ai-analyst/",
           "source_platform": "gradconnection",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Feb 2027 intake: final-year students or graduates within 18 months before start; must have work rights - 'Australian and NZ citizens, Australian Permanent Residents, and eligible visa holders'.",
+          "eligibility_source": "https://au.prosple.com/graduate-employers/quantium/jobs-internships/graduate-data-ai-analyst-0",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Data & Analytics Graduate Program 2027",
@@ -1692,7 +1751,11 @@
           "source_platform": "gradconnection",
           "posting_period": "2026",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "IAG grad page (next intake): degree 2025-26 or penultimate year graduating by end-2027; credit average 65%+; Australian/NZ citizen or hold valid work rights in Australia/NZ for the program's duration.",
+          "eligibility_source": "https://careers.iag.com.au/global/en/graduates",
+          "eligibility_source_kind": "official_program_page",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Project Grace: Data Analyst Graduate Program",
@@ -1705,7 +1768,11 @@
           "source_platform": "gradconnection",
           "posting_period": "2026",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Requires Australian citizen or permanent resident; bachelor's in commerce, statistics, IT, psychology or related; commit to FDM's 2.5-year graduate program; open to relocating for Sydney/Melbourne projects.",
+          "eligibility_source": "https://careers.fdmgroup.com/vacancies/836/data--analytics-graduate-program-australia.html",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Insights Analyst",
@@ -1894,7 +1961,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-06",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Blackbird copy of the full Canva posting (posted 25 Jun 2026, now closed) has no citizenship/visa wording; only says the role is Sydney-based, hybrid.",
+          "eligibility_source": "https://jobs.blackbird.vc/companies/canva/jobs/84062345-analytics-engineer-personalisation",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Analytics Engineer - 12M FTC",
@@ -1979,7 +2050,11 @@
           "source_platform": "press",
           "posting_period": "2026-04",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Australian/NZ citizens and Australian permanent residents only; full-time Bachelor's/Master's student graduating by Jan 2028; 12-week paid internship Nov 2026-Feb 2027.",
+          "eligibility_source": "https://builtin.com/job/data-engineer-intern-2026-summer-australia/8501938",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Data Engineer",
@@ -2004,7 +2079,11 @@
           "source_url": "https://jobs.graincorp.com.au/job/Barangaroo-Junior-Data-Engineer-Sydney-New/1330004766",
           "source_platform": "employer_site",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated clearly. Posting filled; a third-party rewrite says proof of working rights and police check, but another GrainCorp Data Engineer ad defines that as citizenship/PR.",
+          "eligibility_source": "https://jobs.alooba.com/au/job/graincorp-junior-data-engineer-833014/",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -2119,7 +2198,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2025",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Australian/NZ citizens, permanent residents, or appropriate student visa holders with full working rights after graduation; graduating by Jan 2026 with Bachelor/Master/PhD in a quantitative field.",
+          "eligibility_source": "https://jobs.accel.com/companies/atlassian/jobs/47455414-data-scientist-2026-graduate-australia-new-zealand",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Data Science & Advanced Analytics (Graduate Program)",
@@ -2131,7 +2214,11 @@
           "source_url": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs/data-science-and-analytics.html",
           "source_platform": "employer_site",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Australian or NZ citizen or Australian permanent resident at time of applying (bridging/820 visas excluded); final-year student or finished within last 24 months; credit average (65 WAM/GPA).",
+          "eligibility_source": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs.html",
+          "eligibility_source_kind": "official_program_page",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "2027 Graduate Program - Data Science and Analytics",
@@ -2144,7 +2231,11 @@
           "source_platform": "gradconnection",
           "posting_period": "2026",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Australian citizen, Australian permanent resident or NZ citizen; final-year student or completed final unit within 12 months before applying; 2027 Graduate Program starting Feb 2027.",
+          "eligibility_source": "https://www.macquarie.com/au/en/careers/graduates-and-interns.html",
+          "eligibility_source_kind": "official_program_page",
+          "eligibility_checked": "2026-12-04"
         }
       ],
       "signals": [
@@ -2237,7 +2328,11 @@
           "source_url": "https://www.westpac.com.au/about-westpac/careers/graduate-program/technology-cyber/",
           "source_platform": "employer_site",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Australian or NZ citizen or Australian permanent resident when you apply; final-year university student or completed an undergrad/postgrad degree within the past three years; February start.",
+          "eligibility_source": "https://www.westpac.com.au/about-westpac/careers/graduate-program/technology-cyber/",
+          "eligibility_source_kind": "official_program_page",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Technology & AI Graduate Programs (page names streams: Engineering 'Tech Graduate Program', Data Science & AI, Advanced Analytics, Cyber Security)",
@@ -2249,10 +2344,13 @@
           "source_url": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs/technology.html",
           "source_platform": "employer_site",
           "posting_period": "2026",
-          "eligibility": "Not stated on the program page itself; search snippets of the 2027 campaign cite a credit average (65 GPA/WAM) minimum, WAM 70 for Technology: Engineering",
+          "eligibility": "Australian or NZ citizen or Australian permanent resident at time of applying (bridging/820 visas excluded); final-year or finished within 24 months; 65 WAM/GPA, 70 for Engineering and Cyber Security.",
           "timing": "Applications closed at time of reading; Engineering 12 months with 2 rotations, other tech streams 12-18 months with 2-3 rotations; Feb intake per linked application guidelines",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility_source": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs.html",
+          "eligibility_source_kind": "official_program_page",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Technology Rotational Graduate Program",
@@ -2293,10 +2391,13 @@
           "source_url": "https://www.macquarie.com/au/en/careers/graduates-and-interns/explore-opportunities/technology.html",
           "source_platform": "employer_site",
           "posting_period": "2026",
-          "eligibility": "Not stated on page; preferred degrees listed incl. computer science, software engineering, data science, cybersecurity, information systems",
+          "eligibility": "Australian citizen, Australian permanent resident or NZ citizen; final-year student or completed final unit within 12 months before applying; 2027 Graduate Program starting Feb 2027.",
           "timing": "1-year graduate development program assigned to a team, orientation at Sydney global HQ; separate internship program runs November to February; 2027 GradConnection listing closed 14 Apr 2026 (Technology and Data spring intake closed 13 Oct 2026)",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility_source": "https://www.macquarie.com/au/en/careers/graduates-and-interns.html",
+          "eligibility_source_kind": "official_program_page",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Graduate Program | T&T | Operations, Industry & Domain Solutions",
@@ -2366,10 +2467,13 @@
           "source_url": "https://joblink.bond.edu.au/campaign/commbank-202627-commbank-summer-intern-program-technology-ai-advanced-analytics",
           "source_platform": "gradconnection",
           "posting_period": "2026-08",
-          "eligibility": "Penultimate-year students (prior 2025/26 cycle targeted penultimate year); exact 2026/27 wording not opened",
+          "eligibility": "Australian or NZ citizen or Australian permanent resident at time of applying (bridging/820 visas excluded); penultimate-year undergrad or postgrad student; credit average 65 WAM/GPA.",
           "timing": "10-week paid program; applications closed 8 September 2026; program runs Nov 2026 - Jan 2027 (prior cycle ran 24 Nov 2025 - 30 Jan 2026)",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility_source": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs.html",
+          "eligibility_source_kind": "official_program_page",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "NAB Summer Intern Program (page also uses 'Summer Internship Program'; tech stream named 'Digital, Data & AI')",
@@ -2448,10 +2552,13 @@
           "source_url": "https://au.gradconnection.com/employers/atlassian/jobs/atlassian-software-engineering-intern-software-engineering-summer-20262027/",
           "source_platform": "gradconnection",
           "posting_period": "2026",
-          "eligibility": "Not opened; Atlassian intern cycles target students completing degrees the following year",
+          "eligibility": "Australian/NZ citizens and Australian permanent residents only; full-time Bachelor's/Master's in SE/CS or related, returning to study after the internship, graduating by Jan 2028; Nov 2026-Feb 2027.",
           "timing": "Summer 2026/2027 intake; applications closed 26 April 2026",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility_source": "https://jobs.accel.com/companies/atlassian/jobs/67873085-software-engineer-intern-2026-summer-australia",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Software Engineer Intern Frontend/Backend 2026/27 (earlier cycle: 'Software Engineer Internship (Frontend / Backend) 2025/26 - ANZ')",
@@ -2538,10 +2645,13 @@
           "source_url": "https://au.gradconnection.com/employers/transport-for-nsw/jobs/transport-for-nsw-career-accelerator-programs-cadet-2027-greater-sydney/",
           "source_platform": "gradconnection",
           "posting_period": "2026",
-          "eligibility": "Current students (cadets work part-time while studying); exact wording not opened",
+          "eligibility": "Cadet Program: entering penultimate or final undergraduate year when the program starts (usually January); must be an Australian or New Zealand citizen or have Australian permanent residency.",
           "timing": "Applications closed 5 July 2026; position start ~January 2027; salary $60,000-$70,000",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility_source": "https://www.transport.nsw.gov.au/about-us/careers/how-to-apply/entry-level-talent-programs/cadet-program",
+          "eligibility_source_kind": "official_program_page",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Rabobank Women in Tech Cadetship",
@@ -2553,10 +2663,13 @@
           "source_url": "https://joblink.bond.edu.au/campaign/rabobank-women-in-tech-cadetship",
           "source_platform": "gradconnection",
           "posting_period": "2025-11",
-          "eligibility": "First or second-year female IT students",
+          "eligibility": "Australian or NZ citizen or permanent resident; first- or second-year female undergrad in IT, CS, IS or cyber at a Sydney university; must be Sydney-based; 3-year part-time cadetship from Jan 2026.",
           "timing": "3-year paid part-time cadetship; applications closed 21 November 2025",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility_source": "https://au.prosple.com/graduate-employers/rabobank/jobs-internships/women-in-tech-cadetship",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-04"
         }
       ],
       "signals": [
@@ -2700,10 +2813,13 @@
           "source_url": "https://www.amazon.jobs/en/jobs/10378826/software-development-graduate-aws-2026-sydney",
           "source_platform": "employer_ats",
           "posting_period": "2025",
-          "eligibility": "In final semester/trimester or completed university studies within the past 24 months (Jun 2024 - Jun 2026); able to start between March and June 2026; degree in computer science, computer engineering, IT or relevant field; work rights not stated",
+          "eligibility": "Work rights not stated in amazon.jobs posting 10378826; final semester or graduated within past 24 months (Jun 2024-Jun 2026), start Mar-Jun 2026, CS/CE/IT degree.",
           "timing": "2026 intake, start Mar-Jun 2026",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility_source": "https://www.amazon.jobs/en/jobs/10378826/software-development-graduate-aws-2026-sydney",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-04"
         }
       ],
       "signals": [
@@ -2753,10 +2869,13 @@
           "source_url": "https://au.gradconnection.com/employers/accenture/jobs/accenture-technology-analystgraduate-program-2027-canberra-melbourne-sydney-ballarat/",
           "source_platform": "gradconnection",
           "posting_period": "2026",
-          "eligibility": "Not opened (GradConnection pages now redirect to SEEK Grad); Accenture Canberra roles typically require citizenship for clearance-adjacent work - unconfirmed",
+          "eligibility": "Feb 2027 intake for final-year students or recent tech graduates; applications closed Mar 2026. Search snippet of the GradConnection copy: open to Australian or NZ citizens or Australian permanent residents only.",
           "timing": "Feb 2027 (approx) start; closing date 29 Mar 2026; separate 'Sydney Tech Bootcamp' applications 30 Nov 2026 - 4 Jan 2027, event 2-5 Feb 2027",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility_source": "https://au.gradconnection.com/employers/accenture/jobs/accenture-technology-analystgraduate-program-2027-canberra-melbourne-sydney-ballarat/",
+          "eligibility_source_kind": "search_snippet",
+          "eligibility_checked": "2026-12-04"
         }
       ],
       "signals": [
@@ -2887,10 +3006,13 @@
           "source_url": "https://au.gradconnection.com/employers/ubs/jobs/ubs-2026-womens-insight-program-global-banking-sydney/",
           "source_platform": "gradconnection",
           "posting_period": "2026",
-          "eligibility": "Pre-penultimate and penultimate-year students (Melbourne listing wording); successful penultimate candidates eligible for early 2026-27 Summer Internship offers",
+          "eligibility": "Work rights not stated by UBS. Prosple's own field lists citizen, PR or international student/graduate visa, but its 2024 listing said citizen/PR only; women graduating end-2027.",
           "timing": "Melbourne edition held 26-27 March 2026; short multi-day insight event, not employment",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility_source": "https://au.prosple.com/graduate-employers/ubs-australia/jobs-internships/womens-insight-program-global-banking-sydney",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-04"
         },
         {
           "title": "Optiver Career Kickstarter - Sydney Technology (March 2026)",
@@ -2903,7 +3025,11 @@
           "source_platform": "gradconnection",
           "posting_period": "2026-03",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Final-year students graduating in 2026 or earlier, any degree (CS/engineering preferred); Australian/NZ citizen, Australian PR, or proof of full working rights. Program 23-27 Mar 2026; apps closed 23 Jan 2026.",
+          "eligibility_source": "https://builtin.com/job/career-kickstarter-sydney-technology-march-2026/7848371",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [

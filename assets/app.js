@@ -9,6 +9,7 @@
   var ONT = null;
   var LANG = "en";
   var EXPQ = "";
+  var EXPWR = "all"; // work-rights filter on observed postings: all | pr | unknown | open
 
   var UI = {
     en: {
@@ -64,6 +65,11 @@
       expPipeOut: "next stage",
       expFalse: "False friends — sounds like this role, different work",
       expCitizen: "citizen/PR only",
+      expOpen: "open to visa holders",
+      expWrLabel: "Work rights:",
+      expWr: { all: "All", pr: "Needs PR / citizenship", unknown: "Uncertain", open: "Confirmed: no PR needed" },
+      expWrNote: "Read from each ad's eligibility wording. \"Uncertain\" means the ad doesn't say or we haven't read it — check before applying. \"No PR needed\" means the ad explicitly accepts visa holders with work rights; full-time roles still need full-time work rights (e.g. a 485 visa).",
+      expWrEmpty: "No postings in this group for this role yet.",
       expNone: "none recorded yet",
       expCopy: "Copy",
       expCopied: "Copied ✓",
@@ -127,6 +133,11 @@
       expPipeOut: "下一阶段",
       expFalse: "假朋友——名字像本职位，实际是另一种工作",
       expCitizen: "仅限公民/PR",
+      expOpen: "不需要 PR",
+      expWrLabel: "工作权限：",
+      expWr: { all: "全部", pr: "需要 PR", unknown: "不确定", open: "确认不需要 PR" },
+      expWrNote: "按每条招聘帖原文的资格要求判断。「不确定」= 原文没写，或我们还没读到原文——申请前请自己核实。「确认不需要 PR」= 原文明确接受有工作权利的签证持有人；全职岗位仍需要全职工作权利（例如 485 签证）。",
+      expWrEmpty: "这个职位暂时没有这一类的招聘帖。",
       expNone: "暂无记录",
       expCopy: "复制",
       expCopied: "已复制 ✓",
@@ -522,16 +533,34 @@
     };
   }
 
-  /* Same rule as scripts/eval_expansion.py work_rights(): citizen/PR wording
-     with no positive route for visa holders. "No visa sponsorship" is not a
-     positive route; unconfirmed wording stays unknown. */
+  /* Same rule as scripts/eval_expansion.py work_rights(), three states:
+     "pr"      citizen/PR wording with no route for visa holders;
+     "open"    the ad explicitly accepts visa holders with work rights;
+     "unknown" anything else. "No visa sponsorship" is not a positive route,
+     and unconfirmed or unread wording stays unknown. */
   var WR_POSITIVE = ["visa holder", "student visa", "working rights", "work rights", "eligible to work", "visa allowing"];
+  var WR_STATES = ["all", "pr", "unknown", "open"];
 
-  function citizenOnly(el) {
+  function workRights(el) {
     var s = String(el || "").toLowerCase();
-    if (!s || ["unconfirmed", "not opened", "not stated"].some(function (k) { return s.indexOf(k) !== -1; })) return false;
+    if (!s || ["unconfirmed", "not opened", "not stated"].some(function (k) { return s.indexOf(k) !== -1; })) return "unknown";
     var positive = WR_POSITIVE.some(function (p) { return s.indexOf(p) !== -1; });
-    return /citizen|permanent resident|\bpr\b/.test(s) && !positive;
+    if (/citizen|permanent resident|\bpr\b/.test(s) && !positive) return "pr";
+    return positive ? "open" : "unknown";
+  }
+
+  function wrFilterHTML(list) {
+    var t = UI[LANG];
+    var n = { all: list.length, pr: 0, unknown: 0, open: 0 };
+    list.forEach(function (o) { n[workRights(o.eligibility)]++; });
+    return '<div class="exp-filter" role="group" aria-label="' + esc(t.expWrLabel) + '">' +
+      '<span class="exp-filter-label">' + esc(t.expWrLabel) + "</span>" +
+      WR_STATES.map(function (k) {
+        var on = EXPWR === k;
+        return '<button type="button" class="chip wr-' + k + (on ? " is-on" : "") + '" data-expwr="' + k +
+          '" aria-pressed="' + on + '">' + esc(t.expWr[k]) + " · " + n[k] + "</button>";
+      }).join("") +
+      '</div><div class="exp-ev exp-filter-note">' + esc(t.expWrNote) + "</div>";
   }
 
   function levelHTML(label, inner) {
@@ -593,17 +622,32 @@
       var ra = a.seniority in rank ? rank[a.seniority] : 3, rb = b.seniority in rank ? rank[b.seniority] : 3;
       return ra - rb || (a.confidence === "verified" ? -1 : 1);
     });
-    var obs = obsList.slice(0, 14).map(function (o) {
+    var shown = obsList.filter(function (o) {
+      return EXPWR === "all" || workRights(o.eligibility) === EXPWR;
+    });
+    var obs = shown.slice(0, 14).map(function (o) {
       var prov = o.confidence !== "verified"
         ? ' <span class="tag-prov">' + esc(t.expProv) + "</span>" : "";
-      var cit = citizenOnly(o.eligibility)
-        ? ' <span class="tag-prov">' + esc(t.expCitizen) + "</span>" : "";
+      var wr = workRights(o.eligibility);
+      var wrTag = "";
+      if (wr !== "unknown") {
+        // Hover shows the ad's own wording; the tag links to where it was read.
+        var wrCls = wr === "pr" ? "tag-prov" : "tag-corr";
+        var wrTxt = esc(wr === "pr" ? t.expCitizen : t.expOpen);
+        var wrTitle = ' title="' + esc(o.eligibility) + '"';
+        wrTag = " " + (o.eligibility_source
+          ? '<a class="' + wrCls + ' tag-link" href="' + esc(o.eligibility_source) +
+            '" target="_blank" rel="noopener"' + wrTitle + ">" + wrTxt + " ↗</a>"
+          : '<span class="' + wrCls + '"' + wrTitle + ">" + wrTxt + "</span>");
+      }
       var meta = [o.employer, o.seniority !== "unspecified" ? o.seniority : null, o.location]
         .filter(Boolean).join(" · ");
       return '<div class="exp-obs-item"><b>' + esc(o.title) + "</b> — " + esc(meta) +
-        ' <a href="' + esc(o.source_url) + '" target="_blank" rel="noopener">↗</a>' + cit + prov + "</div>";
+        ' <a href="' + esc(o.source_url) + '" target="_blank" rel="noopener">↗</a>' + wrTag + prov + "</div>";
     }).join("");
-    var obsHTML = levelHTML(t.expObserved + " · " + (r.observed_titles || []).length, obs);
+    if (obsList.length && !shown.length) obs = '<div class="none">' + esc(t.expWrEmpty) + "</div>";
+    var obsHTML = levelHTML(t.expObserved + " · " + obsList.length,
+      (obsList.length ? wrFilterHTML(obsList) : "") + obs);
 
     var ff = (ONT.false_friends || []).filter(function (f) { return f.looks_like === r.id; });
     var ffHTML = ff.length
@@ -668,6 +712,19 @@
         }
       }
       renderExpansion(q);
+      return;
+    }
+    var wr = el.getAttribute("data-expwr");
+    if (wr && WR_STATES.indexOf(wr) !== -1) {
+      ev.preventDefault();
+      EXPWR = wr;
+      try { localStorage.setItem("ssr-exp-wr", wr); } catch (e) {}
+      var role = el.closest ? el.closest(".exp-role") : null;
+      var idx = role ? Array.prototype.indexOf.call($("exp-results").querySelectorAll(".exp-role"), role) : 0;
+      renderExpansion(EXPQ);
+      var again = $("exp-results").querySelectorAll(".exp-role")[idx];
+      var btn = again && again.querySelector('[data-expwr="' + wr + '"]');
+      if (btn) btn.focus();
       return;
     }
     var c = el.getAttribute("data-copy");
@@ -781,6 +838,10 @@
 
   function init() {
     try { LANG = localStorage.getItem("ssr-lang") === "zh" ? "zh" : "en"; } catch (e) {}
+    try {
+      var savedWr = localStorage.getItem("ssr-exp-wr");
+      if (WR_STATES.indexOf(savedWr) !== -1) EXPWR = savedWr;
+    } catch (e) {}
 
     Promise.all([
       fetch("data/companies.json").then(function (r) {

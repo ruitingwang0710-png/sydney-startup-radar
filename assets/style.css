@@ -185,6 +185,15 @@ h1 { font-size: clamp(26px, 4.5vw, 40px); letter-spacing: -0.02em; line-height: 
   border-radius: 999px; padding: 0 8px; font-size: 11px; margin-left: 6px; vertical-align: middle;
 }
 .exp-dir { color: var(--muted); font-size: 12px; margin-left: 6px; }
+.exp-filter { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 4px 0 2px; }
+.exp-filter-label { color: var(--muted); font-size: 12.5px; margin-right: 2px; }
+.exp-filter .chip { font-size: 12.5px; padding: 3px 10px; }
+.exp-filter .chip.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.exp-filter .chip.wr-pr.is-on { background: var(--warn-ink); border-color: var(--warn-ink); }
+.exp-filter-note { margin: 2px 0 8px; max-width: 860px; }
+.exp-obs-item a.tag-link { text-decoration: none; }
+.exp-obs-item a.tag-prov { color: var(--warn-ink); }
+.exp-obs-item a.tag-link:hover { text-decoration: underline; }
 .exp-chips-static .chip { cursor: default; }
 .exp-level .chips, .exp-results-chips { justify-content: flex-start; }
 .exp-code { display: flex; gap: 8px; align-items: center; margin: 4px 0 8px; }

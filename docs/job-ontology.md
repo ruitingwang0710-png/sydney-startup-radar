@@ -1,6 +1,6 @@
 # Job Ontology & Semantic Expansion Engine — design
 
-Version 0.1.0 · 2026-12-04 · status: implemented (phase 0) · 中文简介在文末
+Version 0.1.1 · 2026-12-05 · status: implemented (phase 0) · 中文简介在文末
 
 | Deliverable | Where |
 |---|---|
@@ -103,7 +103,11 @@ student-pathway postings.
     "observed_titles": [{         // REAL postings with provenance
       "title", "employer", "employer_type", "industry", "seniority", "location",
       "source_url", "source_platform", "posting_period", "eligibility", "timing",
-      "last_seen", "confidence": "verified|provisional"
+      "last_seen", "confidence": "verified|provisional",
+      // optional — when eligibility was read somewhere other than source_url:
+      "eligibility_source",       // https URL actually read
+      "eligibility_source_kind",  // posting|job_board_copy|official_program_page|official_faq|search_snippet
+      "eligibility_checked"       // ISO date
     }]
   }],
   "relationships": [{
@@ -265,7 +269,15 @@ risk (43 relevant).
 Hard constraints for a Sydney student-visa holder are applied after
 discovery, identically for every system (location; work rights — citizen/PR-only
 postings fail, unstated wording is flagged "unknown", never failed; Q1 also
-excludes senior/manager roles). Full per-level tables, the postings each
+excludes senior/manager roles). The work-rights state is one rule shared by the
+site filter, the evaluator and the validator: *needs PR/citizenship*, *open to
+visa holders* (the ad explicitly accepts work rights) or *uncertain*. On
+2026-12-05 the eligibility of all 34 student-level postings was re-read at
+source (posting, a copy of it, or the employer's program page or FAQ for that
+program — never inferred from other employers): 25 of 101 postings now need
+PR/citizenship, 11 are open, 65 stay uncertain (mostly experienced-hire ads
+that never state it). Recall and precision did not change; the "passes hard
+constraints" column did. Full per-level tables, the postings each
 level newly found and why, false friends retrieved, and the remaining misses
 are in [`docs/expansion-report.md`](expansion-report.md) (regenerate with
 `python3 scripts/eval_expansion.py --write-report`).
