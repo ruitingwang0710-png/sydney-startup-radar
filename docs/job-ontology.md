@@ -1,6 +1,6 @@
 # Job Ontology & Semantic Expansion Engine — design
 
-Version 0.1.1 · 2026-12-05 · status: implemented (phase 0) · 中文简介在文末
+Version 0.1.2 · 2026-12-05 · status: implemented (phase 0) · 中文简介在文末
 
 | Deliverable | Where |
 |---|---|
@@ -272,12 +272,14 @@ postings fail, unstated wording is flagged "unknown", never failed; Q1 also
 excludes senior/manager roles). The work-rights state is one rule shared by the
 site filter, the evaluator and the validator: *needs PR/citizenship*, *open to
 visa holders* (the ad explicitly accepts work rights) or *uncertain*. On
-2026-12-05 the eligibility of all 34 student-level postings was re-read at
-source (posting, a copy of it, or the employer's program page or FAQ for that
-program — never inferred from other employers): 25 of 101 postings now need
-PR/citizenship, 11 are open, 65 stay uncertain (mostly experienced-hire ads
-that never state it). Recall and precision did not change; the "passes hard
-constraints" column did. Full per-level tables, the postings each
+2026-12-05 the eligibility of all 101 postings was re-read at source — for
+student-level postings the ad, a copy of it, or the employer's own page or FAQ
+for that program; for experienced-hire ads only the ad itself or a copy of it
+(never a graduate-program FAQ, another requisition or another employer): 27
+now need PR/citizenship, 18 are open, 56 stay uncertain. Uncertain is mostly
+the ad's own silence — most experienced-hire ads in Australia never state work
+rights — so check before applying. Recall and precision did not change; the
+"passes hard constraints" column did. Full per-level tables, the postings each
 level newly found and why, false friends retrieved, and the remaining misses
 are in [`docs/expansion-report.md`](expansion-report.md) (regenerate with
 `python3 scripts/eval_expansion.py --write-report`).
@@ -321,5 +323,9 @@ are in [`docs/expansion-report.md`](expansion-report.md) (regenerate with
 - **实测**：用调研前冻结的种子本体做样本外测试，召回从 27% 提到 67%、从 51%
   提到 70%，精度 90%/100%；吸收调研后（样本内）达到 91%/98%。诚实注明了
   样本内外之分和已知局限。
+- **工作权限逐条核实**：101 条招聘帖都回到原帖（或同一则广告的转载）读过
+  工作权限要求：27 条需要 PR/公民，18 条接受有工作权利的签证持有人，56 条
+  原文没写（多为社招广告，投递前要自己问）。社招广告从不套用毕业生项目的
+  FAQ，也不借用同公司其他职位的规定。
 - **持续扩充**：每次扫描的新职位名经 ingest 脚本入库，CI 校验证据规则和评测
   回归门槛后才能合入。

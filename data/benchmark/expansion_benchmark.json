@@ -14,7 +14,7 @@
       "Westpac Technology & Cyber Graduate Program: dropped as a tech-risk trap (verified program page shows a cyber rotation program incl. a governance rotation)"
     ],
     "caveat": "Corpus and ontology observed titles come from the same research. Out-of-sample results use the frozen seed ontology (data/benchmark/ontology_seed_v0.1.0.json), written before this research was read.",
-    "eligibility_update": "2026-12-05: eligibility text of 34 student-level postings synced from data/job_ontology.json v0.1.1 after re-reading each at source. Labels unchanged; recall and precision unchanged; only the count passing hard constraints moved."
+    "eligibility_update": "2026-12-05: eligibility text synced from data/job_ontology.json after re-reading postings at source — 34 student-level postings in v0.1.1, the remaining 65 'unknown' ones in v0.1.2. Also from v0.1.2: 'Manager - Tech Risk Assurance' re-attributed from KPMG to BDO and the Pitcher Partners posting relocated from Melbourne to Brisbane (both corrections of fact; labels unchanged). Recall and precision unchanged; only the count passing hard constraints moved."
   },
   "items": [
     {
@@ -22,7 +22,7 @@
       "employer": "EY",
       "location": "Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: open EY posting (listed 21 Nov 2026) mentions only employment screening by EY or a third party; no citizenship, visa or sponsorship wording.",
       "responsibilities": [
         "Support financial audit teams by identifying financial-reporting IT risks",
         "Evaluate ITGC design and operating effectiveness; test application controls",
@@ -50,7 +50,7 @@
       "employer": "Deloitte",
       "location": "Sydney NSW (also Melbourne, Brisbane, Perth)",
       "seniority": "unspecified",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Deloitte ad (open, dated 23 Nov 2026) read in full; no citizenship, visa or work-rights clause, only background screening of the preferred candidate.",
       "responsibilities": [
         "Deliver audits of clients' systems, data and cybersecurity controls",
         "Engagement planning and leading components of fieldwork",
@@ -106,7 +106,7 @@
       "employer": "KPMG Australia",
       "location": "Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: KPMG ad (SmartRecruiters 6000000000903548, ref REF9614Z, released 2 Mar 2026, now expired) read in full via SmartRecruiters public posting API; no citizenship/visa clause.",
       "responsibilities": [],
       "skills": [
         "search snippet cited minimum 2 years audit/risk experience and technology risk and controls knowledge"
@@ -119,10 +119,10 @@
     },
     {
       "title": "Manager - Tech Risk Assurance",
-      "employer": "KPMG Australia",
+      "employer": "BDO",
       "location": "Sydney NSW (or Melbourne/Brisbane)",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: jobsearch.com.au copy blocked (403/Cloudflare); no Wayback capture; no readable copy found. Search index attributes this ad to BDO, not KPMG.",
       "responsibilities": [
         "Search snippet: IS Auditor in the national Audit Professional Practice Department's Tech Risk Assurance (TRA) team",
         "Leads technology risk engagements and IT general controls work supporting audits"
@@ -140,9 +140,9 @@
     {
       "title": "Technology Assurance Senior Consultant",
       "employer": "Pitcher Partners",
-      "location": "Melbourne VIC",
+      "location": "Brisbane QLD",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Open to visa holders with work rights: ad says \"All applicants must be Australian citizens or hold a current valid Australian work visa.\" Evidence may be requested at application.",
       "responsibilities": [
         "Search snippet: IT audit procedures supporting financial statement audits",
         "Reports into Technology Assurance & Advisory practice (external audit support plus technology audit/advisory)"
@@ -159,7 +159,7 @@
       "employer": "Grant Thornton Australia",
       "location": "Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Built In copy of the Grant Thornton ad (removed 29 Jul 2026) still shows the full description; no citizenship, visa or work-rights clause.",
       "responsibilities": [
         "Lead technical assessments of clients' IT environments",
         "Interview users and business leaders to identify IT risks",
@@ -200,7 +200,7 @@
       "employer": "Commonwealth Bank (CBA)",
       "location": "Sydney NSW",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: ad closed (REQ263326); eFinancialCareers .co.uk/.com/.com.au copies 404, CBA Workday closed, talent.com 404, jobstralia gone; no Wayback copy.",
       "responsibilities": [
         "Search snippet: in-house technology risk role; ideal background includes Technology Audit, Software Engineering or related field"
       ],
@@ -216,7 +216,7 @@
       "employer": "Rest (Rest Super)",
       "location": "Sydney NSW (or Melbourne)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Open to anyone with work rights: ad says only people with the right to work in Australia will be considered. Ad expired (closing date 17 Jul 2026).",
       "responsibilities": [
         "Lead the Information & Transformation Risk team (line 2)",
         "Independent challenge to technology/data/delivery teams on IT, cyber, project and data risks",
@@ -272,7 +272,7 @@
       "employer": "Deloitte",
       "location": "Sydney NSW",
       "seniority": "junior",
-      "eligibility": "Work rights not stated: Deloitte posting (req 40823) is closed and shows no description; no readable SEEK/LinkedIn/Indeed copy found; Wayback not reachable. Grad FAQ not applied (analyst role).",
+      "eligibility": "Work rights not stated: Deloitte ad (req 40823, dated 2 Apr 2026) closed, shows no description; Wayback has no capture; Jobstralia copy expired (410); snippets silent. Grad FAQ not applied.",
       "responsibilities": [],
       "skills": [
         "search snippet cited ASAE 3150, SOC 1 and SOC 2 as highly regarded"
@@ -288,7 +288,7 @@
       "employer": "Macquarie Group",
       "location": "Sydney NSW",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: live Macquarie posting (Job ID 23592, 16-Oct-2026, Sydney, permanent) read in full; no citizenship, residency, visa or sponsorship wording.",
       "responsibilities": [
         "Design, build and maintain automated assurance tests for critical controls",
         "Conduct risk and controls assurance reviews",
@@ -313,7 +313,7 @@
       "employer": "Hostplus",
       "location": "Melbourne VIC",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Requires current, unrestricted work rights in Australia; sponsorship not available. Wording seen in search-result text of the LiveHire ad (page blocks fetch, 403). Contract/temp role.",
       "responsibilities": [],
       "skills": [],
       "label_role": "controls-assurance",
@@ -327,7 +327,7 @@
       "employer": "Westpac Group",
       "location": "Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Hatch role page now redirects to its homepage, jobstralia copies are gone (410), and no Westpac, LinkedIn, SEEK or Wayback copy was found.",
       "responsibilities": [
         "Search snippet: execution of selected technology audits across the Westpac Group",
         "Identify key technology risks within an audit unit; evaluate whether technology controls are adequate and effective"
@@ -346,7 +346,7 @@
       "employer": "Commonwealth Bank (CBA)",
       "location": "Sydney NSW",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: ad closed 21/10/2026 (REQ263950); eFinancialCareers copy 404, CBA Workday page has only generic text, DreamWorkHQ copy gone (410); no Wayback copy.",
       "responsibilities": [
         "Search snippet: team gives assurance over the bank's technology platforms, systems and controls (Technology & Cyber team within Group Audit)"
       ],
@@ -362,7 +362,7 @@
       "employer": "Suncorp Group",
       "location": "Sydney NSW (also advertised Brisbane)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Y-Axis copy now 404, Jobstralia copy gone (410), Suncorp PageUp original not found. Search snippet of Y-Axis listing shows no visa sponsorship (aggregator field).",
       "responsibilities": [
         "Search snippet: independent assurance across technology controls and risk environments",
         "Deliver audits across platforms including cloud, applications and security"
@@ -379,7 +379,7 @@
       "employer": "QBE Insurance",
       "location": "Sydney NSW",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated as an eligibility rule: Built In Sydney copy (removed Oct 2025) only says successful applicants must pass work rights, police and credit checks. No citizen/PR or visa wording.",
       "responsibilities": [
         "Lead end-to-end Technology and Cyber audit engagements (scoping, timelines, stakeholders)",
         "Ensure audits follow the Group Audit Manual",
@@ -409,7 +409,7 @@
       "employer": "Rest (Rest Super)",
       "location": "Sydney NSW (Melbourne considered)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Open to anyone with work rights: ad says only people with the right to work in Australia will be considered. Ad expired (closing date 18 Jan 2026).",
       "responsibilities": [
         "Lead annual disaster-recovery testing programme (scenarios, exercises, reporting)",
         "Drive remediation: log issues in BCM/GRC tools, track owners, escalate overdue items",
@@ -435,7 +435,7 @@
       "employer": "EY (Ernst & Young Australia)",
       "location": "Sydney NSW (hybrid; other AU locations possible)",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: open EY posting (listed 13 Nov 2026) mentions only employment screening by EY or a third party; no citizenship, visa or sponsorship wording.",
       "responsibilities": [
         "Lead AI assurance and advisory engagements covering AI governance, controls, AI-ready data, and AI systems/models",
         "Perform AI data and model assurance: data readiness/quality, model performance, explainability, fairness, risk",
@@ -461,7 +461,7 @@
       "employer": "NAB (AI Centre of Excellence)",
       "location": "Sydney CBD NSW (also advertised Melbourne)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: full ad text (job 807815, posted 27 May 2026, now closed) read on Innovation Bay's job-board copy; no citizenship, residency, visa or sponsorship wording.",
       "responsibilities": [],
       "skills": [
         "enterprise AI governance frameworks and decision forums",
@@ -479,7 +479,7 @@
       "employer": "Australian Financial Complaints Authority (AFCA)",
       "location": "Sydney NSW (hybrid)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Built In, Simplify and two Hatch copies of the (closed) ad have no work-rights, visa or sponsorship text; AFCA SmartRecruiters original not located.",
       "responsibilities": [
         "Own and maintain data and AI governance frameworks aligned with regulation and Australia's AI Ethics Principles",
         "Set data quality standards; evaluate AI tools for accuracy, bias, reliability and fitness for purpose",
@@ -503,7 +503,7 @@
       "employer": "Transgrid",
       "location": "Sydney NSW",
       "seniority": "junior",
-      "eligibility": "Work rights not stated: Transgrid posting (dated 28 Aug 2026) now shows only 'position has been filled' with no description; no job-board copy found (jobsearch.com.au copy 404).",
+      "eligibility": "Work rights not stated: Transgrid posting (28 Aug 2026) shows only 'position has been filled'; jobsearch.com.au copies 404/403; search-indexed excerpts of the ad carry no eligibility line.",
       "responsibilities": [],
       "skills": [
         "AI risk management and model governance (per listing snippet)",
@@ -521,7 +521,7 @@
       "employer": "Western Sydney University (Data Office)",
       "location": "Parramatta NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Open to anyone with full-time working rights: ad says 'You must provide evidence of full-time working rights in Australia at application.' Ongoing HEW8 role; closed 16 Jul 2026.",
       "responsibilities": [
         "Design and implement an enterprise-wide AI governance model across education, research and operations",
         "Create governance frameworks, policies, standards and controls for AI adoption",
@@ -546,7 +546,7 @@
       "employer": "University of Technology Sydney (Human Technology Institute)",
       "location": "Ultimo, Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Open to visa holders with valid work rights: ad says 'Applicants must have current and valid work rights in Australia.' Fixed-term 2-year full-time contract; ad expired.",
       "responsibilities": [
         "Research how AI is used and governed in Australian for-profit and not-for-profit organisations",
         "Draft thought-leadership pieces to inform the market",
@@ -571,7 +571,7 @@
       "employer": "Intelligen Group",
       "location": "Sydney NSW (hybrid)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: open Workable ad (posted 28 Oct 2026, AUD 170-185k) lists experience requirements and benefits only; no citizenship, visa or sponsorship wording.",
       "responsibilities": [
         "Help clients build AI governance frameworks, operating models and decision-making processes",
         "Evaluate AI use cases for governance, privacy, security, ethical and regulatory concerns",
@@ -611,7 +611,7 @@
       "employer": "Deloitte",
       "location": "Sydney NSW / Brisbane QLD",
       "seniority": "junior",
-      "eligibility": "Work rights not stated: Deloitte posting (req 40359) is closed and shows no description; no readable SEEK/LinkedIn/Indeed copy found; Wayback not reachable. Grad FAQ not applied (consultant role).",
+      "eligibility": "Work rights not stated: Deloitte ad (req 40359, dated 7 Jan 2026) closed, shows no description; Wayback has no capture; Jobstralia copies expired (410); snippets silent. Grad FAQ not applied.",
       "responsibilities": [],
       "skills": [
         "AI governance best practices",
@@ -631,7 +631,7 @@
       "employer": "KPMG Australia (Trusted AI Office)",
       "location": "Sydney NSW",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: aijobs.net listing now redirects to foorilla.com homepage; no Wayback capture; no KPMG SmartRecruiters, LinkedIn or SEEK copy found; snippets silent.",
       "responsibilities": [],
       "skills": [
         "operationalising KPMG Trusted AI Framework",
@@ -648,7 +648,7 @@
       "employer": "Westpac Group",
       "location": "Sydney NSW (hybrid)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: ad closed (exp. 5 Aug 2026); y-axis copy 404, Jobera page closed with no text, ZipRecruiter/Jooble blocked by bot check; no Wayback copy.",
       "responsibilities": [],
       "skills": [
         "enterprise Responsible AI strategy",
@@ -665,7 +665,7 @@
       "employer": "EY (Ernst & Young Australia)",
       "location": "Sydney NSW",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: open EY posting (listed 30 Nov 2026, Senior Manager and Director) mentions only employment screening; no citizenship, visa or sponsorship wording.",
       "responsibilities": [
         "Manage delivery of advisory, assurance and transformation engagements in data risk, AI risk and records management",
         "Translate regulatory expectations (APRA, ASIC) into governance, operating model, risk and control solutions",
@@ -690,7 +690,7 @@
       "employer": "PwC Australia",
       "location": "Sydney NSW",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: GrabJobs copy blocked (403), Jobstralia copies removed (410), no Wayback or PwC careers-site copy found; search snippets of the ad show no work-rights wording.",
       "responsibilities": [],
       "skills": [
         "trusted/responsible AI governance frameworks",
@@ -707,7 +707,7 @@
       "employer": "Commonwealth Bank (Bankwest division)",
       "location": "Sydney NSW (also North Sydney / Parramatta; in-office or remote)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Built In Sydney copy of the full CBA/Bankwest ad (advertising end date 22/03/2026, removed 23 Mar 2026) read; no citizenship, residency, visa or sponsorship wording.",
       "responsibilities": [
         "Act as primary Line 1 risk partner for AI initiatives, ensuring controls, evidence and approvals before go-live",
         "Translate Group AI policy into practical obligations for the division; escalate policy conflicts",
@@ -733,7 +733,7 @@
       "employer": "NAB (Enterprise Model Validation)",
       "location": "Melbourne CBD VIC (non-Sydney)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: ad closed 12 Dec 2025 (job 805140, 12-month fixed term); NAB careers and PageUp pages 404, jobsearch.com.au and talanto copies 404; no Wayback copy.",
       "responsibilities": [],
       "skills": [
         "validation of high-materiality models",
@@ -751,7 +751,7 @@
       "employer": "Macquarie Group",
       "location": "Sydney NSW",
       "seniority": "junior",
-      "eligibility": "Work rights not stated: archived copy of the posting (Job ID 21816, dated 15-Jul-2026, Sydney, entry to 5 yrs exp) read in full; no citizenship, residency or visa wording. Live posting now 404.",
+      "eligibility": "Work rights not stated: archived copy of the posting (Job ID 21816, 15-Jul-2026, Sydney) re-read in full; no citizenship, residency or visa wording. Live posting 404; jobstralia copies gone.",
       "responsibilities": [],
       "skills": [
         "independent validation of pricing and risk models",
@@ -768,7 +768,7 @@
       "employer": "FDM Group",
       "location": "Sydney NSW or Melbourne VIC",
       "seniority": "graduate",
-      "eligibility": "Work rights not stated in any page I could read: GradConnection now redirects to SEEK Grad and no other copy of the Australian posting loaded; bank model-risk role in Sydney/Melbourne.",
+      "eligibility": "Requires Australian citizen or permanent resident per GradConnection listing for this ad (seen in search snippet; page now redirects to SEEK Grad); a Jobstralia copy of the ad says the same.",
       "responsibilities": [],
       "skills": [
         "open to graduates of actuarial science, quantitative finance, mathematics, statistics, economics, physics, engineering, computer science",
@@ -785,7 +785,7 @@
       "employer": "Australian AI Safety Institute (Department of Industry, Science and Resources)",
       "location": "Australia-wide, flexible/remote (agency federal; advertised APS6 and EL1 levels)",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Australian citizens only: EL1 ad copy says 'candidates must be Australian Citizens' and needs a baseline security clearance; APS6 version was the same intake (closed 18 Jan 2026).",
       "responsibilities": [
         "Provide technical AI governance advice to government",
         "Translate AI safety research into policy insights for policymakers",
@@ -809,7 +809,7 @@
       "employer": "Betashares",
       "location": "Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Employment Hero ad (appears open, permanent full-time) has no work-rights, visa or sponsorship text; no other copy of this ad found.",
       "responsibilities": [
         "Own and maintain information security policies, standards and procedures",
         "Translate APRA CPS 234 / CPS 230 and ISO 27001 requirements into practical controls",
@@ -836,7 +836,7 @@
       "employer": "MyCISO Pty Ltd",
       "location": "Sydney NSW (hybrid)",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Employment Hero ad (open, posted 6 Nov 2026) read in full incl. structured data; no citizenship, visa or work-rights clause.",
       "responsibilities": [
         "Onboard customers onto the SecurityOS platform, map applicable frameworks, baseline security posture",
         "Build and maintain prioritised security improvement roadmaps for a customer portfolio",
@@ -888,7 +888,7 @@
       "employer": "Unnamed Sydney-based global technology company (via Michael Page)",
       "location": "Sydney NSW (hybrid, AU$800-945/day contract)",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: open Michael Page temp ad (posted 11 Aug 2026) lists GRC, cloud and API-security skills only; no citizenship, visa or sponsorship wording.",
       "responsibilities": [
         "Build and implement governance, risk and compliance frameworks",
         "Carry out risk assessments and recommend mitigation steps",
@@ -914,7 +914,7 @@
       "employer": "Telstra",
       "location": "Melbourne VIC (also remote Australia)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Built In Melbourne copy of the full Telstra ad (permanent, closed 9 Apr 2026) has no citizenship, visa or clearance wording, only a background check; Y-Axis/Jobstralia copies gone.",
       "responsibilities": [
         "Security and compliance SME oversight of architecture pattern assessments aligned to Telstra policy",
         "Run lifecycle and baseline compliance reviews against Telstra and industry standards",
@@ -939,7 +939,7 @@
       "employer": "McGrathNicol",
       "location": "Sydney NSW",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: McGrathNicol ad (req 1361373466, posted 14 May 2026, closed 14 Jun 2026) shows \"position has been filled\"; no Wayback capture; GrabJobs copy blocked; snippets silent.",
       "responsibilities": [],
       "skills": [],
       "label_role": "cyber-grc",
@@ -953,7 +953,7 @@
       "employer": "CreditorWatch",
       "location": "Sydney NSW (CBD, hybrid)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Workable ad now 404; search-index text of it shows no eligibility clause; role no longer on CreditorWatch's Workable board.",
       "responsibilities": [],
       "skills": [],
       "label_role": "cyber-grc",
@@ -981,7 +981,7 @@
       "employer": "Culture Amp",
       "location": "Sydney NSW",
       "seniority": "junior",
-      "eligibility": "Work rights not stated: Blackbird and Built In copies of Culture Amp's GRC Security Analyst posting (1-3 yrs experience; removed 18 Dec 2025) have no citizenship or visa wording.",
+      "eligibility": "Work rights not stated: archived Greenhouse original (req 7387646, Dec 2025) has no citizenship or visa wording; its form only asks if you need visa sponsorship now or later. Blackbird/Built In copies silent.",
       "responsibilities": [
         "Manage third-party vendor security reviews under the Third-Party Security Management Standard, with Procurement and Legal",
         "Answer customer security questionnaires and maintain the SafeBase trust center",
@@ -1007,7 +1007,7 @@
       "employer": "Telstra",
       "location": "Australia (hybrid; Sydney listed on aggregator)",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Hatch copy of the full Telstra ad (Workday JR-10163026, permanent, closed 22 Apr 2026) has no citizenship, visa or clearance wording; SOCI assessment role, hybrid anywhere in Australia.",
       "responsibilities": [
         "Lead security assessments and reviews supporting Telstra's Security of Critical Infrastructure (SOCI) Act obligations",
         "Act as trusted security advisor, turning cyber risks into practical business guidance",
@@ -1030,7 +1030,7 @@
       "employer": "Optus (Singtel Group)",
       "location": "Sydney NSW",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Singtel careers posting (dated 30 Apr 2026) now only says the position is filled; Jobstralia copy gone, no Wayback capture; search snippets of the ad show no citizenship or clearance wording.",
       "responsibilities": [],
       "skills": [],
       "label_role": "security-compliance",
@@ -1044,7 +1044,7 @@
       "employer": "Reserve Bank of Australia",
       "location": "Sydney NSW (hybrid)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Built In copy of the full RBA ad (closed 21 Feb 2026) only says candidates must be eligible to obtain a Baseline Security Clearance; no citizenship, PR or visa wording.",
       "responsibilities": [
         "Build and maintain cyber risk, compliance and assurance dashboards in Power BI",
         "Produce executive/Board metrics, KRIs and KPIs on cyber risk posture and control effectiveness",
@@ -1072,7 +1072,7 @@
       "employer": "Telstra",
       "location": "Anywhere in Australia (remote; Telstra HQ Melbourne)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Built In and Hatch copies of the full Telstra ad (permanent, remote anywhere in Australia, closed 10 Feb 2026) have no citizenship, visa or clearance wording, only a background check.",
       "responsibilities": [
         "Lead cyber security risk assessments across Telstra projects",
         "Work with project teams to identify and close security gaps",
@@ -1097,7 +1097,7 @@
       "employer": "NSW Ambulance (NSW Health)",
       "location": "Sydney Olympic Park NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: NSW Health ad (REQ589133, permanent FT, posted 10 Jul 2025) now shows only a closure notice; y-axis copy 404, Indeed copy blocked; indexed excerpts show no eligibility line.",
       "responsibilities": [],
       "skills": [],
       "label_role": "cyber-risk",
@@ -1111,7 +1111,7 @@
       "employer": "EY (Ernst & Young Australia)",
       "location": "Sydney NSW (also Melbourne/Perth/Brisbane, hybrid)",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: open EY posting (listed 28 Nov 2026) mentions only employment screening by EY or a third party; no citizenship, visa or sponsorship wording.",
       "responsibilities": [
         "Provide risk-based data protection and privacy advice on business initiatives, AI use and data handling",
         "Support data incident response: triage, risk assessment, stakeholder coordination, escalation",
@@ -1137,7 +1137,7 @@
       "employer": "Experian",
       "location": "North Sydney NSW (hybrid; Sydney or Melbourne)",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Experian careers ad (North Sydney, plus Southbank twin jid-6691) has no work-rights, visa or sponsorship text. 12-month contract, appears open.",
       "responsibilities": [
         "Advise the business on privacy risks and regulatory requirements incl. consumer data rights, credit reporting, open banking",
         "Support investigation, reporting and remediation of privacy risks; assess impact of privacy law changes",
@@ -1163,7 +1163,7 @@
       "employer": "Endeavour Group",
       "location": "Surrey Hills VIC (other AU; in-office or remote)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Built In copy removed Jun 2025; Endeavour careers ads (REF4290E, REF4293N; expired) still show full text with no work-rights line; Jobgether/Jobboardly copies 410/404.",
       "responsibilities": [
         "Lead cyber risk assessments of third-party vendors to identify vulnerabilities and weaknesses",
         "Develop and enforce vendor due diligence processes against organisational security standards",
@@ -1189,7 +1189,7 @@
       "employer": "Commonwealth Bank",
       "location": "Sydney NSW",
       "seniority": "manager",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Hatch copy of the full CBA ad (REQ261365, posted 17 Jul 2026, advertising end date 27/07/2026) read; no citizenship, residency, visa or sponsorship wording.",
       "responsibilities": [],
       "skills": [],
       "label_role": "third-party-risk",
@@ -1203,7 +1203,7 @@
       "employer": "Macquarie Group",
       "location": "Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: live Macquarie posting (Job ID 22135, 02-Nov-2026, Sydney, permanent) read in full; no citizenship, residency, visa or sponsorship wording.",
       "responsibilities": [
         "Provide independent (Line 2) oversight of cyber and technology risks",
         "Review and challenge First Line management of cyber/technology risks and key control design and operation",
@@ -1228,7 +1228,7 @@
       "employer": "JMC Academy (JMC Pty Ltd)",
       "location": "Sydney NSW (or Melbourne/Brisbane campus)",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Employment Hero ad (permanent full-time, still shows Apply) has no work-rights, visa or citizenship line; second Employment Hero copy 404; no other copy found.",
       "responsibilities": [
         "Build and manage data pipelines into a Microsoft Fabric lakehouse from ERP, student management system, LMS and HubSpot CRM; transform with SQL",
         "Maintain HubSpot CRM data quality, segmentation and integrations",
@@ -1312,7 +1312,7 @@
       "employer": "Ausgrid",
       "location": "Sydney NSW (Haymarket, hybrid)",
       "seniority": "unspecified",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Ausgrid ad (permanent FT, dated 1 Jul 2026) now 'no longer available'; jobsearch.com.au copies 403; search-indexed excerpts of the ad show no work-rights line.",
       "responsibilities": [],
       "skills": [],
       "label_role": "data-analyst",
@@ -1326,7 +1326,7 @@
       "employer": "Quantium",
       "location": "Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Greenhouse ad 4000945201 closed (redirects to job board), no archive or readable copy; same-title Quantium ads (reqs 4003074201, 4008904201) are also silent.",
       "responsibilities": [],
       "skills": [],
       "label_role": "data-analyst",
@@ -1340,7 +1340,7 @@
       "employer": "Winc Australia",
       "location": "Mascot, Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Winc ad (4 Apr 2026) now shows only 'position has been filled' with no description; indexed excerpts of the ad show no work-rights line; no job-board copy found.",
       "responsibilities": [],
       "skills": [],
       "label_role": "data-analyst",
@@ -1354,7 +1354,7 @@
       "employer": "Zip Co",
       "location": "Sydney NSW",
       "seniority": "unspecified",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Greenhouse ad removed (redirects to job board); Built In copies (removed Jan and Mar 2026) have no work-rights, visa or sponsorship text.",
       "responsibilities": [],
       "skills": [],
       "label_role": "data-analyst",
@@ -1368,7 +1368,7 @@
       "employer": "NSW Department of Climate Change, Energy, the Environment and Water (DCCEEW)",
       "location": "Parramatta or Newcastle NSW (other AU: NSW; hybrid)",
       "seniority": "senior",
-      "eligibility": null,
+      "eligibility": "Work rights not stated in any readable copy of ad 550318 (removed; search summaries conflict). Re-advert 553953 (temporary, closes 13 Dec 2026) accepts citizens, PR or a valid working visa.",
       "responsibilities": [],
       "skills": [],
       "label_role": "bi-analyst",
@@ -1382,7 +1382,7 @@
       "employer": "Canva",
       "location": "Sydney NSW (Surry Hills campus, hybrid)",
       "seniority": "junior",
-      "eligibility": "Work rights not stated: Blackbird copy of the full Canva posting (posted 25 Jun 2026, now closed) has no citizenship/visa wording; only says the role is Sydney-based, hybrid.",
+      "eligibility": "Work rights not stated: full Canva ad from SmartRecruiters' public API (req 6000000001182688, released 25 Jun 2026, now expired) has no citizenship/visa wording; Blackbird copy also silent; Sydney-based, hybrid.",
       "responsibilities": [
         "Build, test and maintain dbt models and Snowflake semantic views for product, data science and engineering teams",
         "Own data integration between the Personalisation admin portal and Snowflake",
@@ -1410,7 +1410,7 @@
       "employer": "Rest (Retail Employees Superannuation Trust)",
       "location": "Sydney NSW (hybrid)",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Open to anyone with work rights: ad says you will need the right to work in Australia. 12-month fixed-term contract; open, closing 9 Dec 2026.",
       "responsibilities": [
         "Build and maintain scalable data models and analytics-ready data products for member communications and campaigns",
         "Support flow of audience data into marketing automation platforms (Marketo)",
@@ -1437,7 +1437,7 @@
       "employer": "Macquarie Group",
       "location": "Sydney NSW",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: live posting now 404; Wayback copy (Job ID 21556, 25-Mar-2026, Sydney, permanent) read in full; no citizenship, residency, visa or sponsorship wording.",
       "responsibilities": [],
       "skills": [],
       "label_role": "analytics-engineer",
@@ -1476,7 +1476,7 @@
       "employer": "Optus (Singtel Group)",
       "location": "Melbourne VIC (Sydney candidates also considered)",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: full Optus ad on Singtel careers (dated 23 Nov 2026, still open) has no citizenship, visa or clearance wording; Melbourne or Sydney, hybrid.",
       "responsibilities": [
         "Build and maintain high-volume data ingestion pipelines feeding the Scams Workbench platform",
         "Design and manage Bronze/Silver/Gold Delta Lake layers",
@@ -1505,7 +1505,7 @@
       "employer": "GrainCorp",
       "location": "Sydney NSW (Barangaroo)",
       "seniority": "junior",
-      "eligibility": "Work rights not stated clearly. Posting filled; a third-party rewrite says proof of working rights and police check, but another GrainCorp Data Engineer ad defines that as citizenship/PR.",
+      "eligibility": "Work rights not stated clearly: posting filled; reposts (Alooba; Jobstralia/JobLeads snippets) only say proof of working rights and a police check; another GrainCorp Data Engineer ad defines that as citizenship/PR.",
       "responsibilities": [],
       "skills": [],
       "label_role": "data-engineer",
@@ -1519,7 +1519,7 @@
       "employer": "Coles Group",
       "location": "Hawthorn East, Melbourne VIC (other AU; noted: not Sydney)",
       "seniority": "mid",
-      "eligibility": null,
+      "eligibility": "Work rights not stated: Coles ad (Job ID 186853, posted c. 28 May 2026) now closed with no description; indexed excerpts show no work-rights line; jobsearch.com.au/Jooble copies blocked or empty.",
       "responsibilities": [],
       "skills": [],
       "label_role": "data-governance",
@@ -1876,7 +1876,7 @@
       "employer": "Amazon Web Services (Amazon Support Services Pty Ltd)",
       "location": "Sydney NSW",
       "seniority": "graduate",
-      "eligibility": "Work rights not stated in amazon.jobs posting 10378826; final semester or graduated within past 24 months (Jun 2024-Jun 2026), start Mar-Jun 2026, CS/CE/IT degree.",
+      "eligibility": "Work rights not stated: amazon.jobs posting 10378826 (re-read) and its Hatch copy are silent; final semester or graduated Jun 2024-Jun 2026, start Mar-Jun 2026, CS/CE/IT degree.",
       "responsibilities": [
         "Own software development from stakeholder requirements through to operating what you build",
         "Work with a global team on new challenges"
@@ -1953,7 +1953,7 @@
       "employer": "UBS",
       "location": "Sydney NSW (parallel Melbourne event)",
       "seniority": "penultimate",
-      "eligibility": "Work rights not stated by UBS. Prosple's own field lists citizen, PR or international student/graduate visa, but its 2024 listing said citizen/PR only; women graduating end-2027.",
+      "eligibility": "Work rights not stated by UBS. Prosple's own field lists citizen, PR or international student/graduate visa, but its 2024 listing said citizen/PR only; GradConnection page now redirects to SEEK.",
       "responsibilities": [],
       "skills": [],
       "label_role": "insight-program",

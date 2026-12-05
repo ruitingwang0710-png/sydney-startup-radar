@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "0.1.1",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "last_updated": "2026-12-05",
     "market": "Australia — Sydney focus",
     "audience": "students and early-career job seekers",
@@ -69,6 +69,11 @@
         "version": "0.1.1",
         "date": "2026-12-05",
         "change": "Work-rights eligibility re-read at source for all 34 student-level postings (intern, penultimate, graduate, junior, cadet, insight) that were 'unknown': 17 now need citizenship/PR, 6 are open to visa holders with work rights, 11 stay unknown because neither the ad nor the program page states it. Source is the posting, a copy of the same posting, or the employer's own program page/FAQ for that program; firm-wide FAQs were never applied to experienced-hire ads. Reviewer downgraded UBS Women's Insight to unknown (only a job board's tag, contradicted by its prior-year listing). Schema 0.1.1 adds optional eligibility_source, eligibility_source_kind and eligibility_checked. Benchmark eligibility synced; recall and precision unchanged."
+      },
+      {
+        "version": "0.1.2",
+        "date": "2026-12-05",
+        "change": "Work-rights eligibility re-read at source for the remaining 65 'unknown' postings (54 experienced-hire ads not read for this before, plus 11 student-level ones re-tried with new sources). 2 now need citizenship/PR (Australian AI Safety Institute AI Risk Specialist: citizens only plus Baseline clearance; FDM Junior Model Risk Analyst: two agreeing search snippets), 7 are open to people with work rights (Rest x3, Hostplus, Pitcher Partners, Western Sydney University, UTS), 56 stay unknown because the ad, and every copy of it that could be read, never states it. Only this ad or a copy of it counted; graduate-program FAQs and other requisitions were never applied. Reviewer kept NSW DCCEEW Senior BI Analyst unknown (open only in conflicting search summaries; its re-advert 553953 accepts a valid working visa) and RBA unknown (the ad asks only for Baseline-clearance eligibility). Corrections found on the way: 'Manager - Tech Risk Assurance' is BDO's ad, not KPMG's; Pitcher Partners' Technology Assurance Senior Consultant is in Brisbane, not Melbourne. Totals 27 PR/citizen-only, 18 open, 56 unknown. Benchmark synced; recall and precision unchanged."
       }
     ]
   },
@@ -127,7 +132,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: open EY posting (listed 21 Nov 2026) mentions only employment screening by EY or a third party; no citizenship, visa or sponsorship wording.",
+          "eligibility_source": "https://careers.ey.com/ey/job/Sydney-Senior-Consultant-Technology-Risk-Financial-Services-NSW-2000/1419494333/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Digital Assurance - Multiple Opportunities Available",
@@ -140,7 +149,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Deloitte ad (open, dated 23 Nov 2026) read in full; no citizenship, visa or work-rights clause, only background screening of the preferred candidate.",
+          "eligibility_source": "https://jobs.deloitte.com.au/job/Sydney-IT-Audit-Multiple-Opportunities-Available-NSW/1330502666/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Vacationer Program | A&A | IT Controls",
@@ -185,12 +198,16 @@
           "source_url": "https://jobs.smartrecruiters.com/KPMGAustralia1/6000000000903548",
           "source_platform": "employer_ats",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: KPMG ad (SmartRecruiters 6000000000903548, ref REF9614Z, released 2 Mar 2026, now expired) read in full via SmartRecruiters public posting API; no citizenship/visa clause.",
+          "eligibility_source": "https://api.smartrecruiters.com/v1/companies/KPMGAustralia1/postings/6000000000903548",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Manager - Tech Risk Assurance",
-          "employer": "KPMG Australia",
-          "employer_type": "big4",
+          "employer": "BDO",
+          "employer_type": "midtier",
           "industry": "professional services",
           "seniority": "manager",
           "location": "Sydney NSW (or Melbourne/Brisbane)",
@@ -198,7 +215,8 @@
           "source_platform": "seek",
           "posting_period": "2026-06",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: jobsearch.com.au copy blocked (403/Cloudflare); no Wayback capture; no readable copy found. Search index attributes this ad to BDO, not KPMG."
         },
         {
           "title": "Technology Assurance Senior Consultant",
@@ -206,11 +224,15 @@
           "employer_type": "midtier",
           "industry": "professional services",
           "seniority": "mid",
-          "location": "Melbourne VIC",
+          "location": "Brisbane QLD",
           "source_url": "https://www.pitcher.com.au/job-offer/technology-assurance-senior-consultant/",
           "source_platform": "employer_site",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Open to visa holders with work rights: ad says \"All applicants must be Australian citizens or hold a current valid Australian work visa.\" Evidence may be requested at application.",
+          "eligibility_source": "https://web.archive.org/web/20260610083814/https://www.pitcher.com.au/job-offer/technology-assurance-senior-consultant/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -273,7 +295,11 @@
           "source_platform": "employer_site",
           "posting_period": "2026-07",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Built In copy of the Grant Thornton ad (removed 29 Jul 2026) still shows the full description; no citizenship, visa or work-rights clause.",
+          "eligibility_source": "https://builtin.com/job/senior-associate-technology-risk/7273095",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "BDO Graduate Program - Technology Risk & Advisory",
@@ -303,7 +329,8 @@
           "source_platform": "press",
           "posting_period": "2026-09",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: ad closed (REQ263326); eFinancialCareers .co.uk/.com/.com.au copies 404, CBA Workday closed, talent.com 404, jobstralia gone; no Wayback copy."
         },
         {
           "title": "Head of Information Technology, Information Security and Project Delivery Risk",
@@ -316,7 +343,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-07",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Open to anyone with work rights: ad says only people with the right to work in Australia will be considered. Ad expired (closing date 17 Jul 2026).",
+          "eligibility_source": "https://jobs.smartrecruiters.com/Rest1/744000122222539",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -386,7 +417,7 @@
           "eligibility": "Work rights not stated: open EY posting (listed 10 Nov 2026) asks for a bachelor's degree and 3+ years controls/audit experience; it mentions only employment screening, no citizenship or visa wording.",
           "eligibility_source": "https://careers.ey.com/ey/job/Sydney-Consultant-and-Senior-Consultant-Business-Assurance-and-Advisory-Services-Technology-Assurance-NSW-2000/1366539233/",
           "eligibility_source_kind": "posting",
-          "eligibility_checked": "2026-12-04"
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Analyst | IT Controls Assurance | Sydney",
@@ -400,7 +431,7 @@
           "posting_period": "2026-04",
           "confidence": "provisional",
           "last_seen": "2026-12-04",
-          "eligibility": "Work rights not stated: Deloitte posting (req 40823) is closed and shows no description; no readable SEEK/LinkedIn/Indeed copy found; Wayback not reachable. Grad FAQ not applied (analyst role).",
+          "eligibility": "Work rights not stated: Deloitte ad (req 40823, dated 2 Apr 2026) closed, shows no description; Wayback has no capture; Jobstralia copy expired (410); snippets silent. Grad FAQ not applied.",
           "eligibility_source": "https://jobs.deloitte.com.au/job/Sydney-Analyst-IT-Controls-Assurance-Sydney-NSW/1358137866/",
           "eligibility_source_kind": "posting",
           "eligibility_checked": "2026-12-05"
@@ -416,7 +447,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-10",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: live Macquarie posting (Job ID 23592, 16-Oct-2026, Sydney, permanent) read in full; no citizenship, residency, visa or sponsorship wording.",
+          "eligibility_source": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Automated-Assurance-Manager/23592",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Manager - Technology Controls Assurance",
@@ -429,7 +464,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-11",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Requires current, unrestricted work rights in Australia; sponsorship not available. Wording seen in search-result text of the LiveHire ad (page blocks fetch, 403). Contract/temp role.",
+          "eligibility_source": "https://www.livehire.com/careers/hostplus/job/QR3GD",
+          "eligibility_source_kind": "search_snippet",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -487,7 +526,8 @@
           "source_url": "https://hatch.team/role/ext_202573",
           "source_platform": "linkedin",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Hatch role page now redirects to its homepage, jobstralia copies are gone (410), and no Westpac, LinkedIn, SEEK or Wayback copy was found."
         },
         {
           "title": "Manager, Technology and Cyber Audit",
@@ -500,7 +540,8 @@
           "source_platform": "press",
           "posting_period": "2026-10",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: ad closed 21/10/2026 (REQ263950); eFinancialCareers copy 404, CBA Workday page has only generic text, DreamWorkHQ copy gone (410); no Wayback copy."
         },
         {
           "title": "Senior Technology Auditor",
@@ -513,7 +554,8 @@
           "source_platform": "press",
           "posting_period": "2026-05",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Y-Axis copy now 404, Jobstralia copy gone (410), Suncorp PageUp original not found. Search snippet of Y-Axis listing shows no visa sponsorship (aggregator field)."
         },
         {
           "title": "IT Internal Audit Manager",
@@ -526,7 +568,11 @@
           "source_platform": "press",
           "posting_period": "2025-10",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated as an eligibility rule: Built In Sydney copy (removed Oct 2025) only says successful applicants must pass work rights, police and credit checks. No citizen/PR or visa wording.",
+          "eligibility_source": "https://builtinsydney.au/job/it-internal-audit-manager/7337386",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -611,7 +657,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-01",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Open to anyone with work rights: ad says only people with the right to work in Australia will be considered. Ad expired (closing date 18 Jan 2026).",
+          "eligibility_source": "https://jobs.smartrecruiters.com/Rest1/744000099673186-technology-resilience-lead",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -673,7 +723,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: open EY posting (listed 13 Nov 2026) mentions only employment screening by EY or a third party; no citizenship, visa or sponsorship wording.",
+          "eligibility_source": "https://careers.ey.com/ey/job/Sydney-Manager-Assurance-AI-Client-Services-NSW-2000/1416687933/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Head of AI Governance",
@@ -686,7 +740,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-05",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: full ad text (job 807815, posted 27 May 2026, now closed) read on Innovation Bay's job-board copy; no citizenship, residency, visa or sponsorship wording.",
+          "eligibility_source": "https://jobs.innovationbay.com/companies/nab/jobs/80585772-head-of-ai-governance",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Senior Manager Data & AI Governance",
@@ -699,7 +757,11 @@
           "source_platform": "other",
           "posting_period": "2026-06",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Built In, Simplify and two Hatch copies of the (closed) ad have no work-rights, visa or sponsorship text; AFCA SmartRecruiters original not located.",
+          "eligibility_source": "https://builtin.com/job/senior-manager-data-ai-governance/9833971",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "AI Governance Analyst",
@@ -713,7 +775,7 @@
           "posting_period": "2026-08",
           "confidence": "provisional",
           "last_seen": "2026-12-04",
-          "eligibility": "Work rights not stated: Transgrid posting (dated 28 Aug 2026) now shows only 'position has been filled' with no description; no job-board copy found (jobsearch.com.au copy 404)."
+          "eligibility": "Work rights not stated: Transgrid posting (28 Aug 2026) shows only 'position has been filled'; jobsearch.com.au copies 404/403; search-indexed excerpts of the ad carry no eligibility line."
         },
         {
           "title": "AI Governance Lead",
@@ -726,7 +788,11 @@
           "source_platform": "employer_site",
           "posting_period": "2026-06",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Open to anyone with full-time working rights: ad says 'You must provide evidence of full-time working rights in Australia at application.' Ongoing HEW8 role; closed 16 Jul 2026.",
+          "eligibility_source": "https://careers.westernsydney.edu.au/job/ai-governance-lead-in-parramatta-au-jid-440",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "AI Corporate Governance Specialist",
@@ -739,7 +805,11 @@
           "source_platform": "other",
           "posting_period": "2025-05",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Open to visa holders with valid work rights: ad says 'Applicants must have current and valid work rights in Australia.' Fixed-term 2-year full-time contract; ad expired.",
+          "eligibility_source": "https://www.ethicaljobs.com.au/members/uts/ai-and-corporate-governance-specialist-1",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "AI Governance Lead",
@@ -752,7 +822,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-10",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: open Workable ad (posted 28 Oct 2026, AUD 170-185k) lists experience requirements and benefits only; no citizenship, visa or sponsorship wording.",
+          "eligibility_source": "https://apply.workable.com/intelligen-group/jobs/view/87EC989AD7.md",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Intern - Data & AI Governance",
@@ -829,7 +903,7 @@
           "posting_period": "2026-01",
           "confidence": "provisional",
           "last_seen": "2026-12-04",
-          "eligibility": "Work rights not stated: Deloitte posting (req 40359) is closed and shows no description; no readable SEEK/LinkedIn/Indeed copy found; Wayback not reachable. Grad FAQ not applied (consultant role).",
+          "eligibility": "Work rights not stated: Deloitte ad (req 40359, dated 7 Jan 2026) closed, shows no description; Wayback has no capture; Jobstralia copies expired (410); snippets silent. Grad FAQ not applied.",
           "eligibility_source": "https://jobs.deloitte.com.au/job/Sydney-Consultant-Trustworthy-AI-SydneyBrisbane-NSW/1332127066",
           "eligibility_source_kind": "posting",
           "eligibility_checked": "2026-12-05"
@@ -844,7 +918,8 @@
           "source_url": "https://aijobs.net/job/661844-responsible-ai-manager",
           "source_platform": "other",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: aijobs.net listing now redirects to foorilla.com homepage; no Wayback capture; no KPMG SmartRecruiters, LinkedIn or SEEK copy found; snippets silent."
         },
         {
           "title": "Executive Manager, Responsible AI (9 Month Max-Term Contract)",
@@ -857,7 +932,8 @@
           "source_platform": "other",
           "posting_period": "2026-06",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: ad closed (exp. 5 Aug 2026); y-axis copy 404, Jobera page closed with no text, ZipRecruiter/Jooble blocked by bot check; no Wayback copy."
         }
       ],
       "signals": [
@@ -906,7 +982,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: open EY posting (listed 30 Nov 2026, Senior Manager and Director) mentions only employment screening; no citizenship, visa or sponsorship wording.",
+          "eligibility_source": "https://careers.ey.com/ey/job/Sydney-Senior-Manager-and-Director-Data%2C-AI-and-Records-Risk-Management-and-Transformation-NSW-2000/1412584633/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Data Governance and AI Risk Director - Data and AI",
@@ -919,7 +999,8 @@
           "source_platform": "other",
           "posting_period": "2026-02",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: GrabJobs copy blocked (403), Jobstralia copies removed (410), no Wayback or PwC careers-site copy found; search snippets of the ad show no work-rights wording."
         },
         {
           "title": "AI Risk Business Partner - Line 1 Risk",
@@ -932,7 +1013,11 @@
           "source_platform": "other",
           "posting_period": "2026-03",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Built In Sydney copy of the full CBA/Bankwest ad (advertising end date 22/03/2026, removed 23 Mar 2026) read; no citizenship, residency, visa or sponsorship wording.",
+          "eligibility_source": "https://builtinsydney.au/job/ai-risk-business-partner-line-1-risk/8740242",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -990,7 +1075,8 @@
           "source_platform": "employer_ats",
           "posting_period": "2025-12",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: ad closed 12 Dec 2025 (job 805140, 12-month fixed term); NAB careers and PageUp pages 404, jobsearch.com.au and talanto copies 404; no Wayback copy."
         },
         {
           "title": "Analyst/Senior Analyst - Model Risk Management - Trading Models",
@@ -1004,10 +1090,10 @@
           "posting_period": "2026-06",
           "confidence": "provisional",
           "last_seen": "2026-12-04",
-          "eligibility": "Work rights not stated: archived copy of the posting (Job ID 21816, dated 15-Jul-2026, Sydney, entry to 5 yrs exp) read in full; no citizenship, residency or visa wording. Live posting now 404.",
+          "eligibility": "Work rights not stated: archived copy of the posting (Job ID 21816, 15-Jul-2026, Sydney) re-read in full; no citizenship, residency or visa wording. Live posting 404; jobstralia copies gone.",
           "eligibility_source": "https://web.archive.org/web/20260718185228/https://recruitment.macquarie.com/en_US/careers/JobDetail/Analyst-Senior-Analyst-Model-Risk-Management-Trading-Models/21816",
           "eligibility_source_kind": "posting",
-          "eligibility_checked": "2026-12-04"
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Junior Model Risk Analyst",
@@ -1021,7 +1107,10 @@
           "posting_period": "2026",
           "confidence": "provisional",
           "last_seen": "2026-12-04",
-          "eligibility": "Work rights not stated in any page I could read: GradConnection now redirects to SEEK Grad and no other copy of the Australian posting loaded; bank model-risk role in Sydney/Melbourne."
+          "eligibility": "Requires Australian citizen or permanent resident per GradConnection listing for this ad (seen in search snippet; page now redirects to SEEK Grad); a Jobstralia copy of the ad says the same.",
+          "eligibility_source": "https://au.gradconnection.com/employers/fdm-group/jobs/fdm-group-junior-model-risk-analyst/",
+          "eligibility_source_kind": "search_snippet",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -1069,7 +1158,11 @@
           "source_platform": "press",
           "posting_period": "2025-12",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Australian citizens only: EL1 ad copy says 'candidates must be Australian Citizens' and needs a baseline security clearance; APS6 version was the same intake (closed 18 Jan 2026).",
+          "eligibility_source": "https://www.aijobsaustralia.com.au/jobs/dac7ad9f-f5f7-48cb-b747-53bc3e88c65e",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -1162,7 +1255,11 @@
           "source_url": "https://employmenthero.com/jobs/position/betashares-cyber-grc-analyst-wrzkr/",
           "source_platform": "employer_ats",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Employment Hero ad (appears open, permanent full-time) has no work-rights, visa or sponsorship text; no other copy of this ad found.",
+          "eligibility_source": "https://employmenthero.com/jobs/position/betashares-cyber-grc-analyst-wrzkr/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "GRC Security Consultant",
@@ -1174,7 +1271,11 @@
           "source_url": "https://employmenthero.com/jobs/position/myciso-pty-ltd-grc-security-consultant-a345c/",
           "source_platform": "employer_ats",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Employment Hero ad (open, posted 6 Nov 2026) read in full incl. structured data; no citizenship, visa or work-rights clause.",
+          "eligibility_source": "https://employmenthero.com/jobs/position/myciso-pty-ltd-grc-security-consultant-a345c/",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Graduate Cyber Risk & Compliance Consultant",
@@ -1204,7 +1305,11 @@
           "source_platform": "recruiter",
           "posting_period": "2026-08",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: open Michael Page temp ad (posted 11 Aug 2026) lists GRC, cloud and API-security skills only; no citizenship, visa or sponsorship wording.",
+          "eligibility_source": "https://www.michaelpage.com.au/job-detail/grc-consultant/ref/jn-082026-7080195",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Senior Cyber Pattern Governance Analyst",
@@ -1217,7 +1322,11 @@
           "source_platform": "job_board",
           "posting_period": "2026-04",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Built In Melbourne copy of the full Telstra ad (permanent, closed 9 Apr 2026) has no citizenship, visa or clearance wording, only a background check; Y-Axis/Jobstralia copies gone.",
+          "eligibility_source": "https://builtinmelbourne.com/job/senior-cyber-pattern-governance-analyst/8929081",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Senior Analyst - Manager (Cyber GRC)",
@@ -1230,7 +1339,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-07",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: McGrathNicol ad (req 1361373466, posted 14 May 2026, closed 14 Jun 2026) shows \"position has been filled\"; no Wayback capture; GrabJobs copy blocked; snippets silent.",
+          "eligibility_source": "https://careers.mcgrathnicol.com/job/Sydney-Senior-Analyst-Manager-NSW-2000/1361373466/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Cyber GRC Lead",
@@ -1242,7 +1355,8 @@
           "source_url": "https://jobs.workable.com/jobs/0ff68529-7cce-47bf-a138-ca6d8aeed730.md",
           "source_platform": "employer_ats",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Workable ad now 404; search-index text of it shows no eligibility clause; role no longer on CreditorWatch's Workable board."
         },
         {
           "title": "nbn Summer Internship 2026 - Cyber Security",
@@ -1321,10 +1435,10 @@
           "posting_period": "2025-11",
           "confidence": "verified",
           "last_seen": "2026-12-04",
-          "eligibility": "Work rights not stated: Blackbird and Built In copies of Culture Amp's GRC Security Analyst posting (1-3 yrs experience; removed 18 Dec 2025) have no citizenship or visa wording.",
-          "eligibility_source": "https://jobs.blackbird.vc/companies/culture-amp/jobs/61931812-security-analyst",
-          "eligibility_source_kind": "job_board_copy",
-          "eligibility_checked": "2026-12-04"
+          "eligibility": "Work rights not stated: archived Greenhouse original (req 7387646, Dec 2025) has no citizenship or visa wording; its form only asks if you need visa sponsorship now or later. Blackbird/Built In copies silent.",
+          "eligibility_source": "https://web.archive.org/web/20251214230503/https://job-boards.greenhouse.io/cultureamp/jobs/7387646",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Cyber Security Risk & Compliance Specialist",
@@ -1337,7 +1451,11 @@
           "source_platform": "job_board",
           "posting_period": "2026-04",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Hatch copy of the full Telstra ad (Workday JR-10163026, permanent, closed 22 Apr 2026) has no citizenship, visa or clearance wording; SOCI assessment role, hybrid anywhere in Australia.",
+          "eligibility_source": "https://hatch.team/job/cyber-security-risk-compliance-specialist-job_3C5GQQWCmMT6KkaA4vcKpdXkCeK",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Director, SOCI & Cyber Compliance",
@@ -1350,7 +1468,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-04",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Singtel careers posting (dated 30 Apr 2026) now only says the position is filled; Jobstralia copy gone, no Wayback capture; search snippets of the ad show no citizenship or clearance wording.",
+          "eligibility_source": "https://groupcareers.singtel.com/job/Director%2C-SOCI-&-Cyber-Compliance-Sydn/1359487966",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -1403,7 +1525,11 @@
           "source_platform": "job_board",
           "posting_period": "2026-02",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Built In copy of the full RBA ad (closed 21 Feb 2026) only says candidates must be eligible to obtain a Baseline Security Clearance; no citizenship, PR or visa wording.",
+          "eligibility_source": "https://builtin.com/job/senior-cyber-grc-analyst/8208209",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Senior Cyber Security Risk Assurance Lead",
@@ -1416,7 +1542,11 @@
           "source_platform": "job_board",
           "posting_period": "2026-02",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Built In and Hatch copies of the full Telstra ad (permanent, remote anywhere in Australia, closed 10 Feb 2026) have no citizenship, visa or clearance wording, only a background check.",
+          "eligibility_source": "https://builtin.com/job/senior-cyber-security-risk-assurance-lead/8383654",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Coordinator Cyber Risk and Compliance",
@@ -1428,7 +1558,8 @@
           "source_url": "https://jobs.health.nsw.gov.au/jobs/coordinator-cyber-risk-and-compliance-298892",
           "source_platform": "employer_site",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: NSW Health ad (REQ589133, permanent FT, posted 10 Jul 2025) now shows only a closure notice; y-axis copy 404, Indeed copy blocked; indexed excerpts show no eligibility line."
         }
       ],
       "signals": [
@@ -1478,7 +1609,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: open EY posting (listed 28 Nov 2026) mentions only employment screening by EY or a third party; no citizenship, visa or sponsorship wording.",
+          "eligibility_source": "https://careers.ey.com/ey/job/Sydney-Data-Protection-Manager-NSW-2000/1452739633/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Privacy Officer - 12-Month Contract",
@@ -1490,7 +1625,11 @@
           "source_url": "https://jobs.experian.com/job/privacy-officer-12-month-contract-in-north-sydney-australia-jid-6692",
           "source_platform": "employer_site",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Experian careers ad (North Sydney, plus Southbank twin jid-6691) has no work-rights, visa or sponsorship text. 12-month contract, appears open.",
+          "eligibility_source": "https://jobs.experian.com/job/privacy-officer-12-month-contract-in-north-sydney-australia-jid-6692",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -1544,7 +1683,8 @@
           "source_platform": "job_board",
           "posting_period": "2025-06",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Built In copy removed Jun 2025; Endeavour careers ads (REF4290E, REF4293N; expired) still show full text with no work-rights line; Jobgether/Jobboardly copies 410/404."
         },
         {
           "title": "Third Party Security Manager",
@@ -1557,7 +1697,11 @@
           "source_platform": "job_board",
           "posting_period": "2026-07",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Hatch copy of the full CBA ad (REQ261365, posted 17 Jul 2026, advertising end date 27/07/2026) read; no citizenship, residency, visa or sponsorship wording.",
+          "eligibility_source": "https://hatch.team/job/third-party-security-manager-job_3GUxTaDUlfCJrOgIp2mg1GRTtzZ",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -1605,7 +1749,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: live Macquarie posting (Job ID 22135, 02-Nov-2026, Sydney, permanent) read in full; no citizenship, residency, visa or sponsorship wording.",
+          "eligibility_source": "https://recruitment.macquarie.com/en_US/careers/JobDetail/Senior-Analyst-Operational-Risk-Cyber-and-Technology-Risk-Management/22135",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -1705,7 +1853,8 @@
           "source_url": "https://employmenthero.com/jobs/position/jmc-pty-ltd-data-performance-analyst-sydneymelbournebrisbane-f5hqi/",
           "source_platform": "employer_ats",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Employment Hero ad (permanent full-time, still shows Apply) has no work-rights, visa or citizenship line; second Employment Hero copy 404; no other copy found."
         },
         {
           "title": "2026 Data Analyst Graduate Program",
@@ -1785,7 +1934,8 @@
           "source_platform": "employer_site",
           "posting_period": "2026",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Ausgrid ad (permanent FT, dated 1 Jul 2026) now 'no longer available'; jobsearch.com.au copies 403; search-indexed excerpts of the ad show no work-rights line."
         },
         {
           "title": "Category Insights Consultant | FMCG",
@@ -1798,7 +1948,8 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-06",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Greenhouse ad 4000945201 closed (redirects to job board), no archive or readable copy; same-title Quantium ads (reqs 4003074201, 4008904201) are also silent."
         },
         {
           "title": "COMMERCIAL SALES ANALYST",
@@ -1811,7 +1962,8 @@
           "source_platform": "employer_site",
           "posting_period": "2026-04",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Winc ad (4 Apr 2026) now shows only 'position has been filled' with no description; indexed excerpts of the ad show no work-rights line; no job-board copy found."
         },
         {
           "title": "Data Analyst",
@@ -1823,7 +1975,11 @@
           "source_url": "https://job-boards.greenhouse.io/zipcolimited/jobs/4618596006",
           "source_platform": "employer_ats",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Greenhouse ad removed (redirects to job board); Built In copies (removed Jan and Mar 2026) have no work-rights, visa or sponsorship text.",
+          "eligibility_source": "https://builtin.com/job/data-analyst/8581438",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -1873,7 +2029,8 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-12",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated in any readable copy of ad 550318 (removed; search summaries conflict). Re-advert 553953 (temporary, closes 13 Dec 2026) accepts citizens, PR or a valid working visa."
         }
       ],
       "signals": [
@@ -1962,10 +2119,10 @@
           "posting_period": "2026-06",
           "confidence": "verified",
           "last_seen": "2026-12-04",
-          "eligibility": "Work rights not stated: Blackbird copy of the full Canva posting (posted 25 Jun 2026, now closed) has no citizenship/visa wording; only says the role is Sydney-based, hybrid.",
-          "eligibility_source": "https://jobs.blackbird.vc/companies/canva/jobs/84062345-analytics-engineer-personalisation",
-          "eligibility_source_kind": "job_board_copy",
-          "eligibility_checked": "2026-12-04"
+          "eligibility": "Work rights not stated: full Canva ad from SmartRecruiters' public API (req 6000000001182688, released 25 Jun 2026, now expired) has no citizenship/visa wording; Blackbird copy also silent; Sydney-based, hybrid.",
+          "eligibility_source": "https://api.smartrecruiters.com/v1/companies/Canva/postings/6000000001182688",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Analytics Engineer - 12M FTC",
@@ -1978,7 +2135,11 @@
           "source_platform": "press",
           "posting_period": "2026-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Open to anyone with work rights: ad says you will need the right to work in Australia. 12-month fixed-term contract; open, closing 9 Dec 2026.",
+          "eligibility_source": "https://jobs.smartrecruiters.com/Rest1/744000163385630",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Analytics Engineer",
@@ -1991,7 +2152,11 @@
           "source_platform": "employer_ats",
           "posting_period": "2026-03",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: live posting now 404; Wayback copy (Job ID 21556, 25-Mar-2026, Sydney, permanent) read in full; no citizenship, residency, visa or sponsorship wording.",
+          "eligibility_source": "https://web.archive.org/web/20260520005317/https://recruitment.macquarie.com/en_US/careers/JobDetail/Analytics-Engineer/21556",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -2067,7 +2232,11 @@
           "source_platform": "employer_site",
           "posting_period": "2026-11",
           "confidence": "verified",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: full Optus ad on Singtel careers (dated 23 Nov 2026, still open) has no citizenship, visa or clearance wording; Melbourne or Sydney, hybrid.",
+          "eligibility_source": "https://groupcareers.singtel.com/job/Data-Engineer-Sydn/1366584366/",
+          "eligibility_source_kind": "posting",
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Junior Data Engineer - Sydney",
@@ -2080,7 +2249,7 @@
           "source_platform": "employer_site",
           "confidence": "provisional",
           "last_seen": "2026-12-04",
-          "eligibility": "Work rights not stated clearly. Posting filled; a third-party rewrite says proof of working rights and police check, but another GrainCorp Data Engineer ad defines that as citizenship/PR.",
+          "eligibility": "Work rights not stated clearly: posting filled; reposts (Alooba; Jobstralia/JobLeads snippets) only say proof of working rights and a police check; another GrainCorp Data Engineer ad defines that as citizenship/PR.",
           "eligibility_source": "https://jobs.alooba.com/au/job/graincorp-junior-data-engineer-833014/",
           "eligibility_source_kind": "job_board_copy",
           "eligibility_checked": "2026-12-05"
@@ -2136,7 +2305,8 @@
           "source_platform": "employer_site",
           "posting_period": "2026",
           "confidence": "provisional",
-          "last_seen": "2026-12-04"
+          "last_seen": "2026-12-04",
+          "eligibility": "Work rights not stated: Coles ad (Job ID 186853, posted c. 28 May 2026) now closed with no description; indexed excerpts show no work-rights line; jobsearch.com.au/Jooble copies blocked or empty."
         }
       ],
       "signals": [
@@ -2813,13 +2983,13 @@
           "source_url": "https://www.amazon.jobs/en/jobs/10378826/software-development-graduate-aws-2026-sydney",
           "source_platform": "employer_ats",
           "posting_period": "2025",
-          "eligibility": "Work rights not stated in amazon.jobs posting 10378826; final semester or graduated within past 24 months (Jun 2024-Jun 2026), start Mar-Jun 2026, CS/CE/IT degree.",
+          "eligibility": "Work rights not stated: amazon.jobs posting 10378826 (re-read) and its Hatch copy are silent; final semester or graduated Jun 2024-Jun 2026, start Mar-Jun 2026, CS/CE/IT degree.",
           "timing": "2026 intake, start Mar-Jun 2026",
           "confidence": "verified",
           "last_seen": "2026-12-04",
-          "eligibility_source": "https://www.amazon.jobs/en/jobs/10378826/software-development-graduate-aws-2026-sydney",
-          "eligibility_source_kind": "posting",
-          "eligibility_checked": "2026-12-04"
+          "eligibility_source": "https://hatch.team/job/software-development-graduate-aws-2026-sydney-job_3Bfv5cv4dBPAwk99UZcSW0NNLVz",
+          "eligibility_source_kind": "job_board_copy",
+          "eligibility_checked": "2026-12-05"
         }
       ],
       "signals": [
@@ -3006,13 +3176,13 @@
           "source_url": "https://au.gradconnection.com/employers/ubs/jobs/ubs-2026-womens-insight-program-global-banking-sydney/",
           "source_platform": "gradconnection",
           "posting_period": "2026",
-          "eligibility": "Work rights not stated by UBS. Prosple's own field lists citizen, PR or international student/graduate visa, but its 2024 listing said citizen/PR only; women graduating end-2027.",
+          "eligibility": "Work rights not stated by UBS. Prosple's own field lists citizen, PR or international student/graduate visa, but its 2024 listing said citizen/PR only; GradConnection page now redirects to SEEK.",
           "timing": "Melbourne edition held 26-27 March 2026; short multi-day insight event, not employment",
           "confidence": "provisional",
           "last_seen": "2026-12-04",
           "eligibility_source": "https://au.prosple.com/graduate-employers/ubs-australia/jobs-internships/womens-insight-program-global-banking-sydney",
           "eligibility_source_kind": "job_board_copy",
-          "eligibility_checked": "2026-12-04"
+          "eligibility_checked": "2026-12-05"
         },
         {
           "title": "Optiver Career Kickstarter - Sydney Technology (March 2026)",

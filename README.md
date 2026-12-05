@@ -49,7 +49,7 @@ The site's **Role expander** (and [`scripts/expand.py`](scripts/expand.py) for s
 
 1. **Exact title & verified aliases** · 2. **Equivalent roles** · 3. **Functionally similar roles & program pipelines** (plus matching on posting duties) · 4. **The same function in other industries' vocabulary** · 5. **Career paths** — stepping-stone roles into the target, and roles your background transfers to (with the skills gap stated).
 
-It also lists **false friends** — titles that sound right but are different work — and lets you filter the real postings by **work rights**: *needs PR / citizenship*, *uncertain* (the ad doesn't say, or it hasn't been read yet) or *confirmed: no PR needed* (the ad explicitly accepts visa holders with work rights). Expansion widens discovery only: work rights, location and seniority are applied afterwards, never relaxed.
+It also lists **false friends** — titles that sound right but are different work — and lets you filter the real postings by **work rights**: *needs PR / citizenship*, *uncertain* (the ad doesn't say, or no readable copy of it survives) or *confirmed: no PR needed* (the ad explicitly accepts visa holders with work rights). Expansion widens discovery only: work rights, location and seniority are applied afterwards, never relaxed.
 
 Underneath is a **job ontology** — [`data/job_ontology.json`](data/job_ontology.json): 37 canonical roles, 101 observed postings (49 verified, each with its source), 46 typed relationships and 26 false friends. Six relationship types are kept strictly apart (equivalent ≠ similar ≠ cross-industry ≠ skill overlap ≠ career transition ≠ program pipeline), and an edge counts as *corroborated* only when verified postings exist on both sides — CI enforces this.
 
@@ -116,7 +116,7 @@ Companies get stale; new ones deserve a spot. PRs welcome — see [CONTRIBUTING.
 
 **学生求职两步法**：第一步在本站按专业发现公司；第二步对感兴趣的公司下载**研究卡**——移植自作者面向中国市场的 Unicorn Scout CN v0.2 求职研究框架，按四维公司质量（竞争优势/商业化/持续经营/成长质量，只用弱/中/强/未知评级）、独立的重大风险判断、按真实职位评估的岗位价值、学生特有的个人匹配（工签工时、学期时间、毕业入职窗口）逐项补证，并按「纳入候选 → 继续调查 → 优先联系 → Offer 比较」的阶梯推进。空白卡 ≠ 无风险；未知 ≠ 差；本工具永远不输出「应该加入」。
 
-**职位扩展器（按职能搜，不被职位名困住）**：同一份工作在不同雇主那里名字完全不同——德勤 2026 年把「IT Audit」改名「Digital Assurance」，银行把网安 GRC 放在「Operational Risk」职位里，悉尼没有任何毕业生岗位叫「AI governance」。输入目标职位，得到五级扩展：精确职位名与别名 → 同义职位 → 职能相近与项目通道 → 跨行业叫法 → 职业路径（进入目标的跳板职位、你的背景可迁移到的职位，并写明要补的差距），同时列出「假朋友」职位，真实招聘帖可按工作权限筛选：需要 PR / 不确定（原文没写或尚未读到）/ 确认不需要 PR（原文明确接受有工作权利的签证持有人）。底层是一份有证据的职位本体（37 个规范职位、101 条 2025–26 澳洲真实招聘帖、46 条分类型关系），用调研前冻结的种子本体做样本外测试：召回从 27% 提到 67%、从 51% 提到 70%。扩展只放宽「发现」，工签、地点、资历等硬性条件一条不松。
+**职位扩展器（按职能搜，不被职位名困住）**：同一份工作在不同雇主那里名字完全不同——德勤 2026 年把「IT Audit」改名「Digital Assurance」，银行把网安 GRC 放在「Operational Risk」职位里，悉尼没有任何毕业生岗位叫「AI governance」。输入目标职位，得到五级扩展：精确职位名与别名 → 同义职位 → 职能相近与项目通道 → 跨行业叫法 → 职业路径（进入目标的跳板职位、你的背景可迁移到的职位，并写明要补的差距），同时列出「假朋友」职位，真实招聘帖可按工作权限筛选：需要 PR / 不确定（原文没写，或原帖已下架无从核实）/ 确认不需要 PR（原文明确接受有工作权利的签证持有人）。底层是一份有证据的职位本体（37 个规范职位、101 条 2025–26 澳洲真实招聘帖、46 条分类型关系），用调研前冻结的种子本体做样本外测试：召回从 27% 提到 67%、从 51% 提到 70%。扩展只放宽「发现」，工签、地点、资历等硬性条件一条不松。
 
 数据核实日期为 2026-12-03/04，申请前请务必在公司官方招聘页重新核实。欢迎提 PR 补充公司或更正信息。
 

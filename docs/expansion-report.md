@@ -14,14 +14,14 @@ Targets: IT Auditor, Technology Risk Analyst, AI Governance Analyst, Cyber Secur
 | baseline | L1 literal keywords | +21 | +0 | 21/79 (27%) | 100% | 12 |
 | seed | L1 exact title & aliases | +26 | +0 | 26/79 (33%) | 100% | 14 |
 | seed | L2 equivalent roles | +4 | +3 | 30/79 (38%) | 91% | 15 |
-| seed | L3 functionally similar (+ responsibilities) | +19 | +3 | 49/79 (62%) | 89% | 24 |
-| seed | L4 cross-industry naming | +2 | +0 | 51/79 (65%) | 89% | 26 |
-| seed | L5 transferable skills (candidate background) | +2 | +0 | 53/79 (67%) | 90% | 27 |
+| seed | L3 functionally similar (+ responsibilities) | +19 | +3 | 49/79 (62%) | 89% | 23 |
+| seed | L4 cross-industry naming | +2 | +0 | 51/79 (65%) | 89% | 24 |
+| seed | L5 transferable skills (candidate background) | +2 | +0 | 53/79 (67%) | 90% | 25 |
 | current | L1 exact title & aliases | +36 | +0 | 36/79 (46%) | 100% | 21 |
 | current | L2 equivalent roles | +6 | +1 | 42/79 (53%) | 98% | 23 |
-| current | L3 functionally similar (+ responsibilities) | +25 | +4 | 67/79 (85%) | 93% | 32 |
-| current | L4 cross-industry naming | +0 | +0 | 67/79 (85%) | 93% | 32 |
-| current | L5 transferable skills (candidate background) | +5 | +0 | 72/79 (91%) | 94% | 35 |
+| current | L3 functionally similar (+ responsibilities) | +25 | +4 | 67/79 (85%) | 93% | 31 |
+| current | L4 cross-industry naming | +0 | +0 | 67/79 (85%) | 93% | 31 |
+| current | L5 transferable skills (candidate background) | +5 | +0 | 72/79 (91%) | 94% | 33 |
 
 Adaptive expansion (seed): stops at **L3** — threshold met; duplicate-hit rate 19%.
 
@@ -32,7 +32,7 @@ Adaptive expansion (current): stops at **L2** — threshold met; duplicate-hit r
 - L1 · **Digital Assurance - Multiple Opportunities Available** — Deloitte · found via title term “digital assurance” (IT Auditor)
 - L1 · **Technology Assurance Senior Consultant** — Pitcher Partners · found via title term “technology assurance” (IT Auditor)
 - L1 · **Consultant and Senior Consultant - Business Assurance and Advisory Services - Technology Assurance** — EY · found via title term “technology assurance” (IT Auditor)
-- L1 · **Manager - Tech Risk Assurance** — KPMG Australia · found via title term “tech risk assurance” (IT Auditor)
+- L1 · **Manager - Tech Risk Assurance** — BDO · found via title term “tech risk assurance” (IT Auditor)
 - L1 · **Vacationer Program | A&A | IT Controls** — Deloitte · found via title term “it controls” (IT Auditor)
 - L1 · **Graduate Program | A&A | IT Controls** — Deloitte · found via title term “it controls” (IT Auditor)
 - L1 · **Analyst | IT Controls Assurance | Sydney** — Deloitte · found via title term “it controls” (IT Auditor)
